@@ -113,6 +113,9 @@ footer a{color:var(--gold2);text-decoration:none}
 .vals{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:14px}
 .vl{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px}.vl b{display:block;font-size:1rem}.vl span{color:var(--soft);font-size:.9rem;line-height:1.4}
 @media(max-width:760px){.pil{grid-template-columns:1fr 1fr}.mvv{grid-template-columns:1fr}.vals{grid-template-columns:1fr 1fr}}
+.stk{position:fixed;left:12px;right:12px;bottom:12px;z-index:50;display:none;align-items:center;justify-content:space-between;gap:10px;background:var(--navy);color:var(--cream);border:1px solid rgba(201,162,78,.5);border-radius:16px;padding:10px 10px 10px 16px;box-shadow:0 10px 30px rgba(0,0,0,.3);font:600 .95rem Inter,sans-serif}
+.stk.on{display:flex}.stk a{background:var(--gold);color:var(--navy);text-decoration:none;border-radius:12px;padding:10px 14px;font-weight:700;white-space:nowrap}
+@media(min-width:900px){.stk{display:none!important}}
 </style>
 <style id="netlify-badge-space">body{padding-bottom:72px}</style></head>
 <body>
@@ -120,14 +123,14 @@ footer a{color:var(--gold2);text-decoration:none}
 
 <header class="hero">
   <div class="w">
-    <div class="kick">Governança Existencial</div>
+    <div class="kick">App Essencial · diagnóstico grátis</div>
     <h1>Governe a própria vida com <em>clareza</em>.</h1>
-    <p class="sub">Um método em quatro etapas para construir, proteger e deixar legado. E ferramentas simples para começar hoje, a partir do seu dinheiro.</p>
+    <p class="sub">Comece pelo dinheiro: em poucos minutos, o app Essencial mostra quanto da sua fatura escapa sem você ver. Grátis, sem cadastro, e a fatura não sai do seu celular.</p>
     <div class="cta">
       <a class="btn bg" href="https://essencial.governancaexistencial.com.br">Fazer meu diagnóstico grátis</a>
-      <a class="btn bo" href="#jornada">Conhecer a jornada</a>
+      <a class="btn bo" href="https://essencial.governancaexistencial.com.br/?exemplo=1">Ver um exemplo antes</a>
     </div>
-    <div class="motto">Para frente e para cima.</div>
+    <div class="motto">Depois, o método cuida do resto: <a href="#pilares" style="color:inherit;text-decoration:underline">Deus, Saúde, Família e Trabalho</a>.</div>
   </div>
   <svg class="mtn" id="mtn" viewBox="0 0 1440 360" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
     <defs>
@@ -151,6 +154,29 @@ footer a{color:var(--gold2);text-decoration:none}
   </svg>
 </header>
 
+<section class="ess" id="essencial">
+  <div class="w">
+    <div class="sh rv"><div class="essbadge"><img src="img/essencial-icon.png" alt="">Essencial</div><div class="kick">A primeira ferramenta · diagnóstico grátis</div><h2>Descubra quanto você paga sem perceber.</h2><p>Assinaturas esquecidas, planos maiores do que você usa, combos que já vêm na sua operadora. O Essencial encontra tudo isso em poucos minutos.</p></div>
+    <div class="steps">
+      <div class="sp rv"><i>1</i><b>Envie a fatura</b><span>Do cartão e, se quiser, a conta do celular ou o extrato do banco. Sem senha de banco.</span></div>
+      <div class="sp rv"><i>2</i><b>Responda o que usa</b><span>Um toque por item: uso, pago mais do que uso, ou não uso.</span></div>
+      <div class="sp rv"><i>3</i><b>Receba o plano</b><span>O que cancelar, o que trocar e quanto sobra por mês e por ano, com link para resolver.</span></div>
+    </div>
+    <div class="priv rv">
+      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a24e" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
+      <p><b>Nada sai do seu celular.</b> A fatura é lida no próprio aparelho, sem cadastro. Nenhum dado da fatura é enviado para servidor.</p>
+    </div>
+    <div class="cta rv"><a class="btn bg" href="https://essencial.governancaexistencial.com.br">Fazer meu diagnóstico grátis</a><a class="btn bo" href="https://essencial.governancaexistencial.com.br/?exemplo=1">Ver um exemplo antes</a></div>
+    <div class="gal">
+      <figure class="ph rv"><div class="fr"><img src="img/diagnostico.jpg" alt="Tela do diagnóstico com o total pago por mês" loading="lazy"></div><figcaption><b>O diagnóstico</b>Quanto você paga e quanto dá para economizar. Grátis.</figcaption></figure>
+      <figure class="ph rv"><div class="fr"><img src="img/plano.jpg" alt="Tela do plano com a recomendação em destaque" loading="lazy"></div><figcaption><b>O plano completo</b>A recomendação em destaque e o que fazer, da maior economia para a menor.</figcaption></figure>
+      <figure class="ph rv"><div class="fr"><img src="img/comprovado.jpg" alt="Tela com a economia comprovada na fatura seguinte" loading="lazy"></div><figcaption><b>A economia comprovada</b>Na fatura seguinte, o app confere o que já saiu de verdade.</figcaption></figure>
+      <figure class="ph rv"><div class="fr"><img src="img/metas.jpg" alt="Tela de Minhas metas com as metas pelos pilares, acompanhadas mês a mês" loading="lazy"></div><figcaption><b>Minhas metas</b>Dê destino à economia: metas pelos 4 pilares, acompanhadas mês a mês.</figcaption></figure>
+    </div>
+    <p style="text-align:center;color:#8f98aa;font-size:.82rem;margin-top:22px">Telas com dados fictícios.</p>
+  </div>
+</section>
+
 <section id="pilares">
   <div class="w">
     <div class="sh rv"><div class="kick">A base</div><h2>Quatro pilares</h2><p>Tudo começa por eles, nesta ordem.</p></div>
@@ -173,29 +199,6 @@ footer a{color:var(--gold2);text-decoration:none}
       <div class="st on rv"><div class="n">3</div><h3>Blindagem</h3><p>Equilíbrio para crescer sem perder a essência: tempo, saúde, família e dinheiro protegidos.</p><span class="badge">Comece por aqui · Essencial</span></div>
       <div class="st rv"><div class="n">4</div><h3>Legado</h3><p>Tudo ganha sentido quando serve a outras pessoas. O que fica além de você.</p></div>
     </div>
-  </div>
-</section>
-
-<section class="ess" id="essencial">
-  <div class="w">
-    <div class="sh rv"><div class="essbadge"><img src="img/essencial-icon.png" alt="">Essencial</div><div class="kick">A primeira ferramenta · Blindagem</div><h2>Descubra quanto você paga sem perceber.</h2><p>Assinaturas esquecidas, planos maiores do que você usa, combos que já vêm na sua operadora. O Essencial encontra tudo isso em poucos minutos.</p></div>
-    <div class="steps">
-      <div class="sp rv"><i>1</i><b>Envie a fatura</b><span>Do cartão e, se quiser, a conta do celular ou o extrato do banco. Sem senha de banco.</span></div>
-      <div class="sp rv"><i>2</i><b>Responda o que usa</b><span>Um toque por item: uso, pago mais do que uso, ou não uso.</span></div>
-      <div class="sp rv"><i>3</i><b>Receba o plano</b><span>O que cancelar, o que trocar e quanto sobra por mês e por ano, com link para resolver.</span></div>
-    </div>
-    <div class="priv rv">
-      <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#c9a24e" stroke-width="1.8"><path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/><path d="M9 12l2 2 4-4"/></svg>
-      <p><b>Nada sai do seu celular.</b> A fatura é lida no próprio aparelho, sem cadastro. Nenhum dado da fatura é enviado para servidor.</p>
-    </div>
-    <div class="cta rv"><a class="btn bg" href="https://essencial.governancaexistencial.com.br">Fazer meu diagnóstico grátis</a><a class="btn bo" href="https://essencial.governancaexistencial.com.br/?exemplo=1">Ver um exemplo antes</a></div>
-    <div class="gal">
-      <figure class="ph rv"><div class="fr"><img src="img/diagnostico.jpg" alt="Tela do diagnóstico com o total pago por mês" loading="lazy"></div><figcaption><b>O diagnóstico</b>Quanto você paga e quanto dá para economizar. Grátis.</figcaption></figure>
-      <figure class="ph rv"><div class="fr"><img src="img/plano.jpg" alt="Tela do plano com a recomendação em destaque" loading="lazy"></div><figcaption><b>O plano completo</b>A recomendação em destaque e o que fazer, da maior economia para a menor.</figcaption></figure>
-      <figure class="ph rv"><div class="fr"><img src="img/comprovado.jpg" alt="Tela com a economia comprovada na fatura seguinte" loading="lazy"></div><figcaption><b>A economia comprovada</b>Na fatura seguinte, o app confere o que já saiu de verdade.</figcaption></figure>
-      <figure class="ph rv"><div class="fr"><img src="img/metas.jpg" alt="Tela de Minhas metas com as metas pelos pilares, acompanhadas mês a mês" loading="lazy"></div><figcaption><b>Minhas metas</b>Dê destino à economia: metas pelos 4 pilares, acompanhadas mês a mês.</figcaption></figure>
-    </div>
-    <p style="text-align:center;color:#8f98aa;font-size:.82rem;margin-top:22px">Telas com dados fictícios.</p>
   </div>
 </section>
 
@@ -263,5 +266,7 @@ footer a{color:var(--gold2);text-decoration:none}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
 </script>
 <script>(function(){function tk(e){try{var d=new Date(Date.now()-108e5).toISOString().slice(0,10),k="ge-t-"+e;if(localStorage.getItem(k)===d)return;localStorage.setItem(k,d);var u="https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e;if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true})}catch(x){}}if(/governancaexistencial\.com\.br$/.test(location.hostname))tk("site");document.addEventListener("click",function(e){var a=e.target.closest("a[href*='essencial.governancaexistencial']");if(a)tk("site_app")},true)})();</script>
+<div class="stk" id="stk"><span>Quanto escapa da sua fatura?</span><a href="https://essencial.governancaexistencial.com.br">Diagnóstico grátis ›</a></div>
+<script>(function(){var b=document.getElementById("stk");if(!b)return;function u(){var y=scrollY,h=innerHeight,d=document.body.scrollHeight;var near=[].some.call(document.querySelectorAll("#essencial .btn,#planos .btn"),function(x){var r=x.getBoundingClientRect();return r.top<h&&r.bottom>0});b.classList.toggle("on",y>500&&!near&&y+h<d-200)}addEventListener("scroll",u,{passive:true});u()})();</script>
 </body>
 </html>
