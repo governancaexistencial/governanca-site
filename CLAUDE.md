@@ -9,3 +9,4 @@
 
 - 30/11/2026 · c5b8870 (pedido do André): seção "Como funciona", passo 1 trocado de "Envie a fatura" para **"Marque o que você paga"** / "Toque nos serviços que você assina, sem enviar nada. Se quiser, envie a fatura do cartão para achar o que esqueceu. Sem senha de banco."
 - 30/11/2026 · publicação pelo chat principal: contador só registra "site" quando a página aparece na tela (ignora o pré-carregamento do Instagram); seção "Quem somos" na ordem Visão → Missão → Valores. Fonte: ge-site/index.html.
+- 01/12/2026 · chat principal: favicon.ico, apple-touch-icon.png, apple-touch-icon-precomposed.png e robots.txt na raiz (reduzir requisições com falha). Sem mudança no index.html. Entram no ar na próxima publicação do site.
