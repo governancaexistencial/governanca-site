@@ -237,10 +237,10 @@ footer a{color:var(--gold2);text-decoration:none}
 
 <section id="quem-somos" style="padding-top:0">
   <div class="w">
-    <div class="sh rv"><div class="kick">Quem somos</div><h2>Missão, visão e valores</h2></div>
+    <div class="sh rv"><div class="kick">Quem somos</div><h2>Visão, missão e valores</h2></div>
     <div class="mvv">
-      <div class="mv rv"><div class="kick">Missão</div><p>Ajudar pessoas a prosperar de forma integral, em qualquer fase da vida, com fé, saúde, família e trabalho em ordem.</p></div>
       <div class="mv rv"><div class="kick">Visão</div><p>Ser referência para quem quer evoluir até o topo sem quebrar a base.</p></div>
+      <div class="mv rv"><div class="kick">Missão</div><p>Ajudar pessoas a prosperar de forma integral, em qualquer fase da vida, com fé, saúde, família e trabalho em ordem.</p></div>
     </div>
     <div class="vh rv"><div class="kick">Valores</div><p>Os princípios que orientam cada decisão.</p></div>
     <div class="vals">
@@ -265,7 +265,7 @@ footer a{color:var(--gold2);text-decoration:none}
 (function(){var els=document.querySelectorAll('.rv');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in')});return}
 var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});els.forEach(function(e){io.observe(e)})})();
 </script>
-<script>(function(){function tk(e){try{var d=new Date(Date.now()-108e5).toISOString().slice(0,10),k="ge-t-"+e;if(localStorage.getItem(k)===d)return;localStorage.setItem(k,d);var u="https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e;if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true})}catch(x){}}if(/governancaexistencial\.com\.br$/.test(location.hostname))tk("site");document.addEventListener("click",function(e){var a=e.target.closest("a[href*='essencial.governancaexistencial']");if(a)tk("site_app")},true)})();</script>
+<script>(function(){function tk(e){try{var d=new Date(Date.now()-108e5).toISOString().slice(0,10),k="ge-t-"+e;if(localStorage.getItem(k)===d)return;localStorage.setItem(k,d);var u="https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e;if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true})}catch(x){}}if(/governancaexistencial\.com\.br$/.test(location.hostname)){var sv=function(){return document.visibilityState==="visible"&&!document.prerendering},go=function(){if(sv()){tk("site");document.removeEventListener("visibilitychange",go);document.removeEventListener("prerenderingchange",go)}};if(sv())tk("site");else{document.addEventListener("visibilitychange",go);document.addEventListener("prerenderingchange",go)}}document.addEventListener("click",function(e){var a=e.target.closest("a[href*='essencial.governancaexistencial']");if(a)tk("site_app")},true)})();</script>
 <div class="stk" id="stk"><span>Quanto escapa da sua fatura?</span><a href="https://essencial.governancaexistencial.com.br">Diagnóstico grátis ›</a></div>
 <script>(function(){var b=document.getElementById("stk");if(!b)return;function u(){var y=scrollY,h=innerHeight,d=document.body.scrollHeight;var near=[].some.call(document.querySelectorAll("#essencial .btn,#planos .btn"),function(x){var r=x.getBoundingClientRect();return r.top<h&&r.bottom>0});b.classList.toggle("on",y>500&&!near&&y+h<d-200)}addEventListener("scroll",u,{passive:true});u()})();</script>
 </body>
