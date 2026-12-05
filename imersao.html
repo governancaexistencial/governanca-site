@@ -113,7 +113,7 @@ function show(v){var lo=0;for(var i=1;i<4;i++)if(v[i]<v[lo])lo=i;var p=P[lo],for
  var a="";p.a.forEach(function(x,j){a+='<div class="ac"><span class="n">'+(j+1)+'</span><div><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div></div>'});$("ra").innerHTML=a;
  $("rlk").href=p.u;$("rlk").textContent="Ler o Pilar "+p.n+" completo ›";
  for(i=0;i<4;i++)$("h"+i).value=v[i];$("hp").value=p.n;
- document.body.className="res";window.scrollTo(0,0)}
+ document.body.className="res";window.scrollTo(0,0);T("imersao_res")}
 var q=location.search;
 if(/[?&]ok=1/.test(q)){document.body.className="done";T("imersao_ok")}
 else{seen(function(){T("imersao_v")});
