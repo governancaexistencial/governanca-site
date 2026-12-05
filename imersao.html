@@ -17,18 +17,19 @@ h1{font:700 2rem/1.1 Lora,Georgia,serif;margin:10px 0 8px}h1 em{color:#a8822f}p{
 .dot{display:inline-block;width:10px;height:10px;border-radius:5px}
 .ok{padding:16px;border-radius:16px;background:#fff;border:2px solid #c9a24e;margin-top:14px}.ok h2{font:700 1.5rem Lora,Georgia,serif;margin:0 0 4px}.hp,.x{display:none}
 .done .main{display:none}.done #ok{display:block}
-</style></head><body><div class="w">
+.gift{margin:0 0 10px;font-size:.88rem;color:#14213d;background:#fbf3df;border:1px solid #ecd9a8;border-radius:10px;padding:8px 10px}.err{color:#b3261e;font-size:.85rem;margin:-4px 0 8px}#dl{display:flex;align-items:center;justify-content:center;text-decoration:none;margin-top:4px;padding:0 12px;text-align:center;line-height:1.2}</style></head><body><div class="w">
 <div style="display:flex;gap:14px;align-items:center"><span style="display:flex;flex-direction:column;align-items:center"><img src="img/livro-3d.png" alt="Capa conceito do livro" style="width:70px"><span style="font-size:9px;letter-spacing:.06em;opacity:.38;margin-top:2px">Capa conceito</span></span><span class="k">O livro · em breve<br>1º trimestre de 2027</span></div>
 <h1>Chegar ao topo<br><em>sem quebrar a base.</em></h1>
 <div class="main">
 <p>Governança Existencial · Princípios de Alta Performance. O livro traz o método completo, da Fundação ao Legado. Previsto para o 1º&nbsp;trimestre de&nbsp;2027.</p>
 <form class="card" name="lista-imersao" id="f" method="POST" action="/imersao.html?ok=1" data-netlify="true" netlify-honeypot="empresa">
 <input type="hidden" name="form-name" value="lista-imersao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
-<input class="f" id="nome" name="nome" required autocomplete="name" placeholder="Seu nome" aria-label="Seu nome">
-<input class="f" type="tel" id="wa" name="whatsapp" required autocomplete="tel" placeholder="WhatsApp com DDD" aria-label="WhatsApp">
+<p class="gift">🎁 Grátis ao entrar: <b>Apresentação · A história por trás da obra</b> (PDF)</p>
+<input class="f" id="ct" name="contato" required autocomplete="email" inputmode="email" placeholder="Seu WhatsApp ou e-mail" aria-label="Seu WhatsApp ou e-mail">
+<p class="err x" id="er">Digite um WhatsApp com DDD ou um e-mail.</p>
 <label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método (<a href="privacidade.html">privacidade</a>).</span></label>
-<button class="btn" type="submit">Quero receber o livro primeiro</button>
-<p class="d">Quem está na lista recebe primeiro a data do livro.<br>Sem custo.</p>
+<button class="btn" type="submit">Quero receber primeiro</button>
+<p class="d">Você escolhe: WhatsApp ou e-mail. Sem custo.<br>Quem está na lista recebe primeiro a data do livro.</p>
 </form>
 <div class="t2">O que o livro ensina</div>
 <div class="s"><span class="n">1</span><div><b>A base</b><span>Deus, Saúde e Família em ordem.</span></div></div>
@@ -36,10 +37,10 @@ h1{font:700 2rem/1.1 Lora,Georgia,serif;margin:10px 0 8px}h1 em{color:#a8822f}p{
 <div class="s"><span class="n">3</span><div><b>A prosperidade</b><span>Vem como consequência, e fica.</span></div></div>
 <p class="d" style="margin-top:12px"><a href="index.html#pilares">Conheça os 4 pilares ›</a></p>
 </div>
-<div class="ok x" id="ok"><h2>Pronto, você está na lista!</h2><p>Você recebe primeiro a data do livro e, depois, do Dia de Imersão. Pra frente e pra cima!</p>
+<div class="ok x" id="ok"><h2>Pronto, você está na lista!</h2><p>Você recebe primeiro a data do livro. Aqui está o seu presente:</p><p><a class="btn" id="dl" href="apresentacao.pdf" download>Baixar a Apresentação (PDF)</a></p><p style="font-size:.9rem">Pra frente e pra cima!</p>
 <form id="g" name="lista-imersao-notas" method="POST" action="/imersao.html?ok=2" data-netlify="true" netlify-honeypot="empresa">
 <input type="hidden" name="form-name" value="lista-imersao-notas"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
-<input type="hidden" name="nome" id="gn"><input type="hidden" name="whatsapp" id="gw">
+<input type="hidden" name="contato" id="gw">
 <p style="font-weight:600;color:#14213d;margin:14px 0 8px">Se quiser: de 1 a 10, como está cada pilar hoje?</p>
 <div class="notas"><label class="row"><b><span class="dot" style="background:#c9a24e"></span>Deus</b><select name="nota_deus"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><label class="row"><b><span class="dot" style="background:#3f8a5c"></span>Saúde</b><select name="nota_saude"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><label class="row"><b><span class="dot" style="background:#5b7fc4"></span>Família</b><select name="nota_familia"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label><label class="row"><b><span class="dot" style="background:#b5683a"></span>Trabalho</b><select name="nota_trabalho"><option value="">–</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option></select></label></div>
 <button class="btn" type="submit">Enviar notas</button>
@@ -51,9 +52,9 @@ function T(e){try{if(!/governancaexistencial\.com\.br$/.test(location.hostname))
 function seen(f){if(document.visibilityState==="visible")f();else document.addEventListener("visibilitychange",function g(){if(document.visibilityState==="visible"){document.removeEventListener("visibilitychange",g);f()}})}
 function $(i){return document.getElementById(i)}
 var q=location.search;
-if(/[?&]ok=[12]/.test(q)){document.body.className="done";try{$("gn").value=localStorage.getItem("ge-li-n")||"";$("gw").value=localStorage.getItem("ge-li-w")||""}catch(x){}
+if(/[?&]ok=[12]/.test(q)){document.body.className="done";try{$("gw").value=localStorage.getItem("ge-li-w")||""}catch(x){}
  if(/ok=1/.test(q))T("imersao_ok");else{$("g").style.display="none";$("ty").style.display="block"}}
 else{seen(function(){T("imersao_v")});
- var fi=function(){T("imersao_int")};$("nome").addEventListener("focus",fi);$("wa").addEventListener("focus",fi);
- $("f").addEventListener("submit",function(){try{localStorage.setItem("ge-li-n",$("nome").value);localStorage.setItem("ge-li-w",$("wa").value)}catch(x){}})}
+ var fi=function(){T("imersao_int")};$("ct").addEventListener("focus",fi);
+ $("f").addEventListener("submit",function(e){var v=$("ct").value.trim(),d=v.replace(/\D/g,"");var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||(d.length>=10&&d.length<=13&&!/[a-z]/i.test(v));if(!ok){e.preventDefault();$("er").className="err";$("ct").focus();return}try{localStorage.setItem("ge-li-w",v)}catch(x){}});$("ct").addEventListener("input",function(){$("er").className="err x"})}
 </script></body></html>
