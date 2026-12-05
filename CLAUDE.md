@@ -5,6 +5,13 @@
 3. Toda mudança feita direto aqui entra no registro abaixo.
 4. Netlify cobra crédito por publicação: commits só de documentação levam `[skip netlify]` na mensagem.
 
+## Como trabalhar (pedido do André em 05/12/2026; vale para todos os chats e temas)
+
+- Seja crítico, inclusive com o pedido do André e com o que outro chat fez. Avalie como os melhores profissionais do tema fariam e entregue o que gera resultado real, não só o literal.
+- Todos os chats trabalham no mesmo ambiente. Antes de sugerir ou alterar algo: `git pull`, leia este registro e as preferências do André na memória. Não contradiga nem desfaça o que outro chat fez sem dizer por quê; se discordar, explique ao André e decida com ele.
+- Uma mudança por vez, medida com números (contador stats e formulários do Netlify) antes da próxima.
+- Netlify: no máximo 1 publicação em produção por dia (até 24/12/2026), juntando tudo e publicando à noite, com aprovação do André.
+
 ## Registro de mudanças feitas direto no main
 
 - 30/11/2026 · c5b8870 (pedido do André): seção "Como funciona", passo 1 trocado de "Envie a fatura" para **"Marque o que você paga"** / "Toque nos serviços que você assina, sem enviar nada. Se quiser, envie a fatura do cartão para achar o que esqueceu. Sem senha de banco."
