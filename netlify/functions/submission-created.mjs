@@ -13,7 +13,7 @@ const isEmail = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
 function mensagem(to) {
   const txt = `Oi!
 
-Obrigado por entrar na lista do livro "Chegar ao topo sem quebrar a base", da Governança Existencial.
+Obrigado por entrar na lista do livro da Governança Existencial · Princípios de Alta Performance.
 Você vai receber a data do livro em primeira mão, antes de todo mundo.
 
 O seu presente, a Apresentação "A história por trás da obra", está aqui:
@@ -31,7 +31,7 @@ Para sair da lista, é só responder este e-mail com a palavra "sair".`;
 <div style="height:6px;background:#a8822f;border-radius:3px"></div>
 <p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">O LIVRO · 1º TRIMESTRE DE 2027</p>
 <h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 16px">Você está na lista! 📘</h1>
-<p style="font-size:16px;line-height:1.6">Obrigado por entrar na lista do livro <b>"Chegar ao topo sem quebrar a base"</b>. Você vai receber a data do livro em primeira mão, antes de todo mundo.</p>
+<p style="font-size:16px;line-height:1.6">Obrigado por entrar na lista do livro da <b>Governança Existencial · Princípios de Alta Performance</b>. Você vai receber a data do livro em primeira mão, antes de todo mundo.</p>
 <p style="font-size:16px;line-height:1.6">Aqui está o seu presente:</p>
 <p style="margin:20px 0"><a href="${PDF}" style="display:inline-block;background:#14213d;color:#f6f1e7;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:30px">Baixar a Apresentação (PDF)</a></p>
 <p style="font-size:15px;line-height:1.6">Enquanto isso, escolha uma ação simples para esta semana: uma refeição sem celular com quem você ama, uma noite de sono no horário ou cinco minutos de silêncio com Deus antes de começar o dia.</p>
