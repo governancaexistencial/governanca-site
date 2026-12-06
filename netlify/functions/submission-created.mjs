@@ -136,6 +136,14 @@ ${acoes}
   ].join("\r\n");
 }
 
+function aviso(p) {
+  const d = p.data || {}, f = p.form_name;
+  const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${d.pilar || ""}` : "Novo cadastro na lista do livro";
+  const txt = `${sub}\n\nContato: ${d.contato || ""}\nNotas: Deus ${d.nota_deus || "-"} · Saúde ${d.nota_saude || "-"} · Família ${d.nota_familia || "-"} · Trabalho ${d.nota_trabalho || "-"}\nPilar por onde começar: ${d.pilar || "-"} ${d.nivel ? "(" + d.nivel + ")" : ""}\nFormulário: ${f}\n\nAviso automático do site governancaexistencial.com.br`;
+  const bnd = "ga" + Date.now().toString(36);
+  return [`From: =?UTF-8?B?${b64("Site Governança Existencial")}?= <${FROM}>`, `To: <${FROM}>`, `Subject: =?UTF-8?B?${b64("🔔 " + sub)}?=`, `Date: ${new Date().toUTCString()}`, `Message-ID: <${bnd}@governancaexistencial.com.br>`, "MIME-Version: 1.0", "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(txt)), ""].join("\r\n");
+}
+
 export function smtpSend({ host = "smtp.gmail.com", port = 465, plain = false, user, pass, to, data }) {
   return new Promise((resolve, reject) => {
     const sock = plain ? net.connect(port, host) : tls.connect({ host, port, servername: host });
@@ -176,9 +184,10 @@ export default async (req) => {
     const p = body.payload || {};
     if (p.form_name !== "lista-imersao" && p.form_name !== "diagnostico") return new Response("ignorado");
     const v = String((p.data && p.data.contato) || "").trim();
-    if (!isEmail(v)) return new Response("sem e-mail");
     const pass = String(process.env.GMAIL_APP_PASSWORD || "").replace(/\s+/g, "");
     if (!pass) { console.log("GMAIL_APP_PASSWORD ausente"); return new Response("sem senha"); }
+    try { await smtpSend({ user: FROM, pass, to: FROM, data: aviso(p) }); } catch (e) { console.log("falha aviso:", e.message); }
+    if (!isEmail(v)) return new Response("sem e-mail");
     const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : mensagem(v);
     await smtpSend({ user: FROM, pass, to: v, data });
     console.log("boas-vindas enviadas");
@@ -189,4 +198,4 @@ export default async (req) => {
   }
 };
 
-export { mensagem, mensagemDiag };
+export { mensagem, mensagemDiag, aviso };

@@ -180,7 +180,7 @@ function dshow(){DN=dcalc();var g=Math.round((DN.deus+DN.saude+DN.familia+DN.tra
  $("dgn").textContent=g;var b="";DK.forEach(function(k){b+='<div class="bar"><span>'+DG[k].n+'</span><i><s style="width:'+DN[k]+'%;background:'+DG[k].c+'"></s></i><em>'+DN[k]+'</em></div>'});$("drb").innerHTML=b;
  $("drt").textContent="Por onde começar: "+p.n+" · "+nv;var a="";p.a[nv].forEach(function(x,j){a+='<div class="ac"><span class="n" style="background:'+p.c+'">'+(j+1)+'</span><div><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div></div>'});$("dra").innerHTML=a;
  $("drv").innerHTML="“"+esc(p.v[0])+"”<small>"+esc(p.v[1])+"</small>";
- var o="";DK.forEach(function(k){if(k===lo)return;var q=DG[k],x=q.a[dnv(DN[k])][0];o+='<div class="ac"><span class="n" style="background:'+q.c+'">•</span><div><b>'+q.n+' · '+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div></div>'});$("dro").innerHTML=o;
+ var o="";DK.forEach(function(k){if(k===lo)return;var q=DG[k],x=q.a[dnv(DN[k])][0];o+='<div class="ac"><span class="n" style="background:'+q.c+';width:12px;height:12px;margin-top:6px"></span><div><b>'+q.n+' · '+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div></div>'});$("dro").innerHTML=o;
  DK.forEach(function(k,i){$("dh"+i).value=DN[k]});$("dhp").value=p.n;$("dhn").value=nv;$("dav").textContent=DGA;
  DN._lo=lo;DN._g=g;document.body.className="dr";window.scrollTo(0,0);T("diag_res")}
 function MP(){var P=[],C,K=2.8346;function Y(y){return(842-y*K).toFixed(2)}
@@ -201,10 +201,10 @@ function hx(c){return[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),pars
 function dpdf(){var J=MP(),W=210,M=18,y,nm=($("dnm").value||"").trim(),lo=DN._lo,p=DG[lo],nv=dnv(DN[lo]),NV=[19,33,61],CR=[246,241,231],CZ=[205,211,223],DO=[168,130,47],GR=[61,70,88],LG=[138,143,153];
  J.page();J.rect(0,0,W,297,[246,241,231]);J.rect(0,0,W,86,NV);J.text("GOVERNANÇA EXISTENCIAL",M,16,9,2,[201,162,78]);
  y=J.text("Diagnóstico dos 4 pilares"+(nm?" de "+nm:""),M,32,21,2,CR,W-2*M);y=J.text(DGI,M,y+3,11,1,CZ,W-2*M);
- J.circ(M+13,y+15,12.5,[201,162,78]);J.circ(M+13,y+15,11.3,NV);var gs=String(DN._g);J.text(gs,M+13-gs.length*3.4,y+18.5,22,2,CR);J.text("Nota geral, de 0 a 100. Ela não define você; mostra por onde começar.",M+32,y+14,10,1,CZ,W-2*M-32);
+ J.circ(M+13,y+15,12.5,[201,162,78]);J.circ(M+13,y+15,11.3,NV);var gs=String(DN._g);J.text(gs,M+13-gs.length*0.556*22*0.3528/2,y+15+22*0.3528*0.36,22,2,CR);J.text("Nota geral, de 0 a 100. Ela não define você; mostra por onde começar.",M+32,y+14,10,1,CZ,W-2*M-32);
  y=98;DK.forEach(function(k){J.text(DG[k].n,M,y+3.5,11,2);J.rect(M+28,y,110,4,[238,228,207]);if(DN[k]>0)J.rect(M+28,y,Math.max(2,110*DN[k]/100),4,hx(DG[k].c));J.text(String(DN[k]),M+142,y+3.8,12,2);J.text(dnv(DN[k]),M+152,y+3.6,8,1,[107,114,128]);y+=10});
  y+=6;y=J.text("POR ONDE COMEÇAR · "+p.n.toUpperCase()+" · "+nv.toUpperCase(),M,y,9,2,hx(p.c));y=J.text("3 ações para fazer hoje",M,y+4,16,2,NV);y+=1;
- p.a[nv].forEach(function(x,j){J.rect(M,y,W-2*M,16,[255,255,255]);J.rect(M,y,1.5,16,hx(p.c));J.circ(M+8,y+8,3.6,hx(p.c));J.text(String(j+1),M+6.9,y+9.5,10,2,[255,255,255]);J.text(x[0],M+15,y+6.5,11,2,NV);J.text(x[1],M+15,y+12,9.5,1,GR,W-2*M-20);y+=19});
+ p.a[nv].forEach(function(x,j){J.rect(M,y,W-2*M,16,[255,255,255]);J.rect(M,y,1.5,16,hx(p.c));J.circ(M+8,y+8,3.6,hx(p.c));J.text(String(j+1),M+8-0.556*10*0.3528/2,y+8+10*0.3528*0.36,10,2,[255,255,255]);J.text(x[0],M+15,y+6.5,11,2,NV);J.text(x[1],M+15,y+12,9.5,1,GR,W-2*M-20);y+=19});
  J.rect(M,y+2,1,22,[201,162,78]);var yv=J.text("“"+p.v[0]+"”",M+5,y+7,11,3,NV,W-2*M-8);J.text(p.v[1],M+5,yv+1,8.5,2,DO);
  J.text(DGA,M,284,8,1,LG,W-2*M);
  J.page();J.rect(0,0,W,297,[246,241,231]);y=22;y=J.text("NOS OUTROS PILARES",M,y,9,2,DO);y+=3;
