@@ -1,0 +1,47 @@
+# Estratégia única · Governança Existencial
+
+Este é o documento único de estratégia. Todo chat lê antes de criar post, legenda, página ou anúncio. Para mudar algo aqui, só com decisão do André; registre a data e o motivo.
+
+Atualizado em 05/12/2026 21h30, aprovado pelo André.
+
+## 1. Quem somos e a promessa
+- Marca: Governança Existencial. Promessa: **Chegar ao topo sem quebrar a base.**
+- Pilares, nesta ordem: Deus, Saúde, Família e Trabalho. Prosperidade é consequência, não pilar.
+- Público: profissionais e líderes de 30 a 55 anos que crescem no trabalho e sentem a base (fé, saúde, família) ficando para trás.
+- Diferencial: um executivo que vive os 4 pilares na prática (a "prova viva"), com princípios da Bíblia na linha de Davi. Não é mais um perfil de versículo.
+
+## 2. A oferta (o que pedimos à pessoa)
+- Porta de entrada: **Teste dos 4 pilares**, grátis, 1 minuto e sem cadastro, em governancaexistencial.com.br/imersao.
+- O resultado sai na hora. Depois dele vem a lista do livro (WhatsApp ou e-mail) e o PDF da Apresentação.
+- Livro: "Governança Existencial · Princípios de Alta Performance" (título provisório), previsto para o 1º trimestre de 2027. Ele aparece como origem do conteúdo, não como pedido principal.
+- O app Essencial é grátis e secundário: só aparece no menu e no fim do plano, levando ao teste.
+
+## 3. Instagram
+- Ritmo: **1 post por dia, às 9h**, sem rajadas. Post extra só se substituir o do dia.
+- Formatos: carrossel 4:5 (1080x1350) e Reels sem rosto e sem voz (texto animado). Ainda sem o nome do André nos posts.
+- Cores, uma por pilar, sobre a base azul-marinho e dourado da marca: Deus dourado (#c9a24e), Saúde verde (#3f8a5c), Família azul (#5b7fc4) e Trabalho terracota (#a8562f / #b5683a).
+- Conteúdo: ponto de vista próprio e aplicação prática (como decidir quando o trabalho invade o jantar), com o personagem bíblico e o versículo NVI conferido. Lista de versículo sozinha não serve.
+- Legenda padrão:
+  1. 1ª linha: uma pergunta ou tensão que incomoda o público.
+  2. 2 a 4 linhas de conteúdo, com a frase do livro.
+  3. Versículo NVI com a referência.
+  4. Ação de hoje, em 1 linha.
+  5. Fechamento padrão: "🧭 Qual pilar está segurando a sua vida? Faça o teste grátis de 1 minuto, sem cadastro: link na bio. O resultado sai na hora, com 3 ações para esta semana." e depois "📘 Do livro da Governança Existencial · Princípios de Alta Performance (1º trimestre de 2027)."
+  6. De 4 a 5 hashtags, a última sempre #governancaexistencial.
+- Não pedimos comentário nem usamos enquetes por enquanto. Nada de Marisa. Fotos do André só no site, tratadas.
+- Bio: "Chegar ao topo sem quebrar a base. / Deus · Saúde · Família · Trabalho / 🧭 Qual pilar está te segurando? / 👇 Teste grátis de 1 minuto", com o link para o teste.
+
+## 4. Anúncios
+- O anúncio já traz seguidores: 50 a 68 por dia com R$ 20 a 30/dia. O gargalo está no conteúdo e no cadastro.
+- A partir de 07/12, o próximo anúncio é o Reel do teste, com objetivo de tráfego para o teste, para gerar cadastro e não só seguidor.
+- Medimos custo por seguidor e custo por cadastro. Corte o que não trouxer resultado em 3 a 4 dias.
+
+## 5. Métricas (uma mudança por vez, medida antes da próxima)
+- Funil: visitas à página (imersao_v) → começou o teste (imersao_int) → viu o resultado (imersao_res) → cadastrou (imersao_ok), cruzando com os cadastros reais do Netlify (sem os testes do André).
+- Instagram (Windsor): seguidores, alcance e salvamentos por post.
+- Metas: 50 na lista e 400 seguidores até 31/12; 300 na lista e 1.000 seguidores até 31/03.
+
+## 6. Quem faz o quê
+- Chat principal: Instagram (posts, legendas, agenda), site/app pelo build, Plano Executivo e estes relatórios.
+- Chat do acompanhamento diário: números das 20h e ajustes de conversão.
+- Qualquer chat: git pull, ler este arquivo e o CLAUDE.md, registrar a mudança. Se discordar do que outro chat fez, explique ao André antes de desfazer.
