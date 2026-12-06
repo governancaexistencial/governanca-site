@@ -32,9 +32,10 @@ Atualizado em 05/12/2026 21h30, aprovado pelo André.
   2. 2 a 4 linhas de conteúdo, com a frase do livro.
   3. Versículo NVI com a referência.
   4. Ação de hoje, em 1 linha.
-  5. Fechamento padrão: "🧭 Qual pilar está segurando a sua vida? Faça o teste grátis de 1 minuto, sem cadastro: link na bio. O resultado sai na hora, com 3 ações para esta semana." e depois "📘 Do livro da Governança Existencial · Princípios de Alta Performance (1º trimestre de 2027)."
-  6. De 4 a 5 hashtags, a última sempre #governancaexistencial.
-- Não pedimos comentário nem usamos enquetes por enquanto. Nada de Marisa. Fotos do André só no site, tratadas.
+  5. Conexão (aprovado em 06/12/2026): "💬 Vai aplicar isso esta semana? Comente \"Pra frente e pra cima!\" e envie para alguém que precisa ler isso hoje." (compromisso da pessoa consigo mesma + envio; sem sorteio, que exige autorização da SPA/Ministério da Fazenda).
+  6. Fechamento padrão: "🧭 Qual pilar está segurando a sua vida? Faça o teste grátis de 1 minuto, sem cadastro: link na bio. O resultado sai na hora, com 3 ações para esta semana." e depois "📘 Do livro da Governança Existencial · Princípios de Alta Performance (1º trimestre de 2027)."
+  7. De 4 a 5 hashtags, a última sempre #governancaexistencial.
+- Comentário só com a frase de compromisso acima; ainda sem enquetes. Nada de Marisa. Fotos do André só no site, tratadas.
 - Bio: "Chegar ao topo sem quebrar a base. / Deus · Saúde · Família · Trabalho / 🧭 Qual pilar está te segurando? / 👇 Teste grátis de 1 minuto", com o link para o teste.
 
 ## 4. Anúncios
