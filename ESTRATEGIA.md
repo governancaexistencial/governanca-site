@@ -68,4 +68,4 @@ Atualizado em 05/12/2026 21h30, aprovado pelo André.
 - "Comente LIVRO" com direct automático (ManyChat, aprovado pela Meta), mandando o canal e o teste. Só entra nas legendas DEPOIS que a automação estiver funcionando; até lá vale a linha do "Pra frente e pra cima".
 - Conteúdo: 2 listas de princípios por semana (formato 6 princípios / 5 de Davi); demais dias pilares e jornada. Capa com a frase principal na faixa do meio (área segura do WhatsApp).
 - Pago: recomendado manter só 3 (6 princípios, 5 de Davi, 4 passos); o André decidiu em 06/12 deixar os 9 ativos até terminarem (~R$ 700 restantes, fim em 4 a 7 dias). Reavaliar no relatório de 10/12.
-
+- Canal do WhatsApp criado em 06/12/2026 (no WhatsApp pessoal do André; número dele não aparece): "O livro da Governança Existencial" · https://whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B . Nunca compartilhar no status pessoal. O canal do Instagram ainda não está liberado para o perfil.
