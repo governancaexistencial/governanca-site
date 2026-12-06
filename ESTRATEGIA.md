@@ -4,6 +4,12 @@ Este é o documento único de estratégia. Todo chat lê antes de criar post, le
 
 Atualizado em 05/12/2026 21h30, aprovado pelo André.
 
+## 0. Governança (regra do André em 05/12/2026: "não podem alterar sem me avisar")
+- Nenhum chat altera o site, o app, a bio, os posts já publicados ou os anúncios sem antes mostrar a prévia ao André e receber um "sim" explícito para aquela mudança.
+- Dono do site e do app: o chat principal. Os outros chats (como o acompanhamento diário) analisam e propõem; não publicam por conta própria.
+- Antes de propor, leia o registro do CLAUDE.md. Se a proposta desfaz algo que o André aprovou, diga isso claramente na pergunta (ex.: "isso tira a seção X que você aprovou às 15h").
+- Uma mudança por vez, medida por 3 a 4 dias antes da próxima, salvo erro.
+
 ## 1. Quem somos e a promessa
 - Marca: Governança Existencial. Promessa: **Chegar ao topo sem quebrar a base.**
 - Pilares, nesta ordem: Deus, Saúde, Família e Trabalho. Prosperidade é consequência, não pilar.
