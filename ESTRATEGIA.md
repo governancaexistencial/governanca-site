@@ -51,3 +51,13 @@ Atualizado em 05/12/2026 21h30, aprovado pelo André.
 - Chat principal: Instagram (posts, legendas, agenda), site/app pelo build, Plano Executivo e estes relatórios.
 - Chat do acompanhamento diário: números das 20h e ajustes de conversão.
 - Qualquer chat: git pull, ler este arquivo e o CLAUDE.md, registrar a mudança. Se discordar do que outro chat fez, explique ao André antes de desfazer.
+
+## 7. Tom de voz e apresentação do André (aprovado em 06/12/2026)
+- Posicionamento e impacto com humildade: ele apoia e lidera, sempre guiado por Deus ("Nada disso foi sozinho: Deus guia cada passo"). Nada que soe arrogante.
+- Fatos fixos: "casado há mais de 20 anos" (nunca "marido"), "pai da Sophia", "30 anos de experiência no varejo" (nem "quase 30", nem "comecei aos 17").
+- Não citar cargo, empresa nem a quem responde. Falar de geração de valor para empresas e pessoas.
+- Livro: "escrevendo o livro" / "baseado no livro, em produção" até o lançamento. Rótulo: "Executivo, mentor e escritor". Nunca "autor" antes de lançar.
+- Sem números exatos de pessoas (no máximo "centenas").
+- Propósito do livro e do método: ajudar pessoas a serem melhores, identificando oportunidades em cada pilar e transformando-as em resultado e prosperidade.
+- Revisão final de todo texto: sem palavras repetidas no mesmo bloco, concordância conferida, "Pra frente e pra cima!" no máximo uma vez por página ou legenda.
+
