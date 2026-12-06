@@ -67,5 +67,5 @@ Atualizado em 05/12/2026 21h30, aprovado pelo André.
 - Lista dentro do Instagram: canal de transmissão "O livro da Governança Existencial" (entrar com um toque, sem dados); membros do canal contam como lista. O teste no site vira 2º passo.
 - "Comente LIVRO" com direct automático (ManyChat, aprovado pela Meta), mandando o canal e o teste. Só entra nas legendas DEPOIS que a automação estiver funcionando; até lá vale a linha do "Pra frente e pra cima".
 - Conteúdo: 2 listas de princípios por semana (formato 6 princípios / 5 de Davi); demais dias pilares e jornada. Capa com a frase principal na faixa do meio (área segura do WhatsApp).
-- Pago: só 2 anúncios ativos (lista de princípios para seguidores + Reel para o teste), definidos com o print dos impulsionamentos.
+- Pago: recomendado manter só 3 (6 princípios, 5 de Davi, 4 passos); o André decidiu em 06/12 deixar os 9 ativos até terminarem (~R$ 700 restantes, fim em 4 a 7 dias). Reavaliar no relatório de 10/12.
 
