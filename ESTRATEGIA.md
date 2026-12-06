@@ -62,3 +62,10 @@ Atualizado em 05/12/2026 21h30, aprovado pelo André.
 - Propósito do livro e do método: ajudar pessoas a serem melhores, identificando oportunidades em cada pilar e transformando-as em resultado e prosperidade.
 - Revisão final de todo texto: sem palavras repetidas no mesmo bloco, concordância conferida, "Pra frente e pra cima!" no máximo uma vez por página ou legenda.
 
+## 8. Decisões de 06/12/2026 (análise de 27/11 a 06/12, aprovada pelo André)
+- Dados: 465 seguidores; seguidores vêm do pago (0 por post orgânico); ~95% das visualizações são de não seguidores; público 35-54 anos; o que mais gera salvos e envios são as listas de princípios; 0 cadastros reais no site.
+- Lista dentro do Instagram: canal de transmissão "O livro da Governança Existencial" (entrar com um toque, sem dados); membros do canal contam como lista. O teste no site vira 2º passo.
+- "Comente LIVRO" com direct automático (ManyChat, aprovado pela Meta), mandando o canal e o teste. Só entra nas legendas DEPOIS que a automação estiver funcionando; até lá vale a linha do "Pra frente e pra cima".
+- Conteúdo: 2 listas de princípios por semana (formato 6 princípios / 5 de Davi); demais dias pilares e jornada. Capa com a frase principal na faixa do meio (área segura do WhatsApp).
+- Pago: só 2 anúncios ativos (lista de princípios para seguidores + Reel para o teste), definidos com o print dos impulsionamentos.
+
