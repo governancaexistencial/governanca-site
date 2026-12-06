@@ -33,7 +33,7 @@ Atualizado em 05/12/2026 21h30, aprovado pelo André.
   3. Versículo NVI com a referência.
   4. Ação de hoje, em 1 linha.
   5. Conexão (aprovado em 06/12/2026): "💬 Vai aplicar isso esta semana? Comente \"Pra frente e pra cima!\" e marque um amigo que precisa ler isso hoje." (compromisso da pessoa consigo mesma + marcar um amigo; sem sorteio, que exige autorização da SPA/Ministério da Fazenda).
-  6. Fechamento padrão: "🧭 Qual pilar está segurando a sua vida? Faça o teste grátis de 1 minuto, sem cadastro: link na bio. O resultado sai na hora, com 3 ações para esta semana." e depois "📘 Do livro da Governança Existencial · Princípios de Alta Performance (1º trimestre de 2027)."
+  6. Fechamento padrão (a partir dos posts de 14/12, aprovado em 06/12/2026): "🧭 Qual pilar está segurando a sua vida? Faça o diagnóstico grátis dos 4 pilares: link na bio. O resultado sai na hora, com as ações para esta semana." e depois "📘 Do livro da Governança Existencial · Princípios de Alta Performance (1º trimestre de 2027)."
   7. De 4 a 5 hashtags, a última sempre #governancaexistencial.
 - Comentário só com a frase de compromisso acima; ainda sem enquetes. Nada de Marisa. Fotos do André só no site, tratadas.
 - Bio: "Chegar ao topo sem quebrar a base. / Deus · Saúde · Família · Trabalho / 🧭 Qual pilar está te segurando? / 👇 Teste grátis de 1 minuto", com o link para o teste.
@@ -70,3 +70,17 @@ Atualizado em 05/12/2026 21h30, aprovado pelo André.
 - Pago: recomendado manter só 3 (6 princípios, 5 de Davi, 4 passos); o André decidiu em 06/12 deixar os 9 ativos até terminarem (~R$ 700 restantes, fim em 4 a 7 dias). Reavaliar no relatório de 10/12.
 - Canal do WhatsApp criado em 06/12/2026 (no WhatsApp pessoal do André; número dele não aparece): "O livro da Governança Existencial" · https://whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B . Nunca compartilhar no status pessoal. O canal do Instagram ainda não está liberado para o perfil.
 - Comentários (06/12/2026, aprovado pelo André: "Eu respondo direto"): tarefa agendada diária às 19h41 responde os comentários de outras pessoas no tom padrão (humano, curto, "Pra frente e pra cima!"), até 15 por dia; casos sensíveis vão para decisão do André. Comentários feitos em anúncios ainda não aparecem na leitura (só pelo Business Suite).
+
+## 9. Listas de princípios para crescer seguidores (aprovado pelo André em 06/12/2026: "Ótimo, organize isso")
+- Por quê: o indicador mais forte até 06/12 são os salvamentos das listas (6 princípios: 9 salvos em 58 contas alcançadas, cerca de 1 em 6, e 3 envios; os outros posts ficam entre 0 e 2). Seguidores vêm do pago; posts orgânicos alcançam ~45 contas e trouxeram 1 seguidor no total.
+- Linguagem única em todos os chats: **"diagnóstico grátis dos 4 pilares"** (o link leva ao teste de 1 minuto e, depois, ao diagnóstico completo de 20 perguntas com PDF). "Teste grátis" deixa de ser usado nas legendas novas; a bio muda só com prévia e sim do André.
+- Modelo da lista (2 por semana, ex.: 6 princípios, 5 de Davi):
+  1. Capa: a promessa da lista na faixa do meio (área segura do WhatsApp).
+  2. 1 princípio por slide: nome, referência NVI conferida e atitude da semana.
+  3. Penúltimo slide: "Salve para voltar e envie para quem precisa".
+  4. Último slide (ponte): "Qual destes princípios está mais fraco em você? Descubra no diagnóstico grátis dos 4 pilares · link na bio".
+- Legenda da lista, nesta ordem: tensão na 1ª linha → a lista → "Salve e envie para…" (alcance) → "Siga para receber 1 lista de princípios por semana" (seguidores) → linha de conexão 💬 → 🧭 diagnóstico grátis dos 4 pilares → 📘 livro → hashtags.
+- Nos posts de pilar e de jornada, a legenda padrão (seção 3) continua; só o fechamento 🧭 muda para "diagnóstico grátis dos 4 pilares".
+- Início: preparação dos posts de 14 a 18/12 (os de 07 a 10/12 já estão agendados e não mudam).
+- Pago: quando os impulsionamentos atuais terminarem, impulsionar uma lista com bom salvamento, com o objetivo "visitas ao perfil" (R$ 10 a 15 por dia), sempre com o sim do André.
+- Medir por lista: salvamentos, envios, seguidores do dia e visitas ao teste (imersao_v); comparar com a lista anterior antes de mudar a próxima.
