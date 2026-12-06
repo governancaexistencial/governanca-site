@@ -2,6 +2,7 @@
 // Envia pelo Gmail da Governança Existencial via SMTP (senha de app em GMAIL_APP_PASSWORD), sem dependências.
 import tls from "node:tls";
 import net from "node:net";
+import { DG, DGF, DGA } from "../lib/diag.mjs";
 
 const FROM = "contatogovernancaexistencial@gmail.com";
 const PDF = "https://governancaexistencial.com.br/apresentacao.pdf";
@@ -65,6 +66,76 @@ Para sair da lista, é só responder este e-mail com a palavra "sair".`;
   ].join("\r\n");
 }
 
+
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const nivel = (n) => (n <= 50 ? "Precisa de atenção" : n <= 75 ? "Em construção" : "Base firme");
+const CANAL = "https://whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B";
+
+function mensagemDiag(to, d) {
+  const K = ["deus", "saude", "familia", "trabalho"];
+  const N = {}; K.forEach((k) => { const v = parseInt(d["nota_" + k], 10); N[k] = isNaN(v) ? 0 : Math.max(0, Math.min(100, v)); });
+  const g = Math.round(K.reduce((a, k) => a + N[k], 0) / 4);
+  let lo = K[0]; K.forEach((k) => { if (N[k] < N[lo]) lo = k; });
+  const p = DG[lo], nv = nivel(N[lo]);
+  const nome = String(d.nome || "").trim().slice(0, 40);
+  const oi = nome ? `Oi, ${esc(nome)}!` : "Oi!";
+  const barras = K.map((k) => `<tr><td style="padding:5px 0;font-size:14px;width:80px">${DG[k].n}</td><td style="padding:5px 8px"><div style="background:#eee4cf;border-radius:5px;height:10px"><div style="background:${DG[k].c};width:${N[k]}%;height:10px;border-radius:5px"></div></div></td><td style="font-weight:bold;width:30px;text-align:right">${N[k]}</td></tr>`).join("");
+  const acoes = p.a[nv].map(([t, x], i) => `<p style="margin:10px 0;padding:10px 12px;background:#fbf7ee;border:1px solid #ecdfc3;border-radius:10px;font-size:15px"><b>${i + 1}. ${esc(t)}</b><br><span style="color:#3d4658">${esc(x)}</span></p>`).join("");
+  const outros = K.filter((k) => k !== lo).map((k) => { const [t, x] = DG[k].a[nivel(N[k])][0]; return `<li style="margin:6px 0"><b>${DG[k].n}:</b> ${esc(t)}. ${esc(x)}</li>`; }).join("");
+  const txt = `${nome ? "Oi, " + nome + "!" : "Oi!"}
+
+Aqui está o seu Diagnóstico dos 4 pilares (de 0 a 100):
+${K.map((k) => DG[k].n + ": " + N[k] + " (" + nivel(N[k]) + ")").join("\n")}
+Nota geral: ${g}
+
+Por onde começar: ${p.n} (${nv})
+${p.a[nv].map(([t, x], i) => (i + 1) + ". " + t + ": " + x).join("\n")}
+
+"${p.v[0]}" (${p.v[1]})
+
+${DGF}
+
+Canal do livro no WhatsApp: ${CANAL}
+Pra frente e pra cima!
+Governança Existencial · Princípios de Alta Performance
+
+${DGA}
+Para sair da lista, é só responder este e-mail com a palavra "sair".`;
+  const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
+<div style="max-width:560px;margin:0 auto;padding:28px 22px">
+<div style="height:6px;background:#a8822f;border-radius:3px"></div>
+<p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">DIAGNÓSTICO DOS 4 PILARES</p>
+<h1 style="font-family:Georgia,serif;font-size:24px;line-height:1.25;margin:0 0 10px">${oi} Aqui está o seu diagnóstico.</h1>
+<p style="font-size:15px;line-height:1.6">Nota geral: <b style="font-size:20px">${g}</b> de 100. Ela não define você; mostra por onde começar.</p>
+<table style="width:100%;border-collapse:collapse;margin:8px 0 14px">${barras}</table>
+<p style="font-size:12px;letter-spacing:1.5px;color:${p.c};font-weight:bold;margin:18px 0 0">POR ONDE COMEÇAR · ${p.n.toUpperCase()} · ${nv.toUpperCase()}</p>
+<h2 style="font-family:Georgia,serif;font-size:20px;margin:4px 0 6px">3 ações para fazer hoje</h2>
+${acoes}
+<p style="border-left:3px solid #c9a24e;padding:4px 0 4px 12px;font-family:Georgia,serif;font-style:italic;font-size:15px;line-height:1.5">“${esc(p.v[0])}”<br><span style="font-style:normal;font-family:Arial;font-size:12px;color:#a8822f;font-weight:bold">${esc(p.v[1])}</span></p>
+<p style="font-size:14px;font-weight:bold;margin:16px 0 4px">Nos outros pilares</p><ul style="padding-left:18px;font-size:14px;line-height:1.5">${outros}</ul>
+<p style="font-size:15px;line-height:1.6">${esc(DGF)}</p>
+<p style="margin:18px 0"><a href="${CANAL}" style="display:inline-block;background:#14213d;color:#f6f1e7;text-decoration:none;font-weight:bold;padding:13px 20px;border-radius:30px">Seguir o canal do livro</a></p>
+<p style="font-size:14px;line-height:1.6">O livro da Governança Existencial · Princípios de Alta Performance chega no 1º trimestre de 2027. Você fica sabendo antes de todo mundo.</p>
+<p style="font-size:16px"><b>Pra frente e pra cima!</b><br>Governança Existencial</p>
+<p style="font-size:12px;color:#8a8f99;margin-top:22px">${esc(DGA)}<br>Para sair da lista, é só responder este e-mail com a palavra "sair".</p>
+</div></body></html>`;
+  const bnd = "ge" + Date.now().toString(36);
+  return [
+    `From: =?UTF-8?B?${b64("Governança Existencial")}?= <${FROM}>`,
+    `To: <${to}>`,
+    `Reply-To: <${FROM}>`,
+    `Subject: =?UTF-8?B?${b64("Seu Diagnóstico dos 4 pilares 🧭")}?=`,
+    `Date: ${new Date().toUTCString()}`,
+    `Message-ID: <${bnd}@governancaexistencial.com.br>`,
+    "MIME-Version: 1.0",
+    `Content-Type: multipart/alternative; boundary="${bnd}"`,
+    "",
+    `--${bnd}`, "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(txt)),
+    `--${bnd}`, "Content-Type: text/html; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(html)),
+    `--${bnd}--`, "",
+  ].join("\r\n");
+}
+
 export function smtpSend({ host = "smtp.gmail.com", port = 465, plain = false, user, pass, to, data }) {
   return new Promise((resolve, reject) => {
     const sock = plain ? net.connect(port, host) : tls.connect({ host, port, servername: host });
@@ -103,12 +174,13 @@ export default async (req) => {
   try {
     const body = await req.json();
     const p = body.payload || {};
-    if (p.form_name !== "lista-imersao") return new Response("ignorado");
+    if (p.form_name !== "lista-imersao" && p.form_name !== "diagnostico") return new Response("ignorado");
     const v = String((p.data && p.data.contato) || "").trim();
     if (!isEmail(v)) return new Response("sem e-mail");
     const pass = String(process.env.GMAIL_APP_PASSWORD || "").replace(/\s+/g, "");
     if (!pass) { console.log("GMAIL_APP_PASSWORD ausente"); return new Response("sem senha"); }
-    await smtpSend({ user: FROM, pass, to: v, data: mensagem(v) });
+    const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : mensagem(v);
+    await smtpSend({ user: FROM, pass, to: v, data });
     console.log("boas-vindas enviadas");
     return new Response("enviado");
   } catch (e) {
@@ -117,4 +189,4 @@ export default async (req) => {
   }
 };
 
-export { mensagem };
+export { mensagem, mensagemDiag };

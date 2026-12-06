@@ -24,7 +24,7 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 .done #quiz,.done #prova1,.done #res{display:none}.done #ok{display:block}
 .ok{padding:16px;border-radius:16px;background:#fff;border:2px solid #c9a24e;margin-top:14px}.ok h2{font:700 1.5rem Lora,Georgia,serif;margin:0 0 4px}
 @media(max-width:360px){h1{font-size:1.6rem}.w{padding:14px 16px 36px}.bar{grid-template-columns:64px 1fr 30px}.row b small{display:none}}
-</style></head><body><div class="w">
+.dc #quiz,.dc #prova1,.dc #res,.dr #quiz,.dr #prova1,.dr #res{display:none}.dc #dc,.dr #dr{display:block}.dq{padding:12px 0;border-bottom:1px solid #eee4cf}.dq p{margin:0 0 8px;font-size:.96rem;line-height:1.4;color:#14213d}.sc{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.sc button{height:42px;border:1.5px solid #d9cdb3;background:#fff;border-radius:10px;font:600 1rem Inter,Arial,sans-serif;color:#14213d;cursor:pointer}.sc button.on{background:#14213d;border-color:#14213d;color:#fff}.lg{display:flex;justify-content:space-between;font-size:.74rem;color:#6b7280;margin-top:4px}.ph{display:flex;align-items:center;gap:8px;font:700 1.1rem/1.2 Lora,Georgia,serif;color:#14213d;margin:22px 0 2px}.ph i{width:12px;height:12px;border-radius:6px}.pg{position:sticky;top:0;background:#f6f1e7;padding:8px 0;z-index:5;font-size:.8rem;color:#6b7280}.pg b{display:block;height:6px;border-radius:3px;background:#eee4cf;margin-top:4px;overflow:hidden}.pg b s{display:block;height:100%;background:#a8822f;width:0}.dcta{border:1.5px solid #a8822f;background:#fffaf0}.ger{display:flex;align-items:center;gap:14px;margin:8px 0}.ger b{width:74px;height:74px;border-radius:37px;border:3px solid #c9a24e;display:flex;align-items:center;justify-content:center;font:700 1.7rem Lora,Georgia,serif;color:#14213d;flex:none}.dr .bar{grid-template-columns:64px 1fr 30px}.nv{font-size:.78rem;color:#6b7280}.vs{border-left:3px solid #c9a24e;padding:4px 0 4px 12px;margin:14px 0;font:italic 1rem/1.5 Lora,Georgia,serif;color:#14213d}.vs small{display:block;font:600 .78rem Inter,Arial,sans-serif;color:#a8822f;font-style:normal;margin-top:4px}</style></head><body><div class="w">
 
 <div class="by"><img src="img/andre-avatar.jpg" alt="Andre Ocana"><span><b>Andre Ocana</b> · casado há mais de 20 anos, pai da Sophia, guiado pela fé em Deus e com 30 anos de experiência no varejo. Escrevendo o livro da Governança Existencial.</span></div>
 
@@ -72,6 +72,10 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 <div id="ra"></div>
 <p class="d" style="text-align:left"><a id="rlk" href="index.html#pilares">Ler o pilar completo ›</a></p>
 
+<div class="card dcta" style="margin-top:20px"><span class="k">Quer ir mais fundo?</span>
+<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d;margin-top:4px">Diagnóstico completo dos 4 pilares</div>
+<p style="font-size:.92rem;margin:6px 0 0">20 perguntas, cerca de 4 minutos. Você recebe a sua nota de 0 a 100 em cada pilar e um PDF com as ações para começar hoje.</p>
+<button class="btn" type="button" id="dgo">Fazer o diagnóstico completo</button></div>
 <form class="card" name="lista-imersao" id="f" method="POST" action="/imersao.html?ok=1" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px">
 <input type="hidden" name="form-name" value="lista-imersao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
 <input type="hidden" name="nota_deus" id="h0"><input type="hidden" name="nota_saude" id="h1"><input type="hidden" name="nota_familia" id="h2"><input type="hidden" name="nota_trabalho" id="h3"><input type="hidden" name="pilar" id="hp">
@@ -85,6 +89,48 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 <div class="bk"><span style="display:flex;flex-direction:column;align-items:center"><img src="img/livro-3d.png" alt="Capa conceito do livro"><span style="font-size:9px;opacity:.4">Capa conceito</span></span><p><b>O livro da Governança Existencial</b><br>Princípios de Alta Performance. O método completo, da Fundação ao Legado. 1º trimestre de 2027.</p></div>
 </form>
 <button class="btn o" type="button" id="redo">Refazer o teste</button>
+</div>
+
+
+<!-- DIAGNÓSTICO COMPLETO -->
+<div id="dc" class="x">
+<span class="k" style="margin-top:14px">Diagnóstico completo · 20 perguntas</span>
+<p style="margin:4px 0 0">Responda com sinceridade, pensando nas últimas semanas. Não existe resposta certa: é só para você se conhecer melhor.</p>
+<div class="pg" id="dpg">0 de 20 respondidas<b><s id="dpb"></s></b></div>
+<div id="dqs"></div>
+<p class="err x" id="dqe">Responda as 20 perguntas para ver o seu diagnóstico.</p>
+<button class="btn" type="button" id="dver">Ver meu diagnóstico</button>
+<button class="btn o" type="button" id="dvolta">Voltar</button>
+</div>
+
+<div id="dr" class="x">
+<span class="k" style="margin-top:14px">Seu diagnóstico</span>
+<div class="ger"><b id="dgn"></b><p style="margin:0;font-size:.92rem">Nota geral, de 0 a 100. Ela não define você; mostra por onde começar.</p></div>
+<div class="bars" id="drb"></div>
+<div class="t2" id="drt"></div>
+<div id="dra"></div>
+<div class="vs" id="drv"></div>
+<div class="t2" style="font-size:1.05rem">Nos outros pilares</div>
+<div id="dro"></div>
+<form class="card" name="diagnostico" id="df" method="POST" action="/imersao.html" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px">
+<input type="hidden" name="form-name" value="diagnostico"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
+<input type="hidden" name="tipo" value="completo"><input type="hidden" name="nota_deus" id="dh0"><input type="hidden" name="nota_saude" id="dh1"><input type="hidden" name="nota_familia" id="dh2"><input type="hidden" name="nota_trabalho" id="dh3"><input type="hidden" name="pilar" id="dhp"><input type="hidden" name="nivel" id="dhn">
+<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Receba o seu diagnóstico em PDF</div>
+<p style="font-size:.92rem">Com as suas notas, as ações para hoje e as novidades do livro. Por e-mail, você recebe também uma cópia.</p>
+<input class="f" id="dnm" name="nome" autocomplete="given-name" placeholder="Seu primeiro nome" aria-label="Seu primeiro nome" style="margin-top:8px">
+<input class="f" id="dct" name="contato" required autocomplete="email" inputmode="email" placeholder="Seu e-mail ou WhatsApp" aria-label="Seu e-mail ou WhatsApp">
+<p class="err x" id="der" style="margin:-4px 0 8px">Digite um e-mail ou um WhatsApp com DDD.</p>
+<label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método (<a href="privacidade.html">privacidade</a>).</span></label>
+<button class="btn" type="submit" id="dsb">Quero o meu PDF</button>
+<p class="d">Sem custo e sem spam. Guardamos só as suas notas e o seu contato.</p>
+</form>
+<div class="card x" id="dok" style="margin-top:20px;text-align:center"><div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Pronto! 🙏</div>
+<p id="dokt" style="font-size:.92rem">Baixe o seu diagnóstico abaixo.</p>
+<button class="btn" type="button" id="dpdf">Baixar meu diagnóstico (PDF)</button>
+<a class="btn o" href="https://whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B" target="_blank" rel="noopener">Seguir o canal do livro</a>
+<p style="font-size:.9rem;margin-top:12px">Pra frente e pra cima!</p></div>
+<button class="btn o" type="button" id="drefaz">Refazer o diagnóstico</button>
+<p class="d" id="dav" style="margin-top:14px"></p>
 </div>
 
 <!-- 3. CONFIRMAÇÃO -->
@@ -122,4 +168,60 @@ else{seen(function(){T("imersao_v")});
  $("redo").addEventListener("click",function(){document.body.className="";window.scrollTo(0,0)});
  $("f").addEventListener("submit",function(e){var v=$("ct").value.trim(),d=v.replace(/\D/g,"");var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||(d.length>=10&&d.length<=13&&!/[a-z]/i.test(v));if(!ok){e.preventDefault();$("er").className="err";$("ct").focus();return}try{localStorage.setItem("ge-li-w",v)}catch(x){}});
  $("ct").addEventListener("input",function(){$("er").className="err x"})}
+var DG={"deus": {"n": "Deus", "c": "#c9a24e", "q": ["Começo o dia entregando a Deus os meus planos, antes de abrir o celular.", "Antes de uma decisão importante, paro para orar e buscar direção.", "Tenho um tempo fixo na semana para a Palavra ou para a minha comunidade de fé.", "Pratico a gratidão, mesmo nos dias difíceis.", "Minhas decisões seguem os meus valores, mesmo quando ninguém está olhando."], "f": "A inteligência te coloca na mesa; a sabedoria te mantém nela.", "v": ["Entregue o seu caminho ao Senhor; confie nele, e ele agirá.", "Salmos 37:5 · NVI"], "a": {"Precisa de atenção": [["Entregue o dia primeiro", "Cinco minutos de oração antes de abrir o celular."], ["Um salmo por dia", "Leia com calma, sem pressa. Comece pelo Salmo 23."], ["Pare antes de decidir", "Pergunte: isso fortalece ou quebra a minha base?"]], "Em construção": [["Agende o encontro", "Coloque na agenda um horário fixo semanal com Deus."], ["Tenha conselheiros leais", "Gente que diz a verdade, não só o que você quer ouvir."], ["Três gratidões", "Antes de dormir, escreva três motivos para agradecer."]], "Base firme": [["Ore por alguém", "Pergunte a uma pessoa próxima como pode orar por ela."], ["Testemunhe", "Conte a alguém o que Deus tem feito na sua vida."], ["Mantenha a constância", "Fé firme se cultiva todos os dias, também nos tempos bons."]]}, "nq": ""}, "saude": {"n": "Saúde", "c": "#3f8a5c", "q": ["Durmo o suficiente para acordar descansado na maioria dos dias.", "Movimento o corpo (caminhada, treino ou esporte) pelo menos três vezes por semana.", "Faço as refeições com atenção, sem pular por causa da correria.", "Meus exames de rotina estão em dia.", "Tenho pausas de verdade para descansar a mente."], "f": "Sem saúde, não há governo; há apenas sobrevivência.", "v": ["Será inútil levantar cedo e dormir tarde, trabalhando arduamente por alimento. O SENHOR concede o sono àqueles a quem ele ama.", "Salmos 127:2 · NVI"], "a": {"Precisa de atenção": [["Durma no horário", "Defina a hora de deitar e proteja-a como uma reunião."], ["Mova o corpo hoje", "Uma caminhada de 20 minutos já muda o dia."], ["Marque o exame adiado", "Aquele que você vem empurrando há meses."]], "Em construção": [["Treino na agenda", "Coloque três treinos na semana, com dia e hora."], ["Prepare na véspera", "Deixe as refeições do dia seguinte encaminhadas."], ["Pausa sem tela", "Dez minutos longe do celular no meio do dia."]], "Base firme": [["Treine junto", "Convide alguém da família para treinar com você."], ["Planeje o ano", "Revise os exames deste ano e marque os do próximo."], ["Proteja o descanso", "Também nas semanas de pico, quando é mais difícil."]]}, "nq": ""}, "familia": {"n": "Família", "c": "#5b7fc4", "q": ["Faço ao menos uma refeição por dia com a família, sem celular na mesa.", "Quem eu amo recebe o meu melhor tempo, não só o que sobra.", "Converso de verdade com quem mora comigo e ouço mais do que falo.", "Cumpro os combinados com a família como cumpro os do trabalho.", "Minha família vê, na prática, que vem antes do trabalho."], "f": "A família não é a área que você sacrifica pela alta performance; é o motor que gera a alta performance.", "v": ["Se não for o SENHOR o construtor da casa, será inútil trabalhar na construção.", "Salmos 127:1 · NVI"], "a": {"Precisa de atenção": [["Mesa sem celular", "Hoje, uma refeição com todos à mesa e as telas fora."], ["Pergunte e ouça", "\"Como posso estar mais presente?\" Depois, só escute."], ["Bloqueie a agenda", "Reserve nesta semana um horário fixo só para a família."]], "Em construção": [["Faça um combinado", "Negocie tempo com quem você ama, como negocia orçamentos."], ["Programa escolhido por eles", "Um passeio simples no fim de semana."], ["Trabalho fica na porta", "Ao chegar, trinta minutos de presença total."]], "Base firme": [["Bilhete de gratidão", "Escreva para alguém da sua casa."], ["Passe adiante", "Conte uma história ou ensine um valor a quem você ama."], ["Agenda da família primeiro", "Depois, a do trabalho."]]}, "nq": "Se você mora sozinho, pense nas pessoas mais próximas."}, "trabalho": {"n": "Trabalho", "c": "#b5683a", "q": ["Sei por que faço o que faço e vejo propósito no meu trabalho.", "Entrego o que prometo, no prazo e com qualidade.", "Levo soluções, não só problemas, ao meu líder e aos colegas.", "Ajudo outras pessoas a crescer, ensinando o que eu sei.", "Consigo encerrar o expediente e estar presente fora dele."], "f": "O topo é apenas a soma das entregas bem-feitas que você realizou quando ninguém estava aplaudindo.", "v": ["Você já observou um homem habilidoso em seu trabalho? Será promovido ao serviço real; não trabalhará para gente obscura.", "Provérbios 22:29 · NVI"], "a": {"Precisa de atenção": [["Comece pelo que importa", "Liste as três entregas que mais geram valor e comece por elas."], ["Leve solução", "Nunca leve um problema sem ao menos uma proposta."], ["Feche uma caixinha por dia", "Terminar o que começou é libertador."]], "Em construção": [["Peça retorno", "Pergunte ao seu líder, com sinceridade, o que melhorar."], ["Ensine algo seu", "Compartilhe com um colega o que só você sabe."], ["Hora de encerrar", "Defina quando o dia de trabalho termina e cumpra."]], "Base firme": [["Seja mentor", "Acompanhe alguém que está começando."], ["Cuide do ritmo", "Confira se ele respeita a sua base: fé, saúde e família."], ["Excelência silenciosa", "Sirva bem também quando ninguém estiver aplaudindo."]]}, "nq": ""}};var DGI="Toda mudança começa por dentro. Veja onde está a sua base hoje e por onde começar.";var DGF="Escolha uma ação e comece hoje. Deus guia cada passo de quem se dispõe a caminhar. Refaça o diagnóstico em 30 dias e veja o quanto avançou.";var DGA="Este diagnóstico é uma reflexão pessoal. Não substitui orientação médica, psicológica ou financeira.";
+var DK=["deus","saude","familia","trabalho"],DR={};
+function dnv(n){return n<=50?"Precisa de atenção":n<=75?"Em construção":"Base firme"}
+function dbuild(){var h="",i=0;DK.forEach(function(k){var p=DG[k];h+='<div class="ph"><i style="background:'+p.c+'"></i>'+p.n+'</div>'+(p.nq?'<p class="nv" style="margin:2px 0 0">'+esc(p.nq)+'</p>':'');
+ p.q.forEach(function(q,j){var id=k+j;h+='<div class="dq"><p>'+esc(q)+'</p><div class="sc" data-q="'+id+'">';for(var v=1;v<=5;v++)h+='<button type="button" data-v="'+v+'">'+v+'</button>';h+='</div><div class="lg"><span>Nunca</span><span>Sempre</span></div></div>';i++})});
+ $("dqs").innerHTML=h;$("dqs").addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;var g=b.parentNode;[].forEach.call(g.children,function(x){x.className=""});b.className="on";DR[g.getAttribute("data-q")]=+b.getAttribute("data-v");var n=Object.keys(DR).length;$("dpg").firstChild.nodeValue=n+" de 20 respondidas";$("dpb").style.width=(n*5)+"%";$("dqe").className="err x";if(n===1)T("diag_ini")})}
+function dcalc(){var o={};DK.forEach(function(k){var s=0;for(var j=0;j<5;j++)s+=DR[k+j];o[k]=Math.round((s-5)/20*100)});return o}
+var DN={};
+function dshow(){DN=dcalc();var g=Math.round((DN.deus+DN.saude+DN.familia+DN.trabalho)/4),lo=DK[0];DK.forEach(function(k){if(DN[k]<DN[lo])lo=k});var p=DG[lo],nv=dnv(DN[lo]);
+ $("dgn").textContent=g;var b="";DK.forEach(function(k){b+='<div class="bar"><span>'+DG[k].n+'</span><i><s style="width:'+DN[k]+'%;background:'+DG[k].c+'"></s></i><em>'+DN[k]+'</em></div>'});$("drb").innerHTML=b;
+ $("drt").textContent="Por onde começar: "+p.n+" · "+nv;var a="";p.a[nv].forEach(function(x,j){a+='<div class="ac"><span class="n" style="background:'+p.c+'">'+(j+1)+'</span><div><b>'+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div></div>'});$("dra").innerHTML=a;
+ $("drv").innerHTML="“"+esc(p.v[0])+"”<small>"+esc(p.v[1])+"</small>";
+ var o="";DK.forEach(function(k){if(k===lo)return;var q=DG[k],x=q.a[dnv(DN[k])][0];o+='<div class="ac"><span class="n" style="background:'+q.c+'">•</span><div><b>'+q.n+' · '+esc(x[0])+'</b><span>'+esc(x[1])+'</span></div></div>'});$("dro").innerHTML=o;
+ DK.forEach(function(k,i){$("dh"+i).value=DN[k]});$("dhp").value=p.n;$("dhn").value=nv;$("dav").textContent=DGA;
+ DN._lo=lo;DN._g=g;document.body.className="dr";window.scrollTo(0,0);T("diag_res")}
+function MP(){var P=[],C,K=2.8346;function Y(y){return(842-y*K).toFixed(2)}
+ function enc(t){var o="";for(var i=0;i<t.length;i++){var c=t.charCodeAt(i),ch=t[i];if(ch=="“")c=147;else if(ch=="”")c=148;else if(ch=="–")c=150;else if(ch=="—")c=151;else if(ch=="’")c=146;else if(c>255)c=63;if(c==40||c==41||c==92)o+="\\";o+=String.fromCharCode(c)}return o}
+ var me={page:function(){C=[];P.push(C)},col:function(c){C.push((c[0]/255).toFixed(3)+" "+(c[1]/255).toFixed(3)+" "+(c[2]/255).toFixed(3)+" rg")},
+ rect:function(x,y,w,h,c){me.col(c);C.push((x*K).toFixed(2)+" "+Y(y+h)+" "+(w*K).toFixed(2)+" "+(h*K).toFixed(2)+" re f")},
+ circ:function(x,y,r,c){me.col(c);var k=.5523,X=x*K,YY=842-y*K,R=r*K,a=R*k;C.push((X+R)+" "+YY+" m "+(X+R)+" "+(YY+a)+" "+(X+a)+" "+(YY+R)+" "+X+" "+(YY+R)+" c "+(X-a)+" "+(YY+R)+" "+(X-R)+" "+(YY+a)+" "+(X-R)+" "+YY+" c "+(X-R)+" "+(YY-a)+" "+(X-a)+" "+(YY-R)+" "+X+" "+(YY-R)+" c "+(X+a)+" "+(YY-R)+" "+(X+R)+" "+(YY-a)+" "+(X+R)+" "+YY+" c f")},
+ text:function(t,x,y,sz,f,c,w){me.col(c||[29,36,51]);var mx=w?Math.floor(w*K/(sz*(f==2||f==4?.56:.51))):999,ws=String(t).split(" "),ln=[],l="";ws.forEach(function(v){if((l+" "+v).trim().length>mx&&l){ln.push(l);l=v}else l=(l?l+" ":"")+v});if(l)ln.push(l);
+  ln.forEach(function(s,i){C.push("BT /F"+(f||1)+" "+sz+" Tf 1 0 0 1 "+(x*K).toFixed(2)+" "+Y(y+i*sz*.45)+" Tm ("+enc(s)+") Tj ET")});return y+ln.length*sz*.45},
+ save:function(nm){var o=[],off=[],b="%PDF-1.4\n",n=0;function add(s){off.push(b.length);n++;b+=n+" 0 obj\n"+s+"\nendobj\n";return n}
+  var fs=["Helvetica","Helvetica-Bold","Helvetica-Oblique","Helvetica-BoldOblique"].map(function(f){return add("<< /Type /Font /Subtype /Type1 /BaseFont /"+f+" /Encoding /WinAnsiEncoding >>")});
+  var res="<< /Font << /F1 "+fs[0]+" 0 R /F2 "+fs[1]+" 0 R /F3 "+fs[2]+" 0 R /F4 "+fs[3]+" 0 R >> >>",kids=[],pagesId=n+2*P.length+1;
+  P.forEach(function(pg){var st=pg.join("\n"),c=add("<< /Length "+st.length+" >>\nstream\n"+st+"\nendstream");kids.push(add("<< /Type /Page /Parent "+pagesId+" 0 R /MediaBox [0 0 595.28 842] /Resources "+res+" /Contents "+c+" 0 R >>"))});
+  add("<< /Type /Pages /Kids ["+kids.map(function(k){return k+" 0 R"}).join(" ")+"] /Count "+kids.length+" >>");var cat=add("<< /Type /Catalog /Pages "+pagesId+" 0 R >>");
+  var x=b.length;b+="xref\n0 "+(n+1)+"\n0000000000 65535 f \n"+off.map(function(v){return("0000000000"+v).slice(-10)+" 00000 n \n"}).join("")+"trailer\n<< /Size "+(n+1)+" /Root "+cat+" 0 R >>\nstartxref\n"+x+"\n%%EOF";
+  var u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i)&255;var url=URL.createObjectURL(new Blob([u],{type:"application/pdf"})),a=document.createElement("a");a.href=url;a.download=nm;document.body.appendChild(a);a.click();setTimeout(function(){a.remove()},500);window.__dpdf=b}};return me}
+function hx(c){return[parseInt(c.substr(1,2),16),parseInt(c.substr(3,2),16),parseInt(c.substr(5,2),16)]}
+function dpdf(){var J=MP(),W=210,M=18,y,nm=($("dnm").value||"").trim(),lo=DN._lo,p=DG[lo],nv=dnv(DN[lo]),NV=[19,33,61],CR=[246,241,231],CZ=[205,211,223],DO=[168,130,47],GR=[61,70,88],LG=[138,143,153];
+ J.page();J.rect(0,0,W,297,[246,241,231]);J.rect(0,0,W,86,NV);J.text("GOVERNANÇA EXISTENCIAL",M,16,9,2,[201,162,78]);
+ y=J.text("Diagnóstico dos 4 pilares"+(nm?" de "+nm:""),M,32,21,2,CR,W-2*M);y=J.text(DGI,M,y+3,11,1,CZ,W-2*M);
+ J.circ(M+13,y+15,12.5,[201,162,78]);J.circ(M+13,y+15,11.3,NV);var gs=String(DN._g);J.text(gs,M+13-gs.length*3.4,y+18.5,22,2,CR);J.text("Nota geral, de 0 a 100. Ela não define você; mostra por onde começar.",M+32,y+14,10,1,CZ,W-2*M-32);
+ y=98;DK.forEach(function(k){J.text(DG[k].n,M,y+3.5,11,2);J.rect(M+28,y,110,4,[238,228,207]);if(DN[k]>0)J.rect(M+28,y,Math.max(2,110*DN[k]/100),4,hx(DG[k].c));J.text(String(DN[k]),M+142,y+3.8,12,2);J.text(dnv(DN[k]),M+152,y+3.6,8,1,[107,114,128]);y+=10});
+ y+=6;y=J.text("POR ONDE COMEÇAR · "+p.n.toUpperCase()+" · "+nv.toUpperCase(),M,y,9,2,hx(p.c));y=J.text("3 ações para fazer hoje",M,y+4,16,2,NV);y+=1;
+ p.a[nv].forEach(function(x,j){J.rect(M,y,W-2*M,16,[255,255,255]);J.rect(M,y,1.5,16,hx(p.c));J.circ(M+8,y+8,3.6,hx(p.c));J.text(String(j+1),M+6.9,y+9.5,10,2,[255,255,255]);J.text(x[0],M+15,y+6.5,11,2,NV);J.text(x[1],M+15,y+12,9.5,1,GR,W-2*M-20);y+=19});
+ J.rect(M,y+2,1,22,[201,162,78]);var yv=J.text("“"+p.v[0]+"”",M+5,y+7,11,3,NV,W-2*M-8);J.text(p.v[1],M+5,yv+1,8.5,2,DO);
+ J.text(DGA,M,284,8,1,LG,W-2*M);
+ J.page();J.rect(0,0,W,297,[246,241,231]);y=22;y=J.text("NOS OUTROS PILARES",M,y,9,2,DO);y+=3;
+ DK.forEach(function(k){if(k===lo)return;var x=DG[k].a[dnv(DN[k])][0];J.circ(M+2,y-1.2,2,hx(DG[k].c));y=J.text(DG[k].n+" · "+dnv(DN[k]),M+7,y,11,2,NV);y=J.text(x[0]+": "+x[1].charAt(0).toLowerCase()+x[1].slice(1),M+7,y+1,10,1,GR,W-2*M-8);y+=5});
+ y=J.text("“"+p.f+"”",M,y+6,12,3,NV,W-2*M);y=J.text("Governança Existencial · Princípios de Alta Performance",M,y+1,8.5,1,LG);
+ y=J.text(DGF,M,y+10,11,1,GR,W-2*M);
+ J.rect(M,y+8,W-2*M,38,NV);J.text("EM BREVE · 1º TRIMESTRE DE 2027",M+6,y+17,8.5,2,[201,162,78]);J.text("O livro da Governança Existencial",M+6,y+25,14,2,CR);J.text("Princípios de Alta Performance. O método para chegar ao topo sem quebrar a base.",M+6,y+32,9.5,1,CZ,W-2*M-12);
+ y+=56;y=J.text("Canal do livro no WhatsApp: whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B",M,y,9.5,1,NV,W-2*M);y=J.text("Instagram: @governancaexistencial · governancaexistencial.com.br",M,y+1,9.5,1,NV,W-2*M);
+ J.text("Pra frente e pra cima!",M,y+10,15,4,DO);J.text(DGA,M,284,8,1,LG,W-2*M);
+ J.save("diagnostico-4-pilares"+(nm?"-"+nm.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-"):"")+".pdf");T("diag_pdf")}
+$("dgo").addEventListener("click",function(){if(!$("dqs").innerHTML)dbuild();document.body.className="dc";window.scrollTo(0,0);T("diag_v")});
+$("dvolta").addEventListener("click",function(){document.body.className="res";window.scrollTo(0,0)});
+$("dver").addEventListener("click",function(){if(Object.keys(DR).length<20){$("dqe").className="err";var f=[].filter.call(document.querySelectorAll(".sc"),function(g){return !DR[g.getAttribute("data-q")]})[0];if(f)f.scrollIntoView({block:"center"});return}dshow()});
+$("drefaz").addEventListener("click",function(){DR={};$("dqs").innerHTML="";dbuild();$("dpg").firstChild.nodeValue="0 de 20 respondidas";$("dpb").style.width="0";$("df").className="card";$("dok").className="card x";document.body.className="dc";window.scrollTo(0,0)});
+$("dct").addEventListener("input",function(){$("der").className="err x"});
+$("df").addEventListener("submit",function(e){e.preventDefault();var v=$("dct").value.trim(),d=v.replace(/\D/g,""),em=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);if(!(em||(d.length>=10&&d.length<=13&&!/[a-z]/i.test(v)))){$("der").className="err";$("dct").focus();return}
+ $("dsb").disabled=true;$("dsb").textContent="Enviando...";var fd=new FormData($("df"));
+ fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(fd).toString()}).catch(function(){}).then(function(){$("df").className="card x";$("dokt").textContent=em?"Enviamos uma cópia para o seu e-mail. Baixe também agora:":"Baixe o seu diagnóstico abaixo.";$("dok").className="card";T("imersao_ok");dpdf()})});
+$("dpdf").addEventListener("click",dpdf);
 </script></body></html>
