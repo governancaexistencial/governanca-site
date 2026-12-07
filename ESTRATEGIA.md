@@ -102,3 +102,26 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 - Este arquivo é a única fonte. O Muse e outros chats recebem o dossiê gerado a partir dele (DOSSIE-MUSE.md, nesta pasta) e devolvem propostas, não decisões.
 - Toda análise externa é conferida com os nossos números antes de entrar aqui; o que não tiver dado ou fonte vira teste medido, não regra. Exemplo de 06/12: o Muse acertou o horário noturno, a chamada única e os limites, mas errou os dias e os 3 posts por semana.
 - Desafio mútuo: o Muse critica o que fazemos aqui (conteúdo, oferta, funil) e nós criticamos o que vem de lá, sempre com dado, fonte ou teste.
+
+## 12. Plano oficial até o lançamento (aprovado pelo André em 07/12/2026)
+- Nota do projeto em 07/12: 7/10 (execução 8, resultado 5). Gargalo: transformar seguidor em lista. Verdade central: artes sem rosto constroem audiência, mas livro e high ticket se vendem com pessoa; o André entra em cena aos poucos a partir de janeiro (voz, depois rosto).
+- Datas: livro em MARÇO DE 2027 (aprovação final do texto em 22/01, pré-venda em fevereiro); IMERSÃO PILOTO GRATUITA em 30/01/2027 (sábado, 10 a 15 pessoas, meta de 8 depoimentos em vídeo); 1ª turma paga logo após o lançamento (abr–jun/27); grupo de conselho high ticket no 2º semestre de 2027.
+- Dezembro: conversão. Medir o funil do diagnóstico (diag_v → diag_ini → diag_res → cadastro) e ajustar uma coisa por vez até 5% de quem visita o link entrar na lista.
+- Janeiro: LinkedIn pessoal ("escrevendo o livro") e a voz do André; piloto em 30/01.
+- Fevereiro: pré-venda do livro para a lista; alinhamento interno com a empresa antes de vender a imersão.
+- Imersão recalibrada: o kit existente (apresentação v15, caderno de 32 páginas, dossiê do facilitador; conversa "Avaliação de proposta de livro e programa de mentoria") ganha uma cena da família (estilo "A gente chegou") abrindo cada bloco.
+- Apps: um app só no ecossistema, o Essencial GF (governança financeira; pilar Trabalho, etapa Blindagem). O Essencial antigo de assinaturas vira a porta de entrada dentro dele.
+- Investimento: anúncios de R$ 20 a 30 por dia, concentrados no melhor post; aumentar só quando a conversão chegar a 5% e então trocar o objetivo para cadastro no diagnóstico. Livro: R$ 14.800 (Catia, 4 parcelas).
+- Canais: Instagram, canal do WhatsApp, e-mail; LinkedIn pessoal a partir de janeiro; audiência emprestada (podcasts e perfis de liderança cristã, posts em colaboração) perto do lançamento. Sem TikTok/YouTube por agora.
+- Parcerias: nenhuma sociedade até ter livro e piloto; depois, conversar de igual para igual (Instituto Destiny, Bússola ou outro).
+- Material da Arlete: 4 slides finais do projeto (fonte /home/claude/plano-ge/slides.py), para juntar no fim do PDF do plano da família.
+
+## 13. Pilares no conteúdo (aprovado pelo André em 07/12/2026)
+- Leitura em 07/12: Família 8 (envios: "A gente chegou" 20 envios e 340 contas), Deus 8 (engaja, é o diferencial; risco de virar perfil devocional e atrair quem não compra imersão), Trabalho/alta performance 6 (listas mais salvas; maior potencial com o público), Saúde 3 (tímido, sem ângulo).
+- Deus é a BASE, não o tema: aparece em todo post (versículo, direção, sabedoria); post só devocional no máximo 1 por semana (domingo).
+- Trabalho/alta performance cresce: listas com as ferramentas próprias do livro (Filtro Transmutador, Método Neemias, Matriz do Combinado, Matriz de Multiplicação, Termômetro da Retirada, Lente do Valor Acumulado), sempre conferidas no rascunho do livro (artifact 6d9fddbf-5bb0-462e-8c31-f544d2320d1e), sem inventar passos.
+- Saúde vira "energia para decidir bem" (performance do líder: sono, energia, foco, agenda), com base no Salmo 127:2 (NVI) e na frase do livro "Sem saúde, não há governo; há apenas sobrevivência".
+- Família: 1 história ilustrada por semana com a família de personagens (pai de camiseta e calça pretas, mãe, filha de 10 anos, pugs Bart e Guerreiro), imagens geradas pelo André no Gemini com a imagem base anexada; diálogos ELE/ELA na faixa creme; respostas dela sempre de presença e amor.
+- Semana padrão (5 posts, 18h30): 2 Trabalho/alta performance, 1 Família (história), 1 Saúde (energia), 1 Deus (domingo).
+- Verificar o público no app (Painel profissional > Público): se a faixa de 35 a 54 anos ficar abaixo da metade, puxar mais para alta performance.
+
