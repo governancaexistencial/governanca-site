@@ -123,5 +123,5 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 - Saúde vira "energia para decidir bem" (performance do líder: sono, energia, foco, agenda), com base no Salmo 127:2 (NVI) e na frase do livro "Sem saúde, não há governo; há apenas sobrevivência".
 - Família: 1 história ilustrada por semana com a família de personagens (pai de camiseta e calça pretas, mãe, filha de 10 anos, pugs Bart e Guerreiro), imagens geradas pelo André no Gemini com a imagem base anexada; diálogos ELE/ELA na faixa creme; respostas dela sempre de presença e amor.
 - Semana padrão (5 posts, 18h30): 2 Trabalho/alta performance, 1 Família (história), 1 Saúde (energia), 1 Deus (domingo).
-- Verificar o público no app (Painel profissional > Público): se a faixa de 35 a 54 anos ficar abaixo da metade, puxar mais para alta performance.
+- Público conferido em 07/12 (print do app, 693 seguidores, 30 dias): 35-44 = 38,0% e 45-54 = 38,9% (77% no alvo); 25-34 = 9,4%, 55-64 = 9,9%, 65+ = 3,4%, 18-24 = 0,4%; 57% homens e 43% mulheres; cidades espalhadas (SP 5,2%, RJ 4,2%, Fortaleza 3%, Salvador 2%, Carapicuíba 2%). Idade no alvo: manter o público dos anúncios. Pico de atividade no domingo entre 12h e 21h (maior às 15h); 18h30 segue valendo. Rever o público quando passar de 1.500 seguidores.
 
