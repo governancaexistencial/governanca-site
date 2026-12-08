@@ -125,3 +125,12 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 - Semana padrão (5 posts, 18h30): 2 Trabalho/alta performance, 1 Família (história), 1 Saúde (energia), 1 Deus (domingo).
 - Público conferido em 07/12 (print do app, 693 seguidores, 30 dias): 35-44 = 38,0% e 45-54 = 38,9% (77% no alvo); 25-34 = 9,4%, 55-64 = 9,9%, 65+ = 3,4%, 18-24 = 0,4%; 57% homens e 43% mulheres; cidades espalhadas (SP 5,2%, RJ 4,2%, Fortaleza 3%, Salvador 2%, Carapicuíba 2%). Idade no alvo: manter o público dos anúncios. Pico de atividade no domingo entre 12h e 21h (maior às 15h); 18h30 segue valendo. Rever o público quando passar de 1.500 seguidores.
 
+
+## 14. Diagnóstico de 08/12 e ajustes (aprovado pelo André: "Fechado. Pode se organizar para isso")
+- Números (30 dias, incluem anúncio): 850 seguidores (+754), 54 mil visualizações. Posts com anúncio: 1.300 a 15.500 visualizações; sem anúncio: 140 a 160. Crescimento depende do pago.
+- Funciona: listas de princípios geram SALVOS (6 princípios: 150; 5 princípios de Davi: 77); história de família ilustrada gera ENVIOS e comentários (A gente chegou: 21 envios, 10 comentários); versículo com anúncio gera visitas baratas ao perfil (Salmo 37: 2.818) mas pouco vínculo (6 salvos).
+- Não funciona: cartão de frase solta (Saúde: 0 salvos; Salmo 18: 4), esquema "4 passos" (570 visitas, 7 interações). Parar de fazer cartão de frase solta.
+- Gargalo: 850 seguidores e 1 cadastro real. O problema é a passagem Instagram → diagnóstico, não alcance.
+- Semana fixa a partir de 11/12: 2 listas de princípios (Trabalho/alta performance), 1 história de família ilustrada (série ELE/ELA; próxima cena: oração da Sophia na hora de dormir), 1 Saúde em lista, 1 Deus no domingo.
+- Anúncio: quando o atual acabar (~12/12), testar 1 anúncio com destino direto ao diagnóstico (imersao.html), R$ 15/dia, 35-55 anos, criativo = 6 princípios ou baterias. Métrica: custo por diagnóstico (diag_res / formulário), não por seguidor.
+- Perfil: fixar "6 princípios" e "A gente chegou"; destaque "Diagnóstico" com o story das baterias.
