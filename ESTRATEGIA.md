@@ -13,7 +13,7 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 ## 1. Quem somos e a promessa
 - Marca: Governança Existencial. Promessa: **Chegar ao topo sem quebrar a base.**
 - Pilares, nesta ordem: Deus, Saúde, Família e Trabalho. Prosperidade é consequência, não pilar.
-- Público: líderes e executivos cristãos de 35 a 55 anos, homens e mulheres, que cresceram no trabalho e sentem Saúde ou Família abaixo de 7. Não é público agora: início de carreira, quem busca enriquecimento rápido, quem quer motivação sem fé.
+- Público (ajustado pelo André em 09/12): vale para todos, sem citar religião ("cristãos" saiu). Núcleo: líderes, executivos e empreendedores de 35 a 55 anos, homens e mulheres, que cresceram no trabalho e sentem Saúde ou Família abaixo de 7. Turmas especiais para quem está começando: organizar a vida cedo, ganhar visão e praticar os princípios que levam a outro nível. Não é público: quem busca enriquecimento rápido.
 - Diferencial: um executivo que vive os 4 pilares na prática (a "prova viva"), com Deus como 1º pilar e a história de Davi (ungido jovem, rei aos 30; entre a unção e o trono, construiu a base). Não é mais um perfil de versículo. Não copiar "Saúde, família e trabalho. Não inverta a ordem" (Joel Jota) nem o tom agressivo de Pablo Marçal.
 
 ## 2. A oferta (o que pedimos à pessoa)
