@@ -141,3 +141,11 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 - 70% em "visitas ao site" levando direto para governancaexistencial.com.br/imersao (diagnóstico); 30% em alcance/visitas ao perfil, só em posts que já performam no orgânico.
 - Base da decisão (prints de 09/12): seguidores 292 → 1.023 desde 05/12, com ~R$ 454 em anúncios (~R$ 0,62 por seguidor, estimativa com orgânico); "4 passos" (visitas ao site) = 485 visitas por R$ 38,49. "Visitas ao perfil" aparece 0 no painel: medir esses anúncios pelos seguidores.
 - Métrica de sucesso: diag_ini e cadastros (lista-imersao e diagnostico), não seguidores.
+
+### Anúncios no automático (decisão do André em 11/12/2026, 07h46)
+- O chat principal cuida dos anúncios sozinho por 4 semanas: de 11/12/2026 a 07/01/2027. Depois disso, só com nova autorização.
+- Teto rígido: R$ 150 por semana (semanas de sexta a quinta, começando em 11/12), no máximo R$ 600 no total. Nunca passar.
+- O chat decide o que turbinar (regra 70/30: 70% visitas ao site para /imersao, 30% alcance em posts que já performam no orgânico) e pausa o que não performa. Se não fizer sentido, ajusta o post.
+- Todo anúncio com orçamento total e data de fim definidos (nada de orçamento diário sem fim).
+- Relatório diário ao André às 20h com o gasto do dia, da semana e do total.
+- Comentários: o chat responde todos no tom combinado e só mostra ao André os delicados (crítica, dúvida pessoal, pedido de contato).
