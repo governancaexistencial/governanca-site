@@ -149,3 +149,4 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 - Todo anúncio com orçamento total e data de fim definidos (nada de orçamento diário sem fim).
 - Relatório diário ao André às 20h com o gasto do dia, da semana e do total.
 - Comentários: o chat responde todos no tom combinado e só mostra ao André os delicados (crítica, dúvida pessoal, pedido de contato).
+- Aprendizado dos anúncios (prints de 11/12): "Como governar a sua vida em 4 passos" (visitas ao site) = 554 visitas por R$ 51,61 (R$ 0,09/visita), o melhor de todos; alcance mais barato = "Entregue o seu caminho" (R$ 8,70 por mil). "Visitas ao perfil" mostra 0 em todos (falha de medição): medir por seguidores. Anúncios de mensagem ~R$ 9/conversa: não renovar (ManyChat faz de graça). Modelo a repetir: imagem do método + "descubra o seu pilar" + link direto para /imersao (arte insta-media/ad-4passos-diag.jpg).
