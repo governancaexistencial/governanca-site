@@ -156,3 +156,14 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 - Todo conteúdo do livro (método em 3 partes: Jornada, Pilares, Princípios; histórias e o que pode ser publicado; frases aprovadas; ferramentas com crédito; pendências com a Catia) vem do Claude Doc "Base do livro · Governança Existencial": https://claude.ai/artifact/C3VaFv2rkWi3P8JJLvbQGB (mantido pelo chat do livro). Antes de criar post, página ou anúncio com conteúdo do livro, ler essa base. O doc é privado: nada dele vai para este repositório (que é público) sem estar marcado como publicável.
 - Promessa: chegar ao topo e prosperar sem perder a base.
 - Versículos (decisão do André em 12/12/2026): livro, posts, site e app usam a Almeida Revista e Corrigida (ARC), sempre conferida na web e citada como "ARC". Substitui a NVI daqui para frente (posts antigos ficam como estão).
+
+## 15. Proteger o projeto (decisão do André em 12/12/2026: "Proteja o projeto... Ajuste o que precisar. E sempre critique os pontos")
+Diagnóstico do chat principal (12/12): a direção está certa (promessa clara, livro em 3 partes, diagnóstico com valor real), mas o projeto está espalhado, muda rápido demais e mede pouco. O gargalo é visita → cadastro, não alcance.
+- **Meta única de 12/12/2026 a 07/01/2027:** cadastros reais (formulários lista-imersao + diagnostico, sem testes do André). O número-alvo sai da avaliação de 12/12 à noite. Métrica de dinheiro = custo por cadastro; visita barata sozinha não é resultado.
+- **Essencial GF congelado para novidades até 07/01/2027:** só correção de erro ou pedido explícito do André. Motivo: 9 publicações num dia e créditos do Netlify esgotados; cada novidade tira energia do livro e da lista.
+- **/imersao: no máximo 1 mudança por semana**, medida (imersao_int ÷ imersao_v, diag_ini, cadastros) antes da próxima.
+- **Ritmo que não quebra a base:** mensagens, publicações e pedidos de aprovação da GE entre 18h e 22h (fim de semana livre de manhã). Depois das 22h só tarefas silenciosas ou erro que quebre algo. Coerência com a promessa do livro.
+- **Lista não pode esfriar até março:** preparar 3 a 4 e-mails curtos (um por pilar + prévia do livro), só depois do sim do André.
+- **Anúncios:** quando existir a Página do Facebook, medir e otimizar por cadastro (evento de cadastro no site, com aviso na privacidade), não por visita.
+- **Conteúdo:** mantém a semana da seção 14 (listas geram salvos; história da família ilustrada gera envios). Post que for turbinado já nasce sem "comente"/"envie".
+- **Crítica sempre:** todo chat aponta o risco e a alternativa antes de executar, inclusive quando o pedido vem do André; registra a decisão aqui.
