@@ -155,3 +155,4 @@ Atualizado em 06/12/2026 17h40, aprovado pelo André ("Confio na sua recomendaç
 ### Fonte única do livro (12/12/2026)
 - Todo conteúdo do livro (método em 3 partes: Jornada, Pilares, Princípios; histórias e o que pode ser publicado; frases aprovadas; ferramentas com crédito; pendências com a Catia) vem do Claude Doc "Base do livro · Governança Existencial": https://claude.ai/artifact/C3VaFv2rkWi3P8JJLvbQGB (mantido pelo chat do livro). Antes de criar post, página ou anúncio com conteúdo do livro, ler essa base. O doc é privado: nada dele vai para este repositório (que é público) sem estar marcado como publicável.
 - Promessa: chegar ao topo e prosperar sem perder a base.
+- Versículos (decisão do André em 12/12/2026): livro, posts, site e app usam a Almeida Revista e Corrigida (ARC), sempre conferida na web e citada como "ARC". Substitui a NVI daqui para frente (posts antigos ficam como estão).
