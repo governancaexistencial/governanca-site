@@ -14,3 +14,8 @@ Fonte: YouVersion, Versículo do Ano (o versículo mais compartilhado, marcado e
 - 2023 · Isaías 41:10 (e 2021 = Mateus 6:33): https://research.lifeway.com/2024/01/10/online-bible-reading-continued-to-increase-in-2023/
 - 2022 · Isaías 41:10: https://christianpost.com/news/youversion-reveals-top-bible-verse-for-2024.html (cita 2022, 2020 e 2018)
 - 2021 · Mateus 6:33: https://www.klove.com/news/faith/whats-the-2021-bible-verse-of-the-year-youversion-analyzed-billions-of-app-activities-27801
+
+## Post "O livro e o método" (Instagram, previsto 14/12/2026)
+Fonte: Onze e Icatu Seguros, Raio-X da Saúde Financeira dos Brasileiros, 5ª edição (jul/2026), 8.391 pessoas (26/05 a 01/06/2026). Dinheiro 42% como maior preocupação; saúde 22%; família 15%; violência 10%; política 6%; trabalho 5%.
+  - https://www.infomoney.com.br/?p=3397402
+  - https://bpmoney.com.br/?p=408819
