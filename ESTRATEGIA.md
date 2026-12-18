@@ -209,3 +209,14 @@ Diagnóstico do chat principal (12/12): a direção está certa (promessa clara,
 
 - 17/12/2026 15h40 · avaliação do projeto (chat principal), decisões do André: (1) semana 18–24/12 com R$ 225 para seguidores e R$ 75 levando direto ao teste (/imersao), porque seguidor sozinho não virou cadastro (desde 14/12, 2–3 visitas/dia ao teste; 3 cadastros reais × meta 15 até 07/01); (2) ManyChat palavra "LIVRO" (comentário ou direct → apresentação + fila do livro), configurado pelo André; (3) 1 story por semana chamando para o teste, sempre com contexto (situação concreta → por que fazer → 1 pedido); (4) liberar governancaexistencial.com.br na rede do Claude para os e-mails de agradecimento. Seguidores ganhos por dia (Windsor): 13/12 124 · 14/12 119 · 15/12 151 · 16/12 201.
 - 17/12 18h30 · post 'Da base à diretoria. Você também pode chegar.' (bastidores, 1ª pessoa, 10 slides) + story; media id 18088824248336465.
+
+## 16. Modelos de post e ganchos (aprovado pelo André em 18/12/2026: "Aprovo, pode registrar")
+
+Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguidores; os de arte tinham 0–3 comentários), os stories de fé ("Amém") e o benchmark "Comenta X que eu te mando na DM" (Reel com mais comentários que curtidas).
+
+- A · Bastidores (1/semana): foto dele → autoridade curta + promessa para o leitor → quem sou (no presente; ele segue na carreira) → Deus e família → conteúdo → versículo ARC → "para você" → livro → pergunta pessoal aberta.
+- B · Fé e Davi (2/semana): situação concreta na capa → versículo ARC → o que fazer com isso → livro → "Comente LIVRO".
+- C · Lista que se salva (1–2/semana): número + benefício na capa → 1 item por slide → "Salve e envie para quem precisa".
+- D · Convite ao livro (1/semana): problema do leitor → o que o livro resolve → "Comente LIVRO que eu te mando a apresentação".
+- Ganchos de capa (até 10 palavras, entendíveis sem conhecer o método): contraste ("Da base à diretoria. Você também pode chegar."); dor + promessa ("Se 2026 pesou, Davi deixou uma promessa para você."); número + benefício; confissão ("Eu não cheguei sozinho."); erro comum; inversão ("Pare de trabalhar mais. Comece a trabalhar inteiro."); segredo; pergunta concreta (nunca vaga).
+- Regras: 1 pedido por post; story sempre com contexto; foto dele só no modelo A; "Comente LIVRO" nos modelos B e D assim que o ManyChat estiver ativo (no plano grátis, a automação vale para 1 post escolhido + a palavra LIVRO no direct).
