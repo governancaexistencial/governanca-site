@@ -242,3 +242,5 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 19/12/2026 18h30 · reserva: foto do aniversário do André (bolo, Arlete, Sophia e a sobrinha; André liberou mostrar a sobrinha) para o post da virada do ano "O que 2026 me ensinou" (ter 29 ou qua 30/12, 7h). Desfocar a moça ao fundo. Arquivo: uploads dfb4f069-image.jpg (19/12).
 
 - 19/12/2026 18h35 · REGRA (André): o pedido de enviar/compartilhar vai sempre em frase ou história, nunca em foto da família ("não quero que compartilhem uma foto da nossa família"). Avaliar sempre se o pedido faz sentido para quem recebe. Fotos de Natal: preferir enquadramento original (cortes fechados e ampliados ficam estranhos).
+
+- 19/12/2026 19h · post da véspera de Natal (qui 24/12) CANCELADO pelo André ("ruim para o nosso propósito de ajudar"); agendamento desligado. Aprendizado: post pessoal/genérico de Natal não ajuda quem lê; o post precisa entregar algo útil (princípio, ferramenta, esperança aplicável). Reorganizar depois. Semana reaprovada post a post: dom 20 (mensagem + story), seg 21 (5 princípios), ter 22 (saúde v7 + story teste), qua 23 (Salomão).
