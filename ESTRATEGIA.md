@@ -238,3 +238,5 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 19/12/2026 18h20 · semana 21–25/12 aprovada pelo André ("Sim, agende tudo"), tudo às 7h: seg 21 "5 princípios para fechar o ano de pé" (Davi e Salomão, esperança: Sl 103:2, Sl 30:5, Pv 3:5, Sl 27:1, Sl 23:1); ter 22 saúde (já agendado) + story do teste às 9h; qua 23 "Antes de planejar 2027, leia o que Salomão ensinou" (Pv 16:3, 21:5, 15:22, 4:23, 16:9); qui 24 família (aguardando fotos de Natal do André); sex 25 "Feliz Natal" (Lc 2:14). Pedido: salvar e enviar.
 
 - 19/12/2026 18h25 · qui 24/12 7h aprovado: "O melhor presente deste ano não cabe embaixo da árvore" (3 slides coloridos com fotos de Natal da família; 3 combinados para a ceia; "Presença é o presente" + envie para o grupo da família). Semana 21–25/12 toda agendada.
+
+- 19/12/2026 18h30 · reserva: foto do aniversário do André (bolo, Arlete, Sophia e a sobrinha; André liberou mostrar a sobrinha) para o post da virada do ano "O que 2026 me ensinou" (ter 29 ou qua 30/12, 7h). Desfocar a moça ao fundo. Arquivo: uploads dfb4f069-image.jpg (19/12).
