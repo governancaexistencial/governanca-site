@@ -232,3 +232,5 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 19/12/2026 17h20 · post "Mensagem de domingo · Todo dia, ao acordar" (1 imagem, ritual de 4 passos) aprovado pelo André para dom 20/12 às 7h (ele prefere os primeiros horários). Medir contra os posts das 18h30. Story story-ritual.jpg com link para o LinkedIn fica com o André (adesivo de link só pelo app).
 
 - 19/12/2026 17h20 · REGRA (André): posts para salvar ou compartilhar, que gerem esperança e emoção e que as pessoas mandem para amigos e familiares. Pedido principal das legendas = salvar/enviar para quem você ama; LIVRO no máximo 1 vez por semana (modelo D). Horário preferido: cedo (7h).
+
+- 19/12/2026 18h · post de saúde (1ª pessoa da semana) aprovado para ter 22/12 7h: 6 slides P&B (capa lateral pedalando; apoio com o professor e personal Marcelo Ramos; Saúde → Trabalho; Saúde → Família, selfie no elevador; "E a nossa filha Sophia aprende com o exemplo", Sophia na bike; final "Saúde é base" + envie). @marceloramos77 só com o ok dele (versão sem @: s15-saude-2b.jpg). Logos das camisas, esteira e placa tratadas.
