@@ -254,3 +254,4 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 19/12/2026 19h40 · LinkedIn do André atualizado: título "30 anos no varejo | Desenvolvimento de lideranças | Diretor de Planejamento, Supply Chain, Tecnologia e Digital na Marisa" (sem o livro no título, a pedido dele; o livro fica no link em destaque), foto mais fechada no rosto e capa nova escura "Crescer na carreira sem quebrar a base · Deus · Saúde · Família · Trabalho · governancaexistencial.com.br". Ele alinhou no contrato com a Marisa que faria projetos pessoais.
 
 - 20/12/2026 07h33 · Instagram: "Mensagem de domingo" (s15-dom-ritual2.jpg) publicada, media 18105429692446843 (aprovado pelo André; o agendamento das 7h foi bloqueado pelo modo automático e publicado com o "Pode" dele).
+- 20/12/2026 07h37 · André autorizou publicar o story do domingo (story-ritual2.jpg) às 9h, sem nova confirmação.
