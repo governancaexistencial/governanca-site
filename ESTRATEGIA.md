@@ -257,3 +257,4 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 20/12/2026 07h37 · André autorizou publicar o story do domingo (story-ritual2.jpg) às 9h, sem nova confirmação.
 - 20/12/2026 09h00 · Instagram: story do domingo (story-ritual2.jpg) publicado, media 18138966958680928.
 - 21/12/2026 07h00 · Instagram: "5 princípios para crescer na carreira" (s16-carreira-1..9) publicado, media 18103519616456133. Turbinar a partir de sex 25/12 (R$ 15/dia x 5, visitas ao perfil).
+- 21/12/2026 07h44 · André turbinou o post da carreira (18103519616456133): R$ 20/dia x 5 dias (R$ 100), de 21 a 25/12. Lembrete de sexta desligado. Semana 18-24/12 passa do teto de R$ 300 (estimado ~R$ 370).
