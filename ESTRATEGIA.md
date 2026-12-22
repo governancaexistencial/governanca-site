@@ -259,3 +259,4 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 21/12/2026 07h00 · Instagram: "5 princípios para crescer na carreira" (s16-carreira-1..9) publicado, media 18103519616456133. Turbinar a partir de sex 25/12 (R$ 15/dia x 5, visitas ao perfil).
 - 21/12/2026 07h44 · André turbinou o post da carreira (18103519616456133): R$ 20/dia x 5 dias (R$ 100), de 21 a 25/12. Lembrete de sexta desligado. Semana 18-24/12 passa do teto de R$ 300 (estimado ~R$ 370).
 - 22/12/2026 07h00 · Instagram: post de saúde v8 (s15-saude8-1..7) publicado, media 18118700426136171, com @marceloramos77 marcado na imagem 3 e citado na legenda.
+- 22/12/2026 09h00 · Instagram: story do teste (s16-story-teste.jpg) publicado, media 18294752641291370.
