@@ -27,33 +27,35 @@ p{color:#2f3748;margin:0 0 14px}
 .box{background:#fff;border:2px solid #c9a24e;border-radius:18px;padding:20px 18px;margin-top:34px;text-align:center}.box h2{margin:4px 0 6px}.box p{margin:0}
 .ac{background:#fbf7ee;border:1px solid #ecdfc3;border-radius:14px;padding:14px 16px;margin-top:24px;font-size:.95rem;color:#2f3748}
 .nota{font-size:.75rem;color:#8a8070;margin-top:28px;text-align:center;line-height:1.45}
-.lf{background:#fff;border:2px solid #c9a24e;border-radius:18px;padding:16px;margin-top:16px}.lf b.t{display:block;font:700 1.08rem/1.3 Lora,Georgia,serif;text-align:center}.lf p{font-size:.88rem;text-align:center;margin:4px 0 10px}
+.hero{display:flex;gap:16px;align-items:center;margin-top:18px}.hc{flex:0 0 92px;text-align:center}.hc img{width:92px;display:block}.hc small{font-size:.62rem;color:#8a8070}
+.hero h1{text-align:left;font-size:1.7rem;margin:4px 0 6px}.hero .sub{text-align:left;font-size:.95rem;margin:0}
+.by{justify-content:flex-start}
+.lf{background:#fff;border:2px solid #c9a24e;border-radius:18px;padding:18px 16px;margin-top:18px;scroll-margin-top:16px}
+.lf b.t{display:block;font:700 1.25rem/1.25 Lora,Georgia,serif;margin:4px 0 6px}.lf .ds{font-size:.9rem;margin:0 0 12px;line-height:1.5}
 .lf input.f{width:100%;min-height:52px;border:1.5px solid #c9b88f;border-radius:12px;padding:0 14px;font:16px Inter,Arial,sans-serif;color:#14213d}
-.lf .ch{display:flex;gap:8px;align-items:flex-start;font-size:.8rem;color:#3d4658;margin:10px 0 0;text-align:left}.lf .ch input{margin-top:3px}
-.lf button{display:block;width:100%;min-height:54px;border:0;border-radius:27px;background:#14213d;color:#f6f1e7;font:600 17px Inter,Arial,sans-serif;margin-top:12px}
+.lf button{display:block;width:100%;min-height:52px;border:0;border-radius:26px;background:#14213d;color:#f6f1e7;font:600 17px Inter,Arial,sans-serif;margin-top:10px}
+.lf .ch{display:flex;gap:8px;align-items:flex-start;font-size:.76rem;color:#6b6457;margin:10px 0 0;line-height:1.4}.lf .ch input{margin-top:2px}
 .lf .er{display:none;color:#b3261e;font-size:.82rem;margin:6px 0 0}.lf.bad .er{display:block}.hp{display:none}
-.lok{display:none}.lf.ok form{display:none}.lf.ok .lok{display:block;text-align:center}.lok a{display:block;margin-top:10px}
+.lok{display:none}.lf.ok form{display:none}.lf.ok .lok{display:block}
 @media(max-width:360px){h1{font-size:1.7rem}.w{padding:14px 16px 40px}}
 </style></head><body><div class="w">
 
 <div class="top"><a href="/">← Governança Existencial</a><span class="k" style="display:inline">Previsão: 2027</span></div>
 
-<div class="capa"><img src="/img/livro-3d.png" alt="Capa conceito do livro Governança Existencial"><small>Capa conceito</small></div>
-<span class="k" style="text-align:center">Apresentação · prévia</span>
-<h1>A história por trás <em>da obra</em></h1>
-<p class="sub">Como crescer no trabalho sem quebrar a fé, a saúde e a família.</p>
-<div class="by"><img src="/img/andre-avatar.jpg" alt="Andre Ocana"><span><b>Andre Ocana</b> · 30 anos no varejo, escrevendo o livro e o método</span></div>
-
-<div class="lf" id="lf1"><form name="lista-imersao" method="POST" action="/apresentacao.html" data-netlify="true" netlify-honeypot="empresa">
+<div class="hero"><div class="hc"><img src="/img/livro-3d.png" alt="Capa conceito do livro"><small>Capa conceito</small></div>
+<div><span class="k">Apresentação do livro</span><h1>A história por trás <em>da obra</em></h1><p class="sub">Como crescer no trabalho sem quebrar a fé, a saúde e a família.</p></div></div>
+<div class="by"><img src="/img/andre-avatar.jpg" alt="Andre Ocana"><span><b>Andre Ocana</b> · executivo do varejo há três décadas, escrevendo o livro</span></div>
+<div class="lf" id="lf"><form name="lista-imersao" method="POST" action="/apresentacao.html" data-netlify="true" netlify-honeypot="empresa">
 <input type="hidden" name="form-name" value="lista-imersao"><input type="hidden" name="pilar" value="apresentacao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
-<b class="t">Entre na lista do livro</b>
-<p>Você recebe agora o guia <b>“4 perguntas antes das metas de 2027”</b> (PDF) e é avisado antes de todo mundo quando o livro sair.</p>
+<span class="k">Presente grátis · para imprimir</span>
+<b class="t">Guia “Meu 2027 com base”</b>
+<p class="ds">20 perguntas nos 4 pilares, a sua nota e um compromisso para o ano. Você também é avisado primeiro quando o livro sair.</p>
 <input class="f" name="contato" required inputmode="email" autocomplete="email" placeholder="Seu WhatsApp ou e-mail" aria-label="Seu WhatsApp ou e-mail">
 <p class="er">Digite um WhatsApp com DDD ou um e-mail.</p>
-<label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método (<a href="/privacidade.html">privacidade</a>).</span></label>
-<button type="submit">Quero entrar na lista</button>
-<p class="d" style="margin:8px 0 0">Sem custo e sem spam. Você sai quando quiser.</p></form>
-<div class="lok"><b class="t">Pronto, você está na lista! 📘</b><p>Seu presente:</p><a class="cta" href="/4-perguntas-2027.pdf">Baixar as 4 perguntas (PDF)</a><a class="cta o" href="/imersao">Fazer o teste dos 4 pilares (1 min)</a></div></div>
+<button type="submit">Receber o guia</button>
+<label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método. Sem spam (<a href="/privacidade.html">privacidade</a>).</span></label></form>
+<div class="lok"><b class="t">Pronto, você está na lista! 📘</b><p class="ds">Seu guia está aqui:</p><a class="cta" href="/meu-2027-com-base.pdf">Baixar o guia (PDF)</a></div></div>
+
 
 <h2>Onde tudo começou</h2>
 <p>Este livro não nasceu de um plano de negócios ou de uma ideia repentina em uma sala de reuniões. Ele nasceu em um dos momentos mais sensíveis e vulneráveis da minha vida. Por muito tempo, a rotina intensa do mercado corporativo me treinou para acelerar. E eu acelerei. Mas, no auge dessa corrida, percebi que a minha verdadeira base, aquela que sustenta todo o resto, estava sendo negligenciada.</p>
@@ -84,17 +86,7 @@ p{color:#2f3748;margin:0 0 14px}
 <div class="box">
 <span class="k">O livro · previsão: 2027</span>
 <h2>Chegar ao topo sem quebrar a base.</h2>
-<p>Entre na lista e seja avisado primeiro quando o livro sair.</p>
-<div class="lf" id="lf2"><form name="lista-imersao" method="POST" action="/apresentacao.html" data-netlify="true" netlify-honeypot="empresa">
-<input type="hidden" name="form-name" value="lista-imersao"><input type="hidden" name="pilar" value="apresentacao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
-<p>Você recebe agora o guia <b>“4 perguntas antes das metas de 2027”</b> (PDF) e é avisado antes de todo mundo quando o livro sair.</p>
-<input class="f" name="contato" required inputmode="email" autocomplete="email" placeholder="Seu WhatsApp ou e-mail" aria-label="Seu WhatsApp ou e-mail">
-<p class="er">Digite um WhatsApp com DDD ou um e-mail.</p>
-<label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método (<a href="/privacidade.html">privacidade</a>).</span></label>
-<button type="submit">Quero entrar na lista</button>
-<p class="d" style="margin:8px 0 0">Sem custo e sem spam. Você sai quando quiser.</p></form>
-<div class="lok"><b class="t">Pronto, você está na lista! 📘</b><p>Seu presente:</p><a class="cta" href="/4-perguntas-2027.pdf">Baixar as 4 perguntas (PDF)</a><a class="cta o" href="/imersao">Fazer o teste dos 4 pilares (1 min)</a></div></div>
-<a class="cta o" href="/imersao">Fazer o teste grátis dos 4 pilares</a>
+<a class="cta" href="#lf">Receber o guia grátis</a>
 <a class="cta o" href="/apresentacao.pdf">Baixar esta apresentação em PDF</a>
 </div>
 
@@ -104,6 +96,6 @@ p{color:#2f3748;margin:0 0 14px}
 </div><script>
 function T(e){try{if(!/governancaexistencial\.com\.br$/.test(location.hostname))return;var d=new Date().toISOString().slice(0,10),k="ge-t-"+e;if(localStorage.getItem(k)===d)return;localStorage.setItem(k,d);var u="https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e;if(navigator.sendBeacon)navigator.sendBeacon(u);else fetch(u,{method:"POST",mode:"no-cors",keepalive:true})}catch(x){}}
 document.querySelectorAll(".lf form").forEach(function(f){var box=f.parentNode;f.contato.addEventListener("focus",function(){T("apres_int")});f.addEventListener("submit",function(e){e.preventDefault();var v=f.contato.value.trim(),d=v.replace(/\D/g,"");var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||(d.length>=10&&d.length<=13&&!/[a-z]/i.test(v));if(!ok){box.className="lf bad";f.contato.focus();return}
-fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).catch(function(){}).then(function(){document.querySelectorAll(".lf").forEach(function(b){b.className="lf ok"});T("apres_ok")})})});
+fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).catch(function(){}).then(function(){box.className="lf ok";T("apres_ok")})})});
 T("apres_v");
 </script></body></html>

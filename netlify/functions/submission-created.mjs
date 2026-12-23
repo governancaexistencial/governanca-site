@@ -6,7 +6,7 @@ import { DG, DGF, DGA } from "../lib/diag.mjs";
 
 const FROM = "contatogovernancaexistencial@gmail.com";
 const PDF = "https://governancaexistencial.com.br/apresentacao.pdf";
-const GUIA = "https://governancaexistencial.com.br/4-perguntas-2027.pdf";
+const GUIA = "https://governancaexistencial.com.br/meu-2027-com-base.pdf";
 
 const b64 = (s) => Buffer.from(s, "utf8").toString("base64");
 const wrap = (s) => s.replace(/.{1,76}/g, "$&\r\n");
@@ -19,7 +19,7 @@ Obrigado por entrar na lista do livro da Governança Existencial · Princípios 
 Quando o livro sair, você é avisado antes de todo mundo.
 
 Seus presentes:
-· Guia "4 perguntas antes das metas de 2027": ${GUIA}
+· Guia "Meu 2027 com base" (para imprimir): ${GUIA}
 · Apresentação "A história por trás da obra": ${PDF}
 
 Enquanto isso, escolha uma ação simples para esta semana: uma refeição sem celular com quem você ama, uma noite de sono no horário ou cinco minutos de silêncio com Deus antes de começar o dia.
@@ -36,7 +36,7 @@ Para sair da lista, é só responder este e-mail com a palavra "sair".`;
 <h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 16px">Você está na lista! 📘</h1>
 <p style="font-size:16px;line-height:1.6">Obrigado por entrar na lista do livro da <b>Governança Existencial · Princípios de Alta Performance</b>. Quando o livro sair, você é avisado antes de todo mundo.</p>
 <p style="font-size:16px;line-height:1.6">Aqui estão os seus presentes:</p>
-<p style="margin:20px 0 0"><a href="${GUIA}" style="display:inline-block;background:#14213d;color:#f6f1e7;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:30px">Baixar as 4 perguntas (PDF)</a></p>
+<p style="margin:20px 0 0"><a href="${GUIA}" style="display:inline-block;background:#14213d;color:#f6f1e7;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:30px">Baixar o guia Meu 2027 com base (PDF)</a></p>
 <p style="margin:20px 0"><a href="${PDF}" style="display:inline-block;background:#fff;color:#14213d;border:2px solid #14213d;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:30px">Baixar a Apresentação (PDF)</a></p>
 <p style="font-size:15px;line-height:1.6">Enquanto isso, escolha uma ação simples para esta semana: uma refeição sem celular com quem você ama, uma noite de sono no horário ou cinco minutos de silêncio com Deus antes de começar o dia.</p>
 <p style="font-size:16px;line-height:1.6"><b>Pra frente e pra cima!</b><br>Governança Existencial · Princípios de Alta Performance</p>
