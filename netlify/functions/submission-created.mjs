@@ -89,7 +89,7 @@ function mensagemDiag(to, d) {
 
 Aqui está o seu Diagnóstico dos 4 pilares (de 0 a 100):
 ${K.map((k) => DG[k].n + ": " + N[k] + " (" + nivel(N[k]) + ")").join("\n")}
-Nota geral: ${g}
+Seu pilar mais frágil: ${p.n} (${N[lo]} de 100). É por onde começar. Não existe nota final: o resultado é o seu perfil.
 
 Por onde começar: ${p.n} (${nv})
 ${p.a[nv].map(([t, x], i) => (i + 1) + ". " + t + ": " + x).join("\n")}
@@ -109,7 +109,7 @@ Para sair da lista, é só responder este e-mail com a palavra "sair".`;
 <div style="height:6px;background:#a8822f;border-radius:3px"></div>
 <p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">DIAGNÓSTICO DOS 4 PILARES</p>
 <h1 style="font-family:Georgia,serif;font-size:24px;line-height:1.25;margin:0 0 10px">${oi} Aqui está o seu diagnóstico.</h1>
-<p style="font-size:15px;line-height:1.6">Nota geral: <b style="font-size:20px">${g}</b> de 100. Ela não define você; mostra por onde começar.</p>
+<p style="font-size:15px;line-height:1.6">Seu pilar mais frágil: <b style="font-size:20px">${p.n}</b> (${N[lo]} de 100). É por onde começar.<br><span style="color:#6b6457;font-size:13px">Não existe nota final: o resultado é o seu perfil.</span></p>
 <table style="width:100%;border-collapse:collapse;margin:8px 0 14px">${barras}</table>
 <p style="font-size:12px;letter-spacing:1.5px;color:${p.c};font-weight:bold;margin:18px 0 0">POR ONDE COMEÇAR · ${p.n.toUpperCase()} · ${nv.toUpperCase()}</p>
 <h2 style="font-family:Georgia,serif;font-size:20px;margin:4px 0 6px">3 ações para fazer hoje</h2>
