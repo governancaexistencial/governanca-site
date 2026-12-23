@@ -215,7 +215,7 @@ function dpdf(){var J=MP(),W=210,M=18,y,nm=($("dnm").value||"").trim(),lo=DN._lo
  J.text("Pra frente e pra cima!",M,y+10,15,4,DO);J.text(DGA,M,284,8,1,LG,W-2*M);
  J.save("diagnostico-4-pilares"+(nm?"-"+nm.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-"):"")+".pdf");T("diag_pdf")}
 $("dgo").addEventListener("click",function(){if(!$("dqs").innerHTML)dbuild();document.body.className="dc";window.scrollTo(0,0);T("diag_v")});
-$("dvolta").addEventListener("click",function(){document.body.className="res";window.scrollTo(0,0)});
+$("dvolta").addEventListener("click",function(){document.body.className=window.__dd?"":"res";window.scrollTo(0,0)});
 $("dver").addEventListener("click",function(){if(Object.keys(DR).length<20){$("dqe").className="err";var f=[].filter.call(document.querySelectorAll(".sc"),function(g){return !DR[g.getAttribute("data-q")]})[0];if(f)f.scrollIntoView({block:"center"});return}dshow()});
 $("drefaz").addEventListener("click",function(){DR={};$("dqs").innerHTML="";dbuild();$("dpg").firstChild.nodeValue="0 de 20 respondidas";$("dpb").style.width="0";$("df").className="card";$("dok").className="card x";document.body.className="dc";window.scrollTo(0,0)});
 $("dct").addEventListener("input",function(){$("der").className="err x"});
@@ -223,4 +223,5 @@ $("df").addEventListener("submit",function(e){e.preventDefault();var v=$("dct").
  $("dsb").disabled=true;$("dsb").textContent="Enviando...";var fd=new FormData($("df"));
  fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(fd).toString()}).catch(function(){}).then(function(){$("df").className="card x";$("dokt").textContent=em?"Enviamos uma cópia para o seu e-mail. Baixe também agora:":"Baixe o seu diagnóstico abaixo.";$("dok").className="card";T("imersao_ok");dpdf()})});
 $("dpdf").addEventListener("click",dpdf);
+if(/[?&]d=1/.test(location.search)){window.__dd=1;$("dgo").click()}
 </script></body></html>
