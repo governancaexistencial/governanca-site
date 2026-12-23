@@ -6,6 +6,7 @@ import { DG, DGF, DGA } from "../lib/diag.mjs";
 
 const FROM = "contatogovernancaexistencial@gmail.com";
 const PDF = "https://governancaexistencial.com.br/apresentacao.pdf";
+const GUIA = "https://governancaexistencial.com.br/guia-2027.pdf";
 
 const b64 = (s) => Buffer.from(s, "utf8").toString("base64");
 const wrap = (s) => s.replace(/.{1,76}/g, "$&\r\n");
@@ -15,10 +16,11 @@ function mensagem(to) {
   const txt = `Oi!
 
 Obrigado por entrar na lista do livro da Governança Existencial · Princípios de Alta Performance.
-Você vai receber a data do livro em primeira mão, antes de todo mundo.
+Quando o livro sair, você é avisado antes de todo mundo.
 
-O seu presente, a Apresentação "A história por trás da obra", está aqui:
-${PDF}
+Seus presentes:
+· Guia 2027 "Você cresceu. E a base?" (para imprimir): ${GUIA}
+· Apresentação "A história por trás da obra": ${PDF}
 
 Enquanto isso, escolha uma ação simples para esta semana: uma refeição sem celular com quem você ama, uma noite de sono no horário ou cinco minutos de silêncio com Deus antes de começar o dia.
 
@@ -30,11 +32,12 @@ Para sair da lista, é só responder este e-mail com a palavra "sair".`;
   const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
 <div style="max-width:560px;margin:0 auto;padding:28px 22px">
 <div style="height:6px;background:#a8822f;border-radius:3px"></div>
-<p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">O LIVRO · 1º TRIMESTRE DE 2027</p>
+<p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">O LIVRO · PREVISÃO: 2027</p>
 <h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 16px">Você está na lista! 📘</h1>
-<p style="font-size:16px;line-height:1.6">Obrigado por entrar na lista do livro da <b>Governança Existencial · Princípios de Alta Performance</b>. Você vai receber a data do livro em primeira mão, antes de todo mundo.</p>
-<p style="font-size:16px;line-height:1.6">Aqui está o seu presente:</p>
-<p style="margin:20px 0"><a href="${PDF}" style="display:inline-block;background:#14213d;color:#f6f1e7;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:30px">Baixar a Apresentação (PDF)</a></p>
+<p style="font-size:16px;line-height:1.6">Obrigado por entrar na lista do livro da <b>Governança Existencial · Princípios de Alta Performance</b>. Quando o livro sair, você é avisado antes de todo mundo.</p>
+<p style="font-size:16px;line-height:1.6">Aqui estão os seus presentes:</p>
+<p style="margin:20px 0 0"><a href="${GUIA}" style="display:inline-block;background:#14213d;color:#f6f1e7;text-decoration:none;font-weight:bold;padding:14px 22px;border-radius:30px">Baixar o Guia 2027 (PDF)</a></p>
+<p style="margin:20px 0"><a href="${PDF}" style="display:inline-block;background:#fff;color:#14213d;border:2px solid #14213d;text-decoration:none;font-weight:bold;padding:12px 22px;border-radius:30px">Baixar a Apresentação (PDF)</a></p>
 <p style="font-size:15px;line-height:1.6">Enquanto isso, escolha uma ação simples para esta semana: uma refeição sem celular com quem você ama, uma noite de sono no horário ou cinco minutos de silêncio com Deus antes de começar o dia.</p>
 <p style="font-size:16px;line-height:1.6"><b>Pra frente e pra cima!</b><br>Governança Existencial · Princípios de Alta Performance</p>
 <p style="font-size:13px;line-height:1.6;color:#5a6274"><a href="https://governancaexistencial.com.br" style="color:#14213d">governancaexistencial.com.br</a> · <a href="https://www.instagram.com/governancaexistencial" style="color:#14213d">@governancaexistencial</a></p>
