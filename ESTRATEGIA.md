@@ -275,3 +275,4 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 23/12/2026 09h30 · Story "Você cresceu. E a base?" (Guia 2027, foto do André à direita, "Mande LIVRO no direct") publicado, media 18143898367727251. A API não põe adesivo de link: André pode repostar com o adesivo para /apresentacao se quiser.
 - 23/12/2026 09h32 · André repostou o story do Guia 2027 com adesivo de link "BAIXAR O GUIA 2027" para /apresentacao e apagou a versão sem link (media 18143898367727251).
 - 23/12/2026 22h40 · Story "Quase Natal" (Lucas 2:11 ARC, "Tudo vai dar certo", "Envie para quem precisa ouvir isso hoje", verde de Natal) publicado, media 18130438502515385.
+- 24/12/2026 09h10 · Post "5 presentes que não cabem embaixo da árvore" (s18-vesp-1..8, vermelho de Natal a pedido do André, Sl 16:11 ARC, "Mande LIVRO no direct", mini bio) publicado, media 17958562641324537; story "O maior presente é a presença" (story-vespera.jpg), media 18122219111022981.
