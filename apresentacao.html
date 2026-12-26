@@ -49,7 +49,7 @@ h2.h3{font-size:1.1rem;margin-top:14px}
 <div><span class="k">O livro da Governança Existencial</span><h1>Chegar ao topo <em>sem quebrar a base</em></h1><p class="sub">Entre na lista: você é avisado primeiro e ganha o Guia 2027 para imprimir.</p></div></div>
 <div class="by"><img src="/img/andre-avatar.jpg" alt="Andre Ocana"><span><b>Andre Ocana</b> · executivo do varejo há três décadas, escrevendo o livro</span></div>
 <div class="lf" id="lf"><form name="lista-imersao" method="POST" action="/apresentacao.html" data-netlify="true" netlify-honeypot="empresa">
-<input type="hidden" name="form-name" value="lista-imersao"><input type="hidden" name="pilar" value="apresentacao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
+<input type="hidden" name="form-name" value="lista-imersao"><input type="hidden" name="pilar" value="apresentacao" id="pilO"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
 <div class="gh"><img src="/img/guia-capa.jpg" alt="Capa do Guia 2027"><div><span class="k">Presente grátis · para imprimir</span>
 <b class="t">Guia 2027: Você cresceu. E a base?</b></div></div>
 <p class="ds">A jornada, os 4 pilares e os princípios do livro, com 20 perguntas e os seus compromissos para 2027. Você também é avisado primeiro quando o livro sair.</p>
@@ -104,4 +104,5 @@ fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlenco
 T("apres_v");
 </script>
 <div class="bar" id="bar"><a href="#lf">📘 Receber o Guia 2027 grátis</a></div>
-<script>(()=>{const lf=document.getElementById("lf"),bar=document.getElementById("bar");let vis=true,ok=false;if("IntersectionObserver" in window){new IntersectionObserver(e=>{vis=e[0].isIntersecting;upd()}).observe(lf)}function upd(){ok=document.body.classList.contains("ok")||lf.classList.contains("ok");const fim=(innerHeight+scrollY)>(document.body.scrollHeight-700);bar.classList.toggle("on",!vis&&!fim&&!ok)}addEventListener("scroll",upd,{passive:true})})();</script></body></html>
+<script>(()=>{const lf=document.getElementById("lf"),bar=document.getElementById("bar");let vis=true,ok=false;if("IntersectionObserver" in window){new IntersectionObserver(e=>{vis=e[0].isIntersecting;upd()}).observe(lf)}function upd(){ok=document.body.classList.contains("ok")||lf.classList.contains("ok");const fim=(innerHeight+scrollY)>(document.body.scrollHeight-700);bar.classList.toggle("on",!vis&&!fim&&!ok)}addEventListener("scroll",upd,{passive:true})})();</script><script>(function(){try{var q=new URLSearchParams(location.search),o=q.get("o"),c=q.get("c");if(o&&/^[a-z]{2,6}$/.test(o)){document.getElementById("pilO").value="apresentacao_"+o+(c&&/^[a-z]{2,8}$/.test(c)?"_"+c:"")}}catch(e){}})()</script>
+</body></html>
