@@ -20,20 +20,22 @@ h1{font:700 2rem/1.15 Lora,Georgia,serif;margin:8px 0 4px;text-align:center}h1 e
 ol{padding-left:22px;margin:22px 0 0}li{margin:0 0 10px;color:#2f3748}
 .q{font:italic 700 1.1rem/1.5 Lora,Georgia,serif;border-left:3px solid #c9a24e;padding:4px 0 4px 16px;margin:24px 0 4px}
 .ref{font-size:.82rem;color:#6b6457;margin:0 0 0 19px}
+.tg{display:grid;grid-template-columns:1fr 1fr;gap:4px;background:#ece3cf;border-radius:16px;padding:4px;margin:0 0 14px}.tg button{border:0;background:none;border-radius:12px;padding:10px 4px;font:600 15px Inter,Arial,sans-serif;color:#5b6170;cursor:pointer}.tg button small{display:block;font-weight:400;font-size:12px;color:#8a7a55;margin-top:2px}.tg button.on{background:#fff;color:#14213d;box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .f{text-align:center;color:#6b6457;font-size:.8rem;margin-top:34px}
 </style></head><body><div class="w">
 <div class="top"><a href="/">Governança Existencial</a><a href="https://instagram.com/governancaexistencial">@governancaexistencial</a></div>
 <span class="k">Desafio Investir · grátis</span>
 <h1>R$ 10 mil em <em>100 quadrinhos</em></h1>
 <p class="sub">Um quadrinho de cada vez: R$&nbsp;834 por mês, menos de R$&nbsp;28 por dia.</p>
-<img class="folha" src="/img/desafio-folha.jpg" alt="Folha do Desafio Investir: 25 quadrinhos de R$ 40, 25 de R$ 80, 25 de R$ 120 e 25 de R$ 160, somando R$ 10 mil">
+<div class="tg" role="tablist"><button class="on" data-f="f">4 faixas<small>R$ 40 a R$ 160</small></button><button data-f="c">Números diferentes<small>R$ 2 a R$ 198</small></button></div>
+<img class="folha" id="fimg" src="/img/desafio-folha.jpg" alt="Folha do Desafio Investir: 25 quadrinhos de R$ 40, 25 de R$ 80, 25 de R$ 120 e 25 de R$ 160, somando R$ 10 mil">
 <p class="d">Toque e segure na folha para salvar a imagem no celular.</p>
 <a class="cta" id="pdf" href="/desafio-investir.pdf" download>Baixar a folha em PDF</a>
 <a class="cta o" id="app" href="https://essencial.governancaexistencial.com.br/app/?o=ig">Acompanhar no app grátis</a>
 <ol>
 <li><b>Imprima ou salve a folha.</b> Coloque num lugar que você vê todo dia.</li>
 <li><b>A cada valor que guardar, pinte o quadrinho com esse valor.</b> Não precisa ser em ordem: no mês apertado, pinte um de R$&nbsp;40; sobrou mais, pinte um de R$&nbsp;160.</li>
-<li><b>Quer acompanhar no celular?</b> No app: Jornada › Trabalho › Prosperidade › + Novo desafio. O app já monta a mesma folha (4 faixas de 25). Dá para ter até 10 desafios, com o histórico de cada um.</li>
+<li><b>Quer acompanhar no celular?</b> No app: Jornada › Trabalho › Prosperidade › + Novo desafio. O app monta as duas: 4 faixas já vem marcado; para números diferentes, toque em "Mudar o formato" e escolha Crescente. Dá para ter até 10 desafios, com o histórico de cada um.</li>
 </ol>
 <a class="cta o" href="/apresentacao?o=des" style="border-style:dashed">📘 Ganhe também o Guia 2027 grátis</a>
 <p class="q">“Os pensamentos do diligente tendem só à abundância.”</p>
@@ -42,6 +44,6 @@ ol{padding-left:22px;margin:22px 0 0}li{margin:0 0 10px;color:#2f3748}
 </div>
 <script>
 function tk(e){try{navigator.sendBeacon?navigator.sendBeacon("https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e):fetch("https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e,{mode:"no-cors"})}catch(x){}}
-(function v(){if(document.visibilityState==='visible'&&!document.prerendering)tk('desafio_v');else document.addEventListener('visibilitychange',function f(){if(document.visibilityState==='visible'){tk('desafio_v');document.removeEventListener('visibilitychange',f)}})})();document.getElementById('pdf').onclick=()=>tk('desafio_pdf');document.getElementById('app').onclick=()=>tk('desafio_app');
+(function v(){if(document.visibilityState==='visible'&&!document.prerendering)tk('desafio_v');else document.addEventListener('visibilitychange',function f(){if(document.visibilityState==='visible'){tk('desafio_v');document.removeEventListener('visibilitychange',f)}})})();document.getElementById('pdf').onclick=()=>tk('desafio_pdf');var F={f:['/img/desafio-folha.jpg','/desafio-investir.pdf','Folha do Desafio Investir: 25 quadrinhos de R$ 40, 25 de R$ 80, 25 de R$ 120 e 25 de R$ 160, somando R$ 10 mil'],c:['/img/desafio-folha-crescente.jpg','/desafio-investir-crescente.pdf','Folha do Desafio Investir com 100 quadrinhos de valores diferentes, de R$ 2 a R$ 198, somando R$ 10 mil']};document.querySelectorAll('.tg button').forEach(function(b){b.onclick=function(){var x=F[b.dataset.f];document.querySelectorAll('.tg button').forEach(function(o){o.classList.toggle('on',o===b)});var i=document.getElementById('fimg');i.src=x[0];i.alt=x[2];document.getElementById('pdf').href=x[1]}});document.getElementById('app').onclick=()=>tk('desafio_app');
 </script>
 </body></html>
