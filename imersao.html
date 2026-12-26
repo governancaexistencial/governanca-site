@@ -75,14 +75,14 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 <div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d;margin-top:4px">Diagnóstico completo dos 4 pilares</div>
 <p style="font-size:.92rem;margin:6px 0 0">20 perguntas, cerca de 4 minutos. Você recebe a sua nota de 0 a 100 em cada pilar e um PDF com as ações para começar hoje.</p>
 <button class="btn" type="button" id="dgo">Fazer o diagnóstico completo</button></div>
-<form class="card" name="lista-imersao" id="f" method="POST" action="/imersao.html?ok=1" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px">
+<form class="card" name="lista-imersao" id="f" method="POST" action="/imersao.html?ok=1" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px" novalidate>
 <input type="hidden" name="form-name" value="lista-imersao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
 <input type="hidden" name="nota_deus" id="h0"><input type="hidden" name="nota_saude" id="h1"><input type="hidden" name="nota_familia" id="h2"><input type="hidden" name="nota_trabalho" id="h3"><input type="hidden" name="pilar" id="hp">
 <div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Quer continuar essa caminhada?</div>
 <p style="font-size:.92rem">Entre na lista do livro e receba agora o <b>Guia 2027</b> (para imprimir): a jornada, os 4 pilares e os princípios, com 20 perguntas. Você também fica sabendo da data do livro antes de todo mundo.</p>
-<input class="f" id="ct" name="contato" required autocomplete="email" inputmode="email" placeholder="Seu WhatsApp ou e-mail" aria-label="Seu WhatsApp ou e-mail" style="margin-top:8px">
+<input class="f" id="ct" name="contato" required autocomplete="on" inputmode="text" placeholder="Seu WhatsApp ou e-mail" aria-label="Seu WhatsApp ou e-mail" style="margin-top:8px">
 <p class="err x" id="er" style="margin:-4px 0 8px">Digite um WhatsApp com DDD ou um e-mail.</p>
-<label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método (<a href="privacidade.html">privacidade</a>).</span></label>
+<input type="hidden" name="aceite" value="sim"><p class="ch" style="display:block">Ao tocar no botão, você autoriza o contato sobre o livro e o método. Sem spam (<a href="privacidade.html">privacidade</a>).</p>
 <button class="btn" type="submit">Quero o Guia 2027</button>
 <p class="d">Sem custo e sem spam. Você sai quando quiser.</p>
 <div class="bk"><span style="display:flex;flex-direction:column;align-items:center"><img src="img/livro-3d.png" alt="Capa conceito do livro"><span style="font-size:9px;opacity:.4">Capa conceito</span></span><p><b>O livro da Governança Existencial</b><br>Princípios de Alta Performance. O método completo, da Fundação ao Legado. Previsão: 2027.</p></div>
@@ -111,15 +111,15 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 <div class="vs" id="drv"></div>
 <div class="t2" style="font-size:1.05rem">Nos outros pilares</div>
 <div id="dro"></div>
-<form class="card" name="diagnostico" id="df" method="POST" action="/imersao.html" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px">
+<form class="card" name="diagnostico" id="df" method="POST" action="/imersao.html" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px" novalidate>
 <input type="hidden" name="form-name" value="diagnostico"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
 <input type="hidden" name="tipo" value="completo"><input type="hidden" name="nota_deus" id="dh0"><input type="hidden" name="nota_saude" id="dh1"><input type="hidden" name="nota_familia" id="dh2"><input type="hidden" name="nota_trabalho" id="dh3"><input type="hidden" name="pilar" id="dhp"><input type="hidden" name="nivel" id="dhn">
 <div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Receba o seu diagnóstico em PDF</div>
 <p style="font-size:.92rem">Com as suas notas, as ações para hoje e as novidades do livro. Por e-mail, você recebe também uma cópia.</p>
 <input class="f" id="dnm" name="nome" autocomplete="given-name" placeholder="Seu primeiro nome" aria-label="Seu primeiro nome" style="margin-top:8px">
-<input class="f" id="dct" name="contato" required autocomplete="email" inputmode="email" placeholder="Seu e-mail ou WhatsApp" aria-label="Seu e-mail ou WhatsApp">
+<input class="f" id="dct" name="contato" required autocomplete="on" inputmode="text" placeholder="Seu e-mail ou WhatsApp" aria-label="Seu e-mail ou WhatsApp">
 <p class="err x" id="der" style="margin:-4px 0 8px">Digite um e-mail ou um WhatsApp com DDD.</p>
-<label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método (<a href="privacidade.html">privacidade</a>).</span></label>
+<input type="hidden" name="aceite" value="sim"><p class="ch" style="display:block">Ao tocar no botão, você autoriza o contato sobre o livro e o método. Sem spam (<a href="privacidade.html">privacidade</a>).</p>
 <button class="btn" type="submit" id="dsb">Quero o meu PDF</button>
 <p class="d">Sem custo e sem spam. Guardamos só as suas notas e o seu contato.</p>
 </form>
