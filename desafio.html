@@ -41,6 +41,6 @@ ol{padding-left:22px;margin:22px 0 0}li{margin:0 0 10px;color:#2f3748}
 </div>
 <script>
 function tk(e){try{navigator.sendBeacon?navigator.sendBeacon("https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e):fetch("https://essencial.governancaexistencial.com.br/.netlify/functions/track?e="+e,{mode:"no-cors"})}catch(x){}}
-document.getElementById('pdf').onclick=()=>tk('desafio_pdf');document.getElementById('app').onclick=()=>tk('desafio_app');
+(function v(){if(document.visibilityState==='visible'&&!document.prerendering)tk('desafio_v');else document.addEventListener('visibilitychange',function f(){if(document.visibilityState==='visible'){tk('desafio_v');document.removeEventListener('visibilitychange',f)}})})();document.getElementById('pdf').onclick=()=>tk('desafio_pdf');document.getElementById('app').onclick=()=>tk('desafio_app');
 </script>
 </body></html>
