@@ -38,26 +38,30 @@ p{color:#2f3748;margin:0 0 14px}
 .lf .er{display:none;color:#b3261e;font-size:.82rem;margin:6px 0 0}.lf.bad .er{display:block}.hp{display:none}
 .lok{display:none}.lf.ok form{display:none}.lf.ok .lok{display:block}
 @media(max-width:360px){h1{font-size:1.7rem}.w{padding:14px 16px 40px}}
+.gh{display:flex;gap:12px;align-items:center}.gh img{width:64px;border-radius:4px;box-shadow:0 3px 10px rgba(20,33,61,.2);flex:none}
+h2.h3{font-size:1.1rem;margin-top:14px}
+.bar{position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(246,241,231,.96);box-shadow:0 -4px 16px rgba(20,33,61,.12);display:none;z-index:9}.bar.on{display:block}.bar a{display:flex;align-items:center;justify-content:center;min-height:50px;border-radius:25px;background:#14213d;color:#f6f1e7;font:600 16px Inter,Arial,sans-serif;text-decoration:none;max-width:580px;margin:0 auto}
 </style></head><body><div class="w">
 
 <div class="top"><a href="/">← Governança Existencial</a><span class="k" style="display:inline">Previsão: 2027</span></div>
 
 <div class="hero"><div class="hc"><img src="/img/livro-3d.png" alt="Capa conceito do livro"><small>Capa conceito</small></div>
-<div><span class="k">Apresentação do livro</span><h1>A história por trás <em>da obra</em></h1><p class="sub">Como crescer no trabalho sem quebrar a fé, a saúde e a família.</p></div></div>
+<div><span class="k">O livro da Governança Existencial</span><h1>Chegar ao topo <em>sem quebrar a base</em></h1><p class="sub">Entre na lista: você é avisado primeiro e ganha o Guia 2027 para imprimir.</p></div></div>
 <div class="by"><img src="/img/andre-avatar.jpg" alt="Andre Ocana"><span><b>Andre Ocana</b> · executivo do varejo há três décadas, escrevendo o livro</span></div>
 <div class="lf" id="lf"><form name="lista-imersao" method="POST" action="/apresentacao.html" data-netlify="true" netlify-honeypot="empresa">
 <input type="hidden" name="form-name" value="lista-imersao"><input type="hidden" name="pilar" value="apresentacao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
-<span class="k">Presente grátis · para imprimir</span>
-<b class="t">Guia 2027: Você cresceu. E a base?</b>
+<div class="gh"><img src="/img/guia-capa.jpg" alt="Capa do Guia 2027"><div><span class="k">Presente grátis · para imprimir</span>
+<b class="t">Guia 2027: Você cresceu. E a base?</b></div></div>
 <p class="ds">A jornada, os 4 pilares e os princípios do livro, com 20 perguntas e os seus compromissos para 2027. Você também é avisado primeiro quando o livro sair.</p>
 <input class="f" name="contato" required inputmode="email" autocomplete="email" placeholder="Seu WhatsApp ou e-mail" aria-label="Seu WhatsApp ou e-mail">
 <p class="er">Digite um WhatsApp com DDD ou um e-mail.</p>
-<button type="submit">Receber o guia</button>
+<button type="submit">Quero o guia e entrar na lista</button>
 <label class="ch"><input type="checkbox" name="aceite" value="sim" required><span>Autorizo o contato sobre o livro e o método. Sem spam (<a href="/privacidade.html">privacidade</a>).</span></label></form>
 <div class="lok"><b class="t">Pronto, você está na lista! 📘</b><p class="ds">Seu guia está aqui:</p><a class="cta" href="/guia-2027.pdf">Baixar o guia (PDF)</a></div></div>
 
 
-<h2>Onde tudo começou</h2>
+<h2>A história por trás do livro</h2>
+<h2 class="h3">Onde tudo começou</h2>
 <p>Este livro não nasceu de um plano de negócios ou de uma ideia repentina em uma sala de reuniões. Ele nasceu em um dos momentos mais sensíveis e vulneráveis da minha vida. Por muito tempo, a rotina intensa do mercado corporativo me treinou para acelerar. E eu acelerei. Mas, no auge dessa corrida, percebi que a minha verdadeira base, aquela que sustenta todo o resto, estava sendo negligenciada.</p>
 
 <h2>O divisor de águas e a decisão de escrever</h2>
@@ -98,4 +102,6 @@ function T(e){try{if(!/governancaexistencial\.com\.br$/.test(location.hostname))
 document.querySelectorAll(".lf form").forEach(function(f){var box=f.parentNode;f.contato.addEventListener("focus",function(){T("apres_int")});f.addEventListener("submit",function(e){e.preventDefault();var v=f.contato.value.trim(),d=v.replace(/\D/g,"");var ok=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||(d.length>=10&&d.length<=13&&!/[a-z]/i.test(v));if(!ok){box.className="lf bad";f.contato.focus();return}
 fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(new FormData(f)).toString()}).catch(function(){}).then(function(){box.className="lf ok";T("apres_ok")})})});
 T("apres_v");
-</script></body></html>
+</script>
+<div class="bar" id="bar"><a href="#lf">📘 Receber o Guia 2027 grátis</a></div>
+<script>(()=>{const lf=document.getElementById("lf"),bar=document.getElementById("bar");let vis=true,ok=false;if("IntersectionObserver" in window){new IntersectionObserver(e=>{vis=e[0].isIntersecting;upd()}).observe(lf)}function upd(){ok=document.body.classList.contains("ok")||lf.classList.contains("ok");const fim=(innerHeight+scrollY)>(document.body.scrollHeight-700);bar.classList.toggle("on",!vis&&!fim&&!ok)}addEventListener("scroll",upd,{passive:true})})();</script></body></html>
