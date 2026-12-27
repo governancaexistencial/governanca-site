@@ -1,7 +1,7 @@
 // 12 e-mails semanais do Caderno da Base (um por semana, depois da compra). Texto aprovado pelo André em 27/12/2026.
 const APP = "https://essencial.governancaexistencial.com.br/app/?o=cad";
 export const MAILS = [
- ["Semana 1 · Comece pela sua base", `Que bom ter você no Caderno da Base.
+ ["Semana 1 · Comece pela sua base", `Hoje começa a sua primeira semana.
 
 Esta semana é o ponto de partida da Fundação, a primeira fase: faça o diagnóstico dos 4 pilares e o mapa da base. Sem julgamento: nota baixa não é culpa, é só por onde começar.
 
