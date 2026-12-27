@@ -281,3 +281,29 @@ Base: o post de bastidores de 17/12 (13 comentários, 40 interações, 10 seguid
 - 26/12/2026 08h40 · Reel "Desafio Investir" (saiu às 07h01, media 18004410204046269, por outro chat) apagado pelo André: no feed 4:5 o título e o fim ficavam cortados. Republicado ajustado (conteúdo a 74%, centralizado, tudo dentro do corte 4:5; mesma legenda e áudio), insta-media/reel-desafio-investir-v2.mp4, media 17960676297343885. É este o post a turbinar (R$ 24/dia x 5, engajamento, GE Propósito). Regra: vídeos 9:16 para o feed com o conteúdo dentro da faixa central 1080x1350.
 - 26/12/2026 09h10 · Desafio Investir: folha pública governancaexistencial.com.br/desafio-investir.pdf (publicada no site, 1ª publicação do dia). Entrega honesta do que o Reel promete: (1) 5º link na bio "Desafio Investir · folha grátis"; (2) story insta-media/story-desafio.jpg postado pelo André com figurinha de link para o PDF e fixado no destaque "Desafio"; (3) automação de comentário DESAFIO no ManyChat (se o plano grátis permitir) ou resposta diária com o link. Atalho ?abrir=desafio no app descartado pelo André (confuso para quem testa). As tarefas de 12h30 e 19h30 de outro chat apontam para o Reel apagado; rodadas novas agendadas neste chat.
 - 26/12/2026 10h05 · Post "2027 vai cobrar resultado. Não deixe que cobre a sua base." (s19-2027-1..9, 6 atitudes por pilar + Pv 16:3 ARC + Mande LIVRO, mini bio, Siga) publicado a pedido do André ("Pode subir esse post agora… e vamos turbinar"), media 18158721280531780. Agendamento de 28/12 desligado. Feito a partir dos posts que mais trouxeram alcance e salvamentos (família 526/25 envios; listas 12 a 14 salvos). Turbinar este post como o principal da semana.
+
+## 17. Padrão único de conteúdo (pedido do André em 27/12/2026: "o comando da narrativa e jornada deve ser único… simplifique e foque em aumentar engajamento, seguidores e interesse no método e livro"). VALE ACIMA das regras de pedido das seções 14 a 16.
+
+Base: análise do Elton Euler (tese com nome próprio, vocabulário único, formatos fixos que se repetem, a mesma ideia em várias vozes, conteúdo → material grátis → comunidade). Não copiar: fofoca de famosos, tom "desagradar", números de faturamento como isca.
+
+1. Narrativa única: "Chegar ao topo sem quebrar a base." Todo post mostra UMA base (Deus, Saúde, Família ou Trabalho) e o caminho para cuidar dela. Vocabulário fixo: base, 4 pilares, jornada (Fundação, Construção, Blindagem, Legado), princípios, "Pra frente e pra cima!".
+2. Estrutura de todo post: gancho na capa (até 10 palavras, dor ou contraste, entendível sem conhecer o método) → 1 ideia por slide → versículo ARC (linha de Davi e Salomão) → ação para hoje → slide final fixo.
+3. Slide final fixo (igual em todos): "Siga @governancaexistencial · Mande LIVRO no direct e receba o Guia 2027 grátis".
+4. Fecho fixo da legenda (sempre estas 3 linhas, depois de 1 ou 2 linhas de conteúdo; máximo 5 linhas no total):
+   - Salve e envie para quem precisa ler.
+   - Comente "Pra frente e pra cima!" se esse é o seu compromisso.
+   - 📘 Mande LIVRO no direct e receba o Guia 2027 grátis.
+   Única exceção: o post ligado a uma automação de comentário do ManyChat (ex.: DESAFIO), que troca só a 3ª linha pela palavra dele.
+5. Grade fixa, 1 post por dia às 7h; o pilar da semana é o mesmo do app (semana 1 Deus, 2 Saúde, 3 Família, 4 Trabalho):
+   - Seg: Casa de Davi (história da Bíblia aplicada ao trabalho e à vida).
+   - Ter: Lista que se salva (pilar da semana).
+   - Qua: Verdade que incomoda (contraste com tom gentil, ex.: "Promoção não conserta casa quebrada").
+   - Qui: Princípio do livro (formato autor, frase assinada).
+   - Sex: Lista que se salva (outro pilar).
+   - Sáb: Bastidores do livro (1ª pessoa, foto tratada).
+   - Dom: Mensagem de domingo (imagem única, 4 passos + versículo).
+6. Stories: 9h, a capa do post do dia com contexto e a mesma frase final; na segunda, o vídeo da semana do app.
+7. Cores: sempre fundo creme e dourado suave; a cor do pilar só como destaque (Deus dourado, Saúde verde, Família azul, Trabalho terracota). Datas especiais mudam só detalhes (ex.: estrelinhas no Ano Novo), nunca o fundo.
+8. Distribuição: collab com parceiros de pilar (ex.: personal no pilar Saúde) quando houver o ok deles; o post de quinta também vai para o LinkedIn.
+9. Turbinar: só o post da semana com mais salvamentos e envios até quarta, objetivo visitas ao perfil, dentro do teto semanal.
+10. Medir toda quinta: seguidores, salvamentos, envios, comentários "Pra frente e pra cima!", quantos mandaram LIVRO e cadastros do Guia 2027.
