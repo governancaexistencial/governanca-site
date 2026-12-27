@@ -307,3 +307,5 @@ Base: análise do Elton Euler (tese com nome próprio, vocabulário único, form
 8. Distribuição: collab com parceiros de pilar (ex.: personal no pilar Saúde) quando houver o ok deles; o post de quinta também vai para o LinkedIn.
 9. Turbinar: só o post da semana com mais salvamentos e envios até quarta, objetivo visitas ao perfil, dentro do teto semanal.
 10. Medir toda quinta: seguidores, salvamentos, envios, comentários "Pra frente e pra cima!", quantos mandaram LIVRO e cadastros do Guia 2027.
+
+- 27/12/2026 07h00 · Mensagem de domingo "Neste último domingo do ano:" (domingo-2027.jpg, creme com dourado e estrelinhas, Sl 37:5 ARC; 1º post com o fecho fixo da seção 17) publicado, media 18089536562370818; story story-domingo-2027.jpg, media 18150373927588285.
