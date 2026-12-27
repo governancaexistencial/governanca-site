@@ -319,3 +319,9 @@ Base: análise do Elton Euler (tese com nome próprio, vocabulário único, form
 - 1 número por dia: cadastros (lista-imersao + bib_ok). Revisão completa na quinta.
 - Nada novo no app nem no site até 07/01, só correção de erro.
 - Números de 20 a 27/12 (Windsor): 11 posts, alcance 46 a 133 por post, 1 seguidor vindo de post; melhor = carrossel Desafio 4 faixas (6 salvos, 6 envios); 26/12 teve 4 posts no mesmo dia.
+
+### 18.1 Ajuste de 27/12/2026 19h40 (decisões do André)
+- **Semana: 5 posts de engajamento + 2 com a Biblioteca.** Seg a sex: posts para salvar, enviar e comentar, com pouco foco no livro; o último slide pede "Salve / Envie para alguém / Comente Pra frente e pra cima!". Sáb e dom: o último slide leva à Biblioteca ("Mande LIVRO no direct").
+- Em todos os posts, a legenda fecha com 1 linha discreta: "📘 Materiais grátis para 2027: mande LIVRO no direct."
+- **LinkedIn pausado até fevereiro.** Até o livro o foco é só Instagram (lista e seguidores). O lançamento (família, rede do trabalho, LinkedIn, convidados, influenciadores) terá estratégia própria, perto do livro.
+- **Porta única no ar desde 27/12 19h40:** site, app da GE, Essencial GF e os 4 PDFs grátis (1 QR) levam à Biblioteca. ManyChat LIVRO → /kit/?o=dm (André troca).
