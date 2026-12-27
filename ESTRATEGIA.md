@@ -309,3 +309,13 @@ Base: análise do Elton Euler (tese com nome próprio, vocabulário único, form
 10. Medir toda quinta: seguidores, salvamentos, envios, comentários "Pra frente e pra cima!", quantos mandaram LIVRO e cadastros do Guia 2027.
 
 - 27/12/2026 07h00 · Mensagem de domingo "Neste último domingo do ano:" (domingo-2027.jpg, creme com dourado e estrelinhas, Sl 37:5 ARC; 1º post com o fecho fixo da seção 17) publicado, media 18089536562370818; story story-domingo-2027.jpg, media 18150373927588285.
+
+## 18. Modo simples até 07/01/2027 (decisão do André em 27/12/2026 19h20: "Simplifica tudo para garantir alinhamento e foco… Fechado, prepare"). VALE ACIMA da seção 17 no que mudar.
+- 1 objetivo: cadastros na lista do livro. Meta honesta: 20 até 07/01 (eram 5 reais em 27/12; a de 50 até 31/12 ficou fora de alcance).
+- 1 porta: Biblioteca da Base (essencial.governancaexistencial.com.br/kit). Bio (1º link, ?o=ig), boas-vindas do direct (?o=bv), palavra LIVRO no ManyChat e anúncios levam para ela. /apresentacao e /imersao continuam no ar, sem divulgar.
+- 1 pedido em todo post (slide final e última linha da legenda): "📘 Mande LIVRO no direct e receba a Biblioteca grátis." (exceção: post com DESAFIO troca só essa linha).
+- 3 formatos, 1 post por dia às 7h: Lista para salvar (ter, qui, sáb) · Casa de Davi (seg, qua) · Mensagem, imagem única com 4 passos e versículo ARC (sex, dom). Nunca mais de 1 post no mesmo dia.
+- 1 impulso por semana: o post com mais salvamentos + envios, objetivo visitas ao perfil, até R$ 100/semana. Sem anúncio de tráfego para o site (27/12: /imersao 236 visitas e 4 toques; /apresentacao 110 visitas e 0 cadastro).
+- 1 número por dia: cadastros (lista-imersao + bib_ok). Revisão completa na quinta.
+- Nada novo no app nem no site até 07/01, só correção de erro.
+- Números de 20 a 27/12 (Windsor): 11 posts, alcance 46 a 133 por post, 1 seguidor vindo de post; melhor = carrossel Desafio 4 faixas (6 salvos, 6 envios); 26/12 teve 4 posts no mesmo dia.
