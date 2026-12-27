@@ -61,6 +61,10 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 <div id="ra"></div>
 <p class="d" style="text-align:left"><a id="rlk" href="index.html#pilares">Ler o pilar completo ›</a></p>
 
+<div class="card dcta" style="margin-top:14px"><span class="k">Quer ir mais fundo?</span>
+<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d;margin-top:4px">Diagnóstico completo dos 4 pilares</div>
+<p style="font-size:.92rem;margin:6px 0 0">20 perguntas, cerca de 4 minutos. Você recebe a sua nota de 0 a 100 em cada pilar e um PDF com as ações para começar hoje.</p>
+<button class="btn" type="button" id="dgo">Fazer o diagnóstico completo</button></div>
 <div id="prova1" style="margin-top:22px">
 <div class="t2">“Eu sou prova viva de que <span style="white-space:nowrap">é possível.”</span></div>
 <p>São 30 anos de varejo aprendendo que liderar é, antes de tudo, servir. Deus guia cada passo, e a família é o meu motor. Por isso estou escrevendo o livro da <span style="white-space:nowrap">Governança Existencial</span>: para ajudar você a fortalecer cada pilar e transformar isso em resultado e prosperidade.</p>
@@ -71,10 +75,6 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 </div>
 </div>
 
-<div class="card dcta" style="margin-top:20px"><span class="k">Quer ir mais fundo?</span>
-<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d;margin-top:4px">Diagnóstico completo dos 4 pilares</div>
-<p style="font-size:.92rem;margin:6px 0 0">20 perguntas, cerca de 4 minutos. Você recebe a sua nota de 0 a 100 em cada pilar e um PDF com as ações para começar hoje.</p>
-<button class="btn" type="button" id="dgo">Fazer o diagnóstico completo</button></div>
 <form class="card" name="lista-imersao" id="f" method="POST" action="/imersao.html?ok=1" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px" novalidate>
 <input type="hidden" name="form-name" value="lista-imersao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
 <input type="hidden" name="nota_deus" id="h0"><input type="hidden" name="nota_saude" id="h1"><input type="hidden" name="nota_familia" id="h2"><input type="hidden" name="nota_trabalho" id="h3"><input type="hidden" name="pilar" id="hp">
@@ -126,6 +126,7 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 <div class="card x" id="dok" style="margin-top:20px;text-align:center"><div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Pronto! 🙏</div>
 <p id="dokt" style="font-size:.92rem">Baixe o seu diagnóstico abaixo.</p>
 <button class="btn" type="button" id="dpdf">Baixar meu diagnóstico (PDF)</button>
+<div id="dia" class="x" style="text-align:left;background:#fbf6ea;border:1px solid #e3d6b4;border-radius:12px;padding:12px;margin-top:10px;font-size:.9rem"></div>
 <a class="btn o" href="https://whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B" target="_blank" rel="noopener">Seguir o canal do livro</a>
 <p style="font-size:.9rem;margin-top:12px">Pra frente e pra cima!</p></div>
 <button class="btn o" type="button" id="drefaz">Refazer o diagnóstico</button>
@@ -216,12 +217,25 @@ function dpdf(){var J=MP(),W=210,M=18,y,nm=($("dnm").value||"").trim(),lo=DN._lo
  J.save("diagnostico-4-pilares"+(nm?"-"+nm.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"").replace(/[^a-z0-9]+/g,"-"):"")+".pdf");T("diag_pdf")}
 $("dgo").addEventListener("click",function(){if(!$("dqs").innerHTML)dbuild();document.body.className="dc";window.scrollTo(0,0);T("diag_v")});
 $("dvolta").addEventListener("click",function(){document.body.className=window.__dd?"":"res";window.scrollTo(0,0)});
-$("dver").addEventListener("click",function(){if(Object.keys(DR).length<20){$("dqe").className="err";var f=[].filter.call(document.querySelectorAll(".sc"),function(g){return !DR[g.getAttribute("data-q")]})[0];if(f)f.scrollIntoView({block:"center"});return}dshow()});
+$("dver").addEventListener("click",function(){if(Object.keys(DR).length<20){$("dqe").className="err";var f=[].filter.call(document.querySelectorAll(".sc"),function(g){return !DR[g.getAttribute("data-q")]})[0];if(f)f.scrollIntoView({block:"center"});return}dshow();dsave()});
 $("drefaz").addEventListener("click",function(){DR={};$("dqs").innerHTML="";dbuild();$("dpg").firstChild.nodeValue="0 de 20 respondidas";$("dpb").style.width="0";$("df").className="card";$("dok").className="card x";document.body.className="dc";window.scrollTo(0,0)});
 $("dct").addEventListener("input",function(){$("der").className="err x"});
 $("df").addEventListener("submit",function(e){e.preventDefault();var v=$("dct").value.trim(),d=v.replace(/\D/g,""),em=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);if(!(em||(d.length>=10&&d.length<=13&&!/[a-z]/i.test(v)))){$("der").className="err";$("dct").focus();return}
  $("dsb").disabled=true;$("dsb").textContent="Enviando...";var fd=new FormData($("df"));
- fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(fd).toString()}).catch(function(){}).then(function(){$("df").className="card x";$("dokt").textContent=em?"Enviamos uma cópia para o seu e-mail. Baixe também agora:":"Baixe o seu diagnóstico abaixo.";$("dok").className="card";T("imersao_ok");dpdf()})});
-$("dpdf").addEventListener("click",dpdf);
-if(/[?&]d=1/.test(location.search)){window.__dd=1;$("dgo").click()}
+ fetch("/",{method:"POST",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(fd).toString()}).catch(function(){}).then(function(){$("df").className="card x";$("dokt").textContent=em?"Enviamos uma cópia para o seu e-mail. Baixe também agora:":"Baixe o seu diagnóstico abaixo.";$("dok").className="card";T("imersao_ok");dsave(1);if(IAB)diab();else dpdf()})});
+
+var IAB=/Instagram|FBAN|FBAV|FB_IAB/i.test(navigator.userAgent),AND=/Android/i.test(navigator.userAgent);
+function dcode(){var r="";DK.forEach(function(k){for(var j=0;j<5;j++)r+=DR[k+j]||0});return r}
+function dsave(pdf){try{var u=new URL(location.href);u.searchParams.set("d","1");u.searchParams.set("r",dcode());var nm=($("dnm").value||"").trim();if(nm)u.searchParams.set("nm",nm.slice(0,30));if(pdf)u.searchParams.set("pdf","1");history.replaceState(null,"",u.toString());return u}catch(e){return null}}
+function diab(){var u=dsave(1);T("diag_iab");var h='<b>O navegador do Instagram não deixa baixar arquivos.</b><br>';
+ if(AND&&u){var it="intent://"+u.host+u.pathname+u.search+"#Intent;scheme=https;package=com.android.chrome;S.browser_fallback_url="+encodeURIComponent(u.toString())+";end";h+='Abra no Chrome: o seu diagnóstico já vai junto e o PDF baixa sozinho.<a class="btn" style="margin-top:10px" href="'+it+'">Abrir no Chrome e baixar</a>'}
+ else h+='Toque em <b>⋯</b> no canto de cima e escolha <b>Abrir no navegador externo</b>. O seu diagnóstico vai junto e o PDF baixa sozinho.';
+ if(/@/.test($("dct").value))h+='<br><span style="color:#6b6457">Uma cópia também foi para o seu e-mail.</span>';
+ $("dia").innerHTML=h;$("dia").className=""}
+$("dpdf").addEventListener("click",function(){if(IAB)diab();else dpdf()});
+if(/[?&]d=1/.test(location.search)){window.__dd=1;$("dgo").click();var Q=new URLSearchParams(location.search),R=Q.get("r")||"";
+ if(/^[1-5]{20}$/.test(R)){var i=0;DK.forEach(function(k){for(var j=0;j<5;j++){DR[k+j]=+R[i++]}});
+  [].forEach.call(document.querySelectorAll(".sc"),function(g){var v=DR[g.getAttribute("data-q")];[].forEach.call(g.children,function(b){b.className=(+b.getAttribute("data-v")===v)?"on":""})});
+  if(Q.get("nm"))$("dnm").value=Q.get("nm");dshow();
+  if(Q.get("pdf")==="1"){$("df").className="card x";$("dokt").textContent="Aqui está o seu diagnóstico:";$("dok").className="card";if(IAB)diab();else setTimeout(dpdf,400)}}}
 </script></body></html>
