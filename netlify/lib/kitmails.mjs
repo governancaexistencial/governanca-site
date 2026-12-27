@@ -1,0 +1,48 @@
+// 12 e-mails semanais do Caderno da Base (um por semana, depois da compra). Texto aprovado pelo André em 27/12/2026.
+const APP = "https://essencial.governancaexistencial.com.br/app/?o=cad";
+export const MAILS = [
+ ["Semana 1 · Comece pela sua base", `Que bom ter você no Caderno da Base.
+
+Esta semana é o Ponto de partida (Bloco 1 · Fundação): faça o diagnóstico dos 4 pilares e o mapa da base. Sem julgamento: nota baixa não é culpa, é só por onde começar.
+
+Dica: uma semana por sessão, cerca de 45 minutos. No dia a dia, 2 minutos para viver a ação de cada pilar.
+
+“O SENHOR é o meu pastor; nada me faltará.” Salmos 23:1 (ARC)`],
+ ["Semana 2 · A casa na rocha", `Esta semana: a parábola dos dois construtores, a página da Fundação e o guia com uma prática por pilar. Depois, escolha as ações do seu plano do bloco.
+
+Pergunta para a semana: onde a minha casa está construída na areia?`],
+ ["Semana 3 · Quem você é antes do crachá", `Fechamento do Bloco 1: os princípios Fé e Sabedoria, a página "Quem eu sou antes do crachá" e os seus 3 princípios inegociáveis.
+
+Pode destacar essas duas folhas e colocar à vista. Elas vão acompanhar você até a Semana 12.`],
+ ["Semana 4 · A torre e o custo", `Começa o Bloco 2 · Construção: crescer sem pagar com a base.
+
+Leia a parábola da torre e faça a conta: quanto o que você está construindo custa em tempo, saúde, dinheiro e presença em casa?`],
+ ["Semana 5 · Servir e ser fiel no pequeno", `Esta semana: os princípios Servir e Fidelidade no pequeno. Para quem vende, empreende ou quer crescer na empresa, a página "Meu cliente e a minha oferta" (opcional).
+
+Uma ação simples: entregue algo além do que foi pedido, bem feito, sem esperar aplauso.`],
+ ["Semana 6 · Minha carreira em 2027", `Fechamento do Bloco 2: "Minha carreira em 2027" e a folha Parar · Ajustar · Manter · Começar, com uma meta por pilar.
+
+Ferramenta da semana: nunca leve só o problema. 1 problema, 3 caminhos, 1 recomendação.`],
+ ["Semana 7 · O celeiro da formiga", `Começa o Bloco 3 · Blindagem: aguentar a pressão sem perder a base.
+
+Leia a página da Blindagem e o guia da fase. Escolha um cuidado por pilar para as próximas 3 semanas.`],
+ ["Semana 8 · Coração, dívidas e proteção", `Semana importante: Coragem, cuidar da emoção, dívidas e reserva, e "Se algo acontecer amanhã".
+
+Se a tristeza ou a ansiedade não passam, fale com alguém de confiança e, se precisar, procure um médico ou psicólogo. Pedir ajuda não é falta de fé. Em momento difícil demais: CVV, ligue 188 (sem custo, 24 horas).`],
+ ["Semana 9 · Desafio Reserva", `Fechamento do Bloco 3: o Desafio Reserva, o Combinado da casa e o Ritual mensal do caixa.
+
+Pinte o primeiro quadrinho esta semana. Não precisa ser muito: precisa ser sempre.`],
+ ["Semana 10 · Os talentos", `Começa o Bloco 4 · Legado: o sucesso que transborda.
+
+A parábola dos talentos, a página do Legado com o plano de doar e "Meus talentos e meu plano". Que talento você está enterrando por medo?`],
+ ["Semana 11 · Amor e multiplicar", `Esta semana: o princípio Amor, os Desafios Investir e a Mandala dos seus princípios.
+
+Lembrete: aqui é para aprender. Antes de investir, estude, procure um especialista e peça direção a Deus.`],
+ ["Semana 12 · Ponto de chegada", `Você chegou à Semana 12. Refaça o diagnóstico, compare com a Semana 1 e escreva a carta para ler em dezembro.
+
+Respire antes de julgar: não é prova, é a foto do caminho. Obrigado por caminhar até aqui.
+
+Para seguir todo dia, o app da Governança Existencial é grátis: ${APP}
+
+Pra frente e pra cima!`]
+];
