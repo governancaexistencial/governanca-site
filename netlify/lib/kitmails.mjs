@@ -46,3 +46,17 @@ Para seguir todo dia, o app da Governança Existencial é grátis: ${APP}
 
 Pra frente e pra cima!`]
 ];
+
+// Dia 2 depois da compra (aprovado pelo André em 28/12/2026): tirar a barreira de começar.
+export const DIA2 = ["Comece por uma folha só", `Se o planner ainda está no celular, sem imprimir, tudo bem. Acontece.
+
+Não precisa imprimir tudo agora. Hoje, imprima só as 2 folhas do diagnóstico da Semana 1: 20 perguntas, de 1 a 5, sobre Deus, Saúde, Família e Trabalho. Leva uns 10 minutos.
+
+A nota mais baixa não é defeito. É só por onde começar.
+
+Se quiser, responda este e-mail com uma palavra: o pilar que você vai cuidar primeiro. Escrever ajuda a assumir o compromisso.
+
+“Confia ao SENHOR as tuas obras, e teus pensamentos serão estabelecidos.” Provérbios 16:3 (ARC)
+
+Pra frente e pra cima!
+Andre`];
