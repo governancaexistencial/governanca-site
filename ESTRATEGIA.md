@@ -325,3 +325,5 @@ Base: análise do Elton Euler (tese com nome próprio, vocabulário único, form
 - Em todos os posts, a legenda fecha com 1 linha discreta: "📘 Materiais grátis para 2027: mande LIVRO no direct."
 - **LinkedIn pausado até fevereiro.** Até o livro o foco é só Instagram (lista e seguidores). O lançamento (família, rede do trabalho, LinkedIn, convidados, influenciadores) terá estratégia própria, perto do livro.
 - **Porta única no ar desde 27/12 19h40:** site, app da GE, Essencial GF e os 4 PDFs grátis (1 QR) levam à Biblioteca. ManyChat LIVRO → /kit/?o=dm (André troca).
+
+- 28/12/2026 06h58 · Post publicado: carrossel "Casa de Davi · 2026 terminou pesado?" (7 slides, s21-davi-1..7), media id 18124106515795608, pedido LIVRO no direct.
