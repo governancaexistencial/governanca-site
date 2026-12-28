@@ -327,3 +327,5 @@ Base: análise do Elton Euler (tese com nome próprio, vocabulário único, form
 - **Porta única no ar desde 27/12 19h40:** site, app da GE, Essencial GF e os 4 PDFs grátis (1 QR) levam à Biblioteca. ManyChat LIVRO → /kit/?o=dm (André troca).
 
 - 28/12/2026 06h58 · Post publicado: carrossel "Casa de Davi · 2026 terminou pesado?" (7 slides, s21-davi-1..7), media id 18124106515795608, pedido LIVRO no direct.
+
+- 28/12/2026 09h30 · Produto pago renomeado: **Governe sua Vida · Planner de 90 dias** (antes "Caderno da Base"), R$ 19,90, promessa "90 dias para crescer sem quebrar o que importa". Motivo: no Brasil quem vende esse tipo de material chama de planner e o nome leva o resultado; "Caderno" soa escolar. Guia 2027 (grátis) = onde você está; planner (pago) = como mudar em 90 dias; o Guia termina com a página "Seu próximo passo". Usar esse nome em tudo (posts, stories, páginas, e-mails).

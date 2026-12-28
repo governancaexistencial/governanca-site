@@ -1,4 +1,4 @@
-// 12 e-mails semanais do Caderno da Base (um por semana, depois da compra). Texto aprovado pelo André em 27/12/2026.
+// 12 e-mails semanais do planner Governe sua Vida (um por semana, depois da compra). Texto aprovado pelo André em 27/12/2026.
 const APP = "https://essencial.governancaexistencial.com.br/app/?o=cad";
 export const MAILS = [
  ["Semana 1 · Comece pela sua base", `Hoje começa a sua primeira semana.

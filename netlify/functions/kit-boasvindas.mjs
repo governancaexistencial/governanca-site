@@ -1,4 +1,4 @@
-// A cada 10 minutos: quem comprou o Caderno da Base recebe na hora o e-mail "Seu Caderno chegou", com os links de download.
+// A cada 10 minutos: quem comprou o planner Governe sua Vida recebe na hora o e-mail "Seu planner chegou", com os links de download.
 // A lista vem do app (kit.mjs ?novas=1, compras aprovadas nos últimos 3 dias) e o envio é marcado lá (?bvok=). Chave: KIT_LISTA_CHAVE.
 import { smtpSend } from "./submission-created.mjs";
 export const config = { schedule: "*/10 * * * *" };
@@ -7,7 +7,7 @@ const APP = "https://essencial.governancaexistencial.com.br";
 const KIT = APP + "/.netlify/functions/kit";
 const b64 = (s) => Buffer.from(s, "utf8").toString("base64");
 const wrap = (s) => s.replace(/.{1,76}/g, "$&\r\n");
-export const texto = (pid) => `Que bom ter você com a gente. Seu Caderno da Base já está liberado.
+export const texto = (pid) => `Que bom ter você com a gente. Seu planner Governe sua Vida já está liberado.
 
 Para baixar:
 • Frente e verso (recomendado): ${KIT}?baixar=1&v=fv&payment_id=${pid}
@@ -31,7 +31,7 @@ export default async () => {
   let lista = [];
   try { const r = await fetch(KIT + "?novas=1", { headers: { "x-lista": k } }); if (r.ok) lista = (await r.json()).lista || []; } catch (e) { console.log("lista", e.message); return; }
   for (const it of lista.slice(0, 20)) {
-    const data = [`From: =?UTF-8?B?${b64("Andre Ocana · Governança Existencial")}?= <${FROM}>`, `To: <${it.email}>`, `Subject: =?UTF-8?B?${b64("Seu Caderno da Base chegou 📘")}?=`, `Date: ${new Date().toUTCString()}`, `Message-ID: <bv${Date.now().toString(36)}${it.pid}@governancaexistencial.com.br>`, "MIME-Version: 1.0", "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(texto(it.pid))), ""].join("\r\n");
+    const data = [`From: =?UTF-8?B?${b64("Andre Ocana · Governança Existencial")}?= <${FROM}>`, `To: <${it.email}>`, `Subject: =?UTF-8?B?${b64("Seu planner Governe sua Vida chegou 📘")}?=`, `Date: ${new Date().toUTCString()}`, `Message-ID: <bv${Date.now().toString(36)}${it.pid}@governancaexistencial.com.br>`, "MIME-Version: 1.0", "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(texto(it.pid))), ""].join("\r\n");
     try { await smtpSend({ user: FROM, pass, to: it.email, data }); await fetch(KIT + "?bvok=" + it.pid, { headers: { "x-lista": k } }); }
     catch (e) { console.log("falha", it.pid, e.message); }
   }
