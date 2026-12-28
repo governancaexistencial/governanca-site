@@ -191,6 +191,9 @@ export default async (req) => {
     if (!pass) { console.log("GMAIL_APP_PASSWORD ausente"); return new Response("sem senha"); }
     try { await smtpSend({ user: FROM, pass, to: FROM, data: aviso(p) }); } catch (e) { console.log("falha aviso:", e.message); }
     if (!isEmail(v)) return new Response("sem e-mail");
+    if (p.form_name === "lista-imersao" && process.env.KIT_LISTA_CHAVE) {
+      try { await fetch("https://essencial.governancaexistencial.com.br/.netlify/functions/kit?lead=1", { method: "POST", headers: { "x-lista": process.env.KIT_LISTA_CHAVE, "Content-Type": "application/json" }, body: JSON.stringify({ email: v, o: (p.data && p.data.pilar) || "" }) }); } catch (e) { console.log("lead", e.message); }
+    }
     const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : mensagem(v);
     await smtpSend({ user: FROM, pass, to: v, data });
     console.log("boas-vindas enviadas");
