@@ -187,6 +187,7 @@ const CANAL_TURMA = "https://www.instagram.com/channel/SnXnP1wb-Hd0mJwl/"; // ca
 function mensagemTurma(to) {
   const APP = "https://essencial.governancaexistencial.com.br/app/?o=turma";
   const GUIA_P = "https://governancaexistencial.com.br/guia";
+  const ROT = "https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail";
   const txt = `Você está na Turma 1! 🎉
 
 "30 dias para governar sua vida" começa na terça, 19/01/2027. É grátis.
@@ -218,19 +219,42 @@ Andre Ocana · Governança Existencial
 P.S. Quer ir além dos 30 dias? O planner Governe sua Vida tem 90 dias de plano para imprimir e libera o app completo por 1 ano, por R$ 19,90: https://essencial.governancaexistencial.com.br/kit/planner.html?o=turmaemail
 
 Para sair, é só responder este e-mail com a palavra "sair".`;
+  const BT = (href, t, sec) => `<p style="margin:12px 0 0"><a href="${href}" style="display:inline-block;${sec ? "background:#fff;color:#14213d;border:2px solid #14213d;padding:12px 22px" : "background:#14213d;color:#f6f1e7;padding:14px 24px"};text-decoration:none;font-weight:bold;font-size:16px;border-radius:30px">${t}</a></p>`;
+  const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
+<div style="max-width:560px;margin:0 auto;padding:28px 22px">
+<div style="height:6px;background:#a8822f;border-radius:3px"></div>
+<p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">TURMA 1 · GRÁTIS · 19/01 A 15/02</p>
+<h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Você está na Turma 1! 🎉</h1>
+<p style="font-size:16px;line-height:1.6;margin:0">"30 dias para governar sua vida" começa na <b>terça, 19/01</b>. Antes disso, são só 2 passos:</p>
+<div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>1. Entre no canal da Turma</b><br>É por lá que a turma se comunica: avisos e a tarefa de cada semana.</p>
+${BT(CANAL_TURMA, "Entrar no canal no Instagram")}
+<p style="font-size:13px;line-height:1.5;color:#5a6274;margin:10px 0 0">Não abriu? No perfil @governancaexistencial, o canal fica logo abaixo da bio.</p>
+</div>
+<div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>2. Baixe o app grátis</b><br>Nele você faz o diagnóstico e as 4 tarefas do dia. Deixe na tela do celular.</p>
+${BT(APP, "Abrir o app")}
+</div>
+<p style="font-size:16px;line-height:1.6;margin:22px 0 0"><b>Como funciona:</b> toda terça chega, no canal e aqui no e-mail, o princípio da semana e uma tarefa simples em cada pilar: Deus, Saúde, Família e Trabalho.</p>
+${BT(ROT, "Ver o roteiro das 4 semanas", 1)}
+<p style="font-size:14px;line-height:1.6;color:#5a6274;margin:20px 0 0">Para não perder nada, marque este e-mail como "não é spam" ou mova para a caixa principal.</p>
+<p style="font-size:16px;line-height:1.6"><b>Até terça, 19/01. Pra frente e pra cima!</b><br>Andre Ocana · Governança Existencial</p>
+<p style="font-size:12px;color:#8a8f99;margin-top:24px">Para sair, é só responder este e-mail com a palavra "sair".</p>
+</div></body></html>`;
   const bnd = "gt" + Date.now().toString(36);
   return [
     `From: =?UTF-8?B?${b64("Andre Ocana · Governança Existencial")}?= <${FROM}>`,
     `To: <${to}>`,
     `Reply-To: <${FROM}>`,
-    `Subject: =?UTF-8?B?${b64("Você está na Turma 1 · começamos em 19/01 🎉")}?=`,
+    `Subject: =?UTF-8?B?${b64("Você está na Turma 1 · começamos terça, 19/01 🎉")}?=`,
     `Date: ${new Date().toUTCString()}`,
     `Message-ID: <${bnd}@governancaexistencial.com.br>`,
     "MIME-Version: 1.0",
-    "Content-Type: text/plain; charset=UTF-8",
-    "Content-Transfer-Encoding: base64",
+    `Content-Type: multipart/alternative; boundary="${bnd}"`,
     "",
-    Buffer.from(txt, "utf8").toString("base64").replace(/.{1,76}/g, "$&\r\n"),
+    `--${bnd}`, "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(txt)),
+    `--${bnd}`, "Content-Type: text/html; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(html)),
+    `--${bnd}--`,
     "",
   ].join("\r\n");
 }
