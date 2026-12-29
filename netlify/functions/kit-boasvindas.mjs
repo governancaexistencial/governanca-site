@@ -13,6 +13,10 @@ Para baixar:
 • Frente e verso (recomendado): ${KIT}?baixar=1&v=fv&payment_id=${pid}
 • Só frente: ${KIT}?baixar=1&payment_id=${pid}
 
+O app que anda junto com o planner (liberado por 1 ano):
+Abra no celular, com um toque: ${APP}/app/?convite=GOVERNE27&o=pl
+Lá você marca as tarefas do dia nos 4 pilares, faz o diagnóstico e acompanha o Desafio Investir. Se pedir um cupom, use GOVERNE27.
+
 Como começar:
 1. Imprima com calma. Se não tiver impressora, use um caderno comum.
 2. Separe cerca de 45 minutos por semana. No dia a dia, 2 minutos bastam.

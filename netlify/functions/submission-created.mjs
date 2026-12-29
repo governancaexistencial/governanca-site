@@ -181,6 +181,49 @@ export function smtpSend({ host = "smtp.gmail.com", port = 465, plain = false, u
   });
 }
 
+
+// Turma 1 (30 dias, grátis): boas-vindas próprias para quem se inscreve pela Biblioteca com pilar *_turma_*
+const CANAL_TURMA = ""; // link do canal de transmissão do Instagram da Turma 1 (preencher quando o André criar)
+function mensagemTurma(to) {
+  const APP = "https://essencial.governancaexistencial.com.br/app/?o=turma";
+  const GUIA_P = "https://governancaexistencial.com.br/guia";
+  const txt = `Você está na Turma 1! 🎉
+
+"30 dias para governar sua vida" começa na segunda, 19/01/2027. É grátis.
+
+Como funciona:
+• Toda segunda chega aqui no seu e-mail a tarefa da semana em cada pilar: Deus, Saúde, Família e Trabalho.
+• No dia a dia, o app ajuda: 4 tarefas simples e um espaço para anotar como foi o dia.
+• No fim da semana, você envia o seu resumo pelo app, em 10 segundos. Ninguém da turma vê o que você mandou.
+• No fim dos 30 dias, pedimos o seu depoimento: o que mudou para você.
+
+Antes de começar (leva 10 minutos):
+1. Abra o app e deixe na tela do celular: ${APP}
+   Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".
+2. Faça o diagnóstico do Guia 2027 para saber o seu ponto de partida: ${GUIA_P}
+${CANAL_TURMA ? `3. Entre no canal da Turma no Instagram: ${CANAL_TURMA}
+` : ""}
+Até segunda, 19/01. Pra frente e pra cima!
+Andre Ocana · Governança Existencial
+
+Para sair, é só responder este e-mail com a palavra "sair".`;
+  const bnd = "gt" + Date.now().toString(36);
+  return [
+    `From: =?UTF-8?B?${b64("Andre Ocana · Governança Existencial")}?= <${FROM}>`,
+    `To: <${to}>`,
+    `Reply-To: <${FROM}>`,
+    `Subject: =?UTF-8?B?${b64("Você está na Turma 1 · começamos em 19/01 🎉")}?=`,
+    `Date: ${new Date().toUTCString()}`,
+    `Message-ID: <${bnd}@governancaexistencial.com.br>`,
+    "MIME-Version: 1.0",
+    "Content-Type: text/plain; charset=UTF-8",
+    "Content-Transfer-Encoding: base64",
+    "",
+    Buffer.from(txt, "utf8").toString("base64").replace(/.{1,76}/g, "$&\r\n"),
+    "",
+  ].join("\r\n");
+}
+
 export default async (req) => {
   try {
     const body = await req.json();
@@ -194,7 +237,8 @@ export default async (req) => {
     if (p.form_name === "lista-imersao" && process.env.KIT_LISTA_CHAVE) {
       try { await fetch("https://essencial.governancaexistencial.com.br/.netlify/functions/kit?lead=1", { method: "POST", headers: { "x-lista": process.env.KIT_LISTA_CHAVE, "Content-Type": "application/json" }, body: JSON.stringify({ email: v, o: (p.data && p.data.pilar) || "" }) }); } catch (e) { console.log("lead", e.message); }
     }
-    const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : mensagem(v);
+    const ehTurma = p.form_name === "lista-imersao" && /turma/.test(String((p.data && p.data.pilar) || ""));
+    const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : ehTurma ? mensagemTurma(v) : mensagem(v);
     await smtpSend({ user: FROM, pass, to: v, data });
     console.log("boas-vindas enviadas");
     return new Response("enviado");
@@ -204,4 +248,4 @@ export default async (req) => {
   }
 };
 
-export { mensagem, mensagemDiag, aviso };
+export { mensagem, mensagemDiag, mensagemTurma, aviso };
