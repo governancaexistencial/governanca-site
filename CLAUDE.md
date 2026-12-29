@@ -104,3 +104,4 @@
   - Mesmo pacote (29/12 14h): index, imersao, guia, desafio, apresentacao e pilar-*.html com body{text-wrap:balance}; index, imersao e guia com as duas últimas palavras presas (sem palavra sozinha na última linha) e o "·" preso à palavra anterior; botão do topo "Entrar na Turma 1 grátis" (a data saía sozinha na 2ª linha).
   - Mesmo pacote (29/12 14h30): e-mail de boas-vindas da Turma com o link do roteiro das 4 semanas (essencial…/kit/roteiro.html?o=turmaemail).
   - 29/12/2026 15h · chat principal: e-mail de boas-vindas da Turma descreve o roteiro leve (por semana: um princípio do livro, uma tarefa em cada pilar e uma reflexão; terça chega o princípio e as 4 tarefas).
+- 29/12/2026 12h45 · chat principal (mesmo pedido): e-mail de boas-vindas da Turma em 2 passos (1 abrir o app; 2 entrar no canal "Turma 1 · 30 dias", link do canal e, se não abrir, pelo perfil @governancaexistencial); "Terça: chega neste e-mail e no canal…".

@@ -191,14 +191,20 @@ function mensagemTurma(to) {
 
 "30 dias para governar sua vida" começa na terça, 19/01/2027. É grátis.
 
-Seu único passo agora: abra o app grátis e deixe na tela do celular. É nele que você acompanha os 30 dias.
+São 2 passos:
+
+1. Abra o app grátis e deixe na tela do celular. É nele que você faz as tarefas e vê o seu antes e depois.
 ${APP}
 (Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".)
+
+2. Entre no canal "Turma 1 · 30 dias" no Instagram. É lá que a turma se comunica, com os avisos e lembretes da semana.
+Pelo celular: ${CANAL_TURMA}
+Se o link não abrir, vá ao perfil @governancaexistencial: o canal fica logo abaixo da bio.
 
 O roteiro das 4 semanas (por semana: um princípio do livro, uma tarefa simples em cada pilar e uma reflexão): https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail
 
 Como funciona:
-• Terça: chega neste e-mail o princípio da semana e uma tarefa para cada pilar (Deus, Saúde, Família e Trabalho).
+• Terça: chega neste e-mail e no canal o princípio da semana e uma tarefa para cada pilar (Deus, Saúde, Família e Trabalho).
 • No dia a dia: o app acompanha, com 4 tarefas simples e um espaço para anotar como foi o dia.
 • Sábado: você marca o que fez e envia pelo app, em 10 segundos. Ninguém da turma vê o que você mandou.
 
