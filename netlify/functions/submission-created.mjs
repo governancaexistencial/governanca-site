@@ -195,10 +195,10 @@ Seu único passo agora: abra o app grátis e deixe na tela do celular. É nele q
 ${APP}
 (Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".)
 
-O roteiro das 4 semanas (diagnóstico, princípios, leituras, reflexões, compromissos, Desafio Investir e checagem final): https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail
+O roteiro das 4 semanas (por semana: um princípio do livro, uma tarefa simples em cada pilar e uma reflexão): https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail
 
 Como funciona:
-• Terça: a tarefa da semana chega neste e-mail, uma para cada pilar (Deus, Saúde, Família e Trabalho).
+• Terça: chega neste e-mail o princípio da semana e uma tarefa para cada pilar (Deus, Saúde, Família e Trabalho).
 • No dia a dia: o app acompanha, com 4 tarefas simples e um espaço para anotar como foi o dia.
 • Sábado: você marca o que fez e envia pelo app, em 10 segundos. Ninguém da turma vê o que você mandou.
 
