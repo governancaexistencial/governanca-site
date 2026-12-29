@@ -139,11 +139,30 @@ ${acoes}
   ].join("\r\n");
 }
 
+const ORIG = { st: "story", ad: "anúncio Meta", adc: "anúncio Meta (carrossel)", gads: "Google Ads", ig: "bio do Instagram", dm: "direct", bv: "boas-vindas do direct", qr: "QR dos PDFs", guia: "QR do Guia", site: "site", direto: "acesso direto", volta: "e-mail de volta", turma: "link da Turma", wa: "WhatsApp", app: "app", gf: "app financeiro" };
+export function origemTxt(pil) {
+  const p = String(pil || "");
+  const m = p.match(/^(biblioteca|turmasaiu|apresentacao)_([a-z0-9]+)(?:_([a-z0-9]+))?/i);
+  if (!m) return p || "-";
+  const lugar = m[1] === "biblioteca" ? (m[3] === "turma" ? "Página da Turma" : "Biblioteca") : m[1] === "apresentacao" ? "Página do livro" : "Página da Turma";
+  const o = m[2].toLowerCase();
+  const de = ORIG[o] || (o.startsWith("app") ? "app" : o.startsWith("site") ? "site" : o);
+  const mat = m[1] === "biblioteca" && m[3] && m[3] !== "turma" ? ` · material ${m[3]}` : "";
+  return `${lugar} · ${de}${mat}`;
+}
+
 function aviso(p) {
   const d = p.data || {}, f = p.form_name;
   const pil = String(d.pilar || "");
   const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${pil}` : /turmasaiu/.test(pil) ? "Saiu da Turma 1" : /turma/.test(pil) ? "Entrou na Turma 1" : "Novo cadastro na lista do livro";
-  const txt = `${sub}\n\nContato: ${d.contato || ""}\nNotas: Deus ${d.nota_deus || "-"} · Saúde ${d.nota_saude || "-"} · Família ${d.nota_familia || "-"} · Trabalho ${d.nota_trabalho || "-"}\nPilar por onde começar: ${d.pilar || "-"} ${d.nivel ? "(" + d.nivel + ")" : ""}\nFormulário: ${f}\n\nAviso automático do site governancaexistencial.com.br`;
+  const ehTurma = f !== "diagnostico" && /turma/.test(pil);
+  const ehDiag = f === "diagnostico" || d.nota_deus || d.nota_saude || d.nota_familia || d.nota_trabalho;
+  const linhas = [sub, "", `Contato: ${d.contato || "-"}`];
+  if (f !== "diagnostico") linhas.push(`Origem: ${origemTxt(pil)}`);
+  if (ehDiag && !ehTurma) linhas.push(`Notas: Deus ${d.nota_deus || "-"} · Saúde ${d.nota_saude || "-"} · Família ${d.nota_familia || "-"} · Trabalho ${d.nota_trabalho || "-"}`, `Pilar mais baixo: ${f === "diagnostico" ? (pil || "-") + (d.nivel ? " (" + d.nivel + ")" : "") : "-"}`);
+  if (ehTurma && !/turmasaiu/.test(pil)) linhas.push("", "A pessoa recebeu o e-mail de boas-vindas da Turma. Confira no Instagram se o canal ganhou 1 membro.");
+  linhas.push("", `Formulário: ${f} · código ${pil || "-"}`, "Aviso automático do site governancaexistencial.com.br");
+  const txt = linhas.join("\n");
   const bnd = "ga" + Date.now().toString(36);
   return [`From: =?UTF-8?B?${b64("Site Governança Existencial")}?= <${FROM}>`, `To: <${FROM}>`, `Subject: =?UTF-8?B?${b64("🔔 " + sub)}?=`, `Date: ${new Date().toUTCString()}`, `Message-ID: <${bnd}@governancaexistencial.com.br>`, "MIME-Version: 1.0", "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(txt)), ""].join("\r\n");
 }
