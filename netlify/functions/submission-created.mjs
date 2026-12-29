@@ -219,16 +219,16 @@ Andre Ocana · Governança Existencial
 P.S. Quer ir além dos 30 dias? O planner Governe sua Vida tem 90 dias de plano para imprimir e libera o app completo por 1 ano, por R$ 19,90: https://essencial.governancaexistencial.com.br/kit/planner.html?o=turmaemail
 
 Para sair, é só responder este e-mail com a palavra "sair".`;
-  const BT = (href, t, sec) => `<p style="margin:12px 0 0"><a href="${href}" style="display:inline-block;${sec ? "background:#fff;color:#14213d;border:2px solid #14213d;padding:12px 22px" : "background:#14213d;color:#f6f1e7;padding:14px 24px"};text-decoration:none;font-weight:bold;font-size:16px;border-radius:30px">${t}</a></p>`;
+  const BT = (href, t, sec) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:14px 0 0"><tr><td align="center" style="border-radius:10px;${sec ? "background:#fff;border:2px solid #14213d" : "background:#14213d"}"><a href="${href}" style="display:block;padding:13px 10px;font-size:16px;font-weight:bold;text-decoration:none;white-space:nowrap;color:${sec ? "#14213d" : "#f6f1e7"}">${t}</a></td></tr></table>`;
   const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
 <div style="max-width:560px;margin:0 auto;padding:28px 22px">
 <div style="height:6px;background:#a8822f;border-radius:3px"></div>
 <p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">TURMA 1 · GRÁTIS · 19/01 A 15/02</p>
-<h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Você está na Turma 1! 🎉</h1>
+<h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Você está na Turma 1! 🎉</h1>
 <p style="font-size:16px;line-height:1.6;margin:0">"30 dias para governar sua vida" começa na <b>terça, 19/01</b>. Antes disso, são só 2 passos:</p>
 <div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">
 <p style="font-size:16px;line-height:1.5;margin:0"><b>1. Entre no canal da Turma</b><br>É por lá que a turma se comunica: avisos e a tarefa de cada semana.</p>
-${BT(CANAL_TURMA, "Entrar no canal no Instagram")}
+${BT(CANAL_TURMA, "Entrar no canal")}
 <p style="font-size:13px;line-height:1.5;color:#5a6274;margin:10px 0 0">Não abriu? No perfil @governancaexistencial, o canal fica logo abaixo da bio.</p>
 </div>
 <div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
