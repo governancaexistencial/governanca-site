@@ -183,7 +183,7 @@ export function smtpSend({ host = "smtp.gmail.com", port = 465, plain = false, u
 
 
 // Turma 1 (30 dias, grátis): boas-vindas próprias para quem se inscreve pela Biblioteca com pilar *_turma_*
-const CANAL_TURMA = ""; // link do canal de transmissão do Instagram da Turma 1 (preencher quando o André criar)
+const CANAL_TURMA = "https://www.instagram.com/channel/SnXnP1wb-Hd0mJwl/"; // canal de transmissão do Instagram da Turma 1
 function mensagemTurma(to) {
   const APP = "https://essencial.governancaexistencial.com.br/app/?o=turma";
   const GUIA_P = "https://governancaexistencial.com.br/guia";
