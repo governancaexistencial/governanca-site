@@ -141,7 +141,8 @@ ${acoes}
 
 function aviso(p) {
   const d = p.data || {}, f = p.form_name;
-  const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${d.pilar || ""}` : "Novo cadastro na lista do livro";
+  const pil = String(d.pilar || "");
+  const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${pil}` : /turmasaiu/.test(pil) ? "Saiu da Turma 1" : /turma/.test(pil) ? "Entrou na Turma 1" : "Novo cadastro na lista do livro";
   const txt = `${sub}\n\nContato: ${d.contato || ""}\nNotas: Deus ${d.nota_deus || "-"} · Saúde ${d.nota_saude || "-"} · Família ${d.nota_familia || "-"} · Trabalho ${d.nota_trabalho || "-"}\nPilar por onde começar: ${d.pilar || "-"} ${d.nivel ? "(" + d.nivel + ")" : ""}\nFormulário: ${f}\n\nAviso automático do site governancaexistencial.com.br`;
   const bnd = "ga" + Date.now().toString(36);
   return [`From: =?UTF-8?B?${b64("Site Governança Existencial")}?= <${FROM}>`, `To: <${FROM}>`, `Subject: =?UTF-8?B?${b64("🔔 " + sub)}?=`, `Date: ${new Date().toUTCString()}`, `Message-ID: <${bnd}@governancaexistencial.com.br>`, "MIME-Version: 1.0", "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(txt)), ""].join("\r\n");
@@ -259,6 +260,51 @@ ${BT(ROT, "Ver o roteiro das 4 semanas", 1)}
   ].join("\r\n");
 }
 
+function mensagemSaiuTurma(to) {
+  const VOLTA = "https://essencial.governancaexistencial.com.br/kit/turma.html?o=volta";
+  const txt = `Você saiu da Turma 1
+
+Recebemos o seu pedido: você saiu da Turma 1 · 30 dias para governar sua vida. Os e-mails da Turma param por aqui.
+
+Falta só um detalhe: se ainda estiver no canal "Turma 1 · 30 dias" no Instagram, toque no nome do canal, no topo, e em "Sair do canal".
+
+Mudou de ideia? A porta continua aberta. Para voltar: ${VOLTA}
+
+Obrigado por ter vindo. Pra frente e pra cima!
+Andre Ocana · Governança Existencial`;
+  const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
+<div style="max-width:560px;margin:0 auto;padding:28px 22px">
+<div style="height:6px;background:#a8822f;border-radius:3px"></div>
+<p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">TURMA 1 · 30 DIAS</p>
+<h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Você saiu da Turma 1</h1>
+<p style="font-size:16px;line-height:1.6;margin:0">Recebemos o seu pedido. Os e-mails da Turma param por aqui.</p>
+<div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>Falta só um detalhe</b><br>Se ainda estiver no canal "Turma 1 · 30 dias" no Instagram, toque no nome do canal, no topo, e em <b>Sair do canal</b>.</p>
+</div>
+<div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>Mudou de ideia?</b><br>A porta continua aberta. É só voltar.</p>
+<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:14px 0 0"><tr><td align="center" style="border-radius:10px;background:#14213d"><a href="${VOLTA}" style="display:block;padding:13px 10px;font-size:16px;font-weight:bold;text-decoration:none;white-space:nowrap;color:#f6f1e7">Voltar para a Turma</a></td></tr></table>
+</div>
+<p style="font-size:16px;line-height:1.6;margin:22px 0 0"><b>Obrigado por ter vindo. Pra frente e pra cima!</b><br>Andre Ocana · Governança Existencial</p>
+</div></body></html>`;
+  const bnd = "gs" + Date.now().toString(36);
+  return [
+    `From: =?UTF-8?B?${b64("Andre Ocana · Governança Existencial")}?= <${FROM}>`,
+    `To: <${to}>`,
+    `Reply-To: <${FROM}>`,
+    `Subject: =?UTF-8?B?${b64("Você saiu da Turma 1 · a porta continua aberta")}?=`,
+    `Date: ${new Date().toUTCString()}`,
+    `Message-ID: <${bnd}@governancaexistencial.com.br>`,
+    "MIME-Version: 1.0",
+    `Content-Type: multipart/alternative; boundary="${bnd}"`,
+    "",
+    `--${bnd}`, "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(txt)),
+    `--${bnd}`, "Content-Type: text/html; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(html)),
+    `--${bnd}--`,
+    "",
+  ].join("\r\n");
+}
+
 export default async (req) => {
   try {
     const body = await req.json();
@@ -272,8 +318,10 @@ export default async (req) => {
     if (p.form_name === "lista-imersao" && process.env.KIT_LISTA_CHAVE) {
       try { await fetch("https://essencial.governancaexistencial.com.br/.netlify/functions/kit?lead=1", { method: "POST", headers: { "x-lista": process.env.KIT_LISTA_CHAVE, "Content-Type": "application/json" }, body: JSON.stringify({ email: v, o: (p.data && p.data.pilar) || "" }) }); } catch (e) { console.log("lead", e.message); }
     }
-    const ehTurma = p.form_name === "lista-imersao" && /turma/.test(String((p.data && p.data.pilar) || ""));
-    const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : ehTurma ? mensagemTurma(v) : mensagem(v);
+    const pil = String((p.data && p.data.pilar) || "");
+    const saiu = p.form_name === "lista-imersao" && /turmasaiu/.test(pil);
+    const ehTurma = p.form_name === "lista-imersao" && !saiu && /turma/.test(pil);
+    const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : saiu ? mensagemSaiuTurma(v) : ehTurma ? mensagemTurma(v) : mensagem(v);
     await smtpSend({ user: FROM, pass, to: v, data });
     console.log("boas-vindas enviadas");
     return new Response("enviado");
@@ -283,4 +331,4 @@ export default async (req) => {
   }
 };
 
-export { mensagem, mensagemDiag, mensagemTurma, aviso };
+export { mensagem, mensagemDiag, mensagemTurma, mensagemSaiuTurma, aviso };
