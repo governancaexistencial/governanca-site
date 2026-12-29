@@ -26,49 +26,50 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 .done #quiz,.done #prova1,.done #res{display:none}.done #ok{display:block}
 .ok{padding:16px;border-radius:16px;background:#fff;border:2px solid #c9a24e;margin-top:14px}.ok h2{font:700 1.5rem Lora,Georgia,serif;margin:0 0 4px}
 @media(max-width:360px){h1{font-size:1.6rem}.w{padding:14px 16px 36px}.bar{grid-template-columns:64px 1fr 30px}.row b small{display:none}}
-.dc #quiz,.dc #prova1,.dc #res,.dr #quiz,.dr #prova1,.dr #res{display:none}.dc #dc,.dr #dr{display:block}.dq{padding:12px 0;border-bottom:1px solid #eee4cf}.dq p{margin:0 0 8px;font-size:.96rem;line-height:1.4;color:#14213d}.sc{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.sc button{height:42px;border:1.5px solid #d9cdb3;background:#fff;border-radius:10px;font:600 1rem Inter,Arial,sans-serif;color:#14213d;cursor:pointer}.sc button.on{background:#14213d;border-color:#14213d;color:#fff}.lg{display:flex;justify-content:space-between;font-size:.74rem;color:#6b7280;margin-top:4px}.ph{display:flex;align-items:center;gap:8px;font:700 1.1rem/1.2 Lora,Georgia,serif;color:#14213d;margin:22px 0 2px}.ph i{width:12px;height:12px;border-radius:6px}.pg{position:sticky;top:0;background:#f6f1e7;padding:8px 0;z-index:5;font-size:.8rem;color:#6b7280}.pg b{display:block;height:6px;border-radius:3px;background:#eee4cf;margin-top:4px;overflow:hidden}.pg b s{display:block;height:100%;background:#a8822f;width:0}.dcta{border:1.5px solid #a8822f;background:#fffaf0}.ger{display:flex;align-items:center;gap:14px;margin:8px 0}.ger b{width:74px;height:74px;border-radius:37px;border:3px solid #c9a24e;display:flex;align-items:center;justify-content:center;font:700 1.7rem Lora,Georgia,serif;color:#14213d;flex:none}.dr .bar{grid-template-columns:64px 1fr 30px}.nv{font-size:.78rem;color:#6b7280}.vs{border-left:3px solid #c9a24e;padding:4px 0 4px 12px;margin:14px 0;font:italic 1rem/1.5 Lora,Georgia,serif;color:#14213d}.vs small{display:block;font:600 .78rem Inter,Arial,sans-serif;color:#a8822f;font-style:normal;margin-top:4px}</style></head><body><div class="w">
+.dc #quiz,.dc #prova1,.dc #res,.dr #quiz,.dr #prova1,.dr #res{display:none}.dc #dc,.dr #dr{display:block}.dq{padding:12px 0;border-bottom:1px solid #eee4cf}.dq p{margin:0 0 8px;font-size:.96rem;line-height:1.4;color:#14213d}.sc{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}.sc button{height:42px;border:1.5px solid #d9cdb3;background:#fff;border-radius:10px;font:600 1rem Inter,Arial,sans-serif;color:#14213d;cursor:pointer}.sc button.on{background:#14213d;border-color:#14213d;color:#fff}.lg{display:flex;justify-content:space-between;font-size:.74rem;color:#6b7280;margin-top:4px}.ph{display:flex;align-items:center;gap:8px;font:700 1.1rem/1.2 Lora,Georgia,serif;color:#14213d;margin:22px 0 2px}.ph i{width:12px;height:12px;border-radius:6px}.pg{position:sticky;top:0;background:#f6f1e7;padding:8px 0;z-index:5;font-size:.8rem;color:#6b7280}.pg b{display:block;height:6px;border-radius:3px;background:#eee4cf;margin-top:4px;overflow:hidden}.pg b s{display:block;height:100%;background:#a8822f;width:0}.dcta{border:1.5px solid #a8822f;background:#fffaf0}.ger{display:flex;align-items:center;gap:14px;margin:8px 0}.ger b{width:74px;height:74px;border-radius:37px;border:3px solid #c9a24e;display:flex;align-items:center;justify-content:center;font:700 1.7rem Lora,Georgia,serif;color:#14213d;flex:none}.dr .bar{grid-template-columns:64px 1fr 30px}.nv{font-size:.78rem;color:#6b7280}.vs{border-left:3px solid #c9a24e;padding:4px 0 4px 12px;margin:14px 0;font:italic 1rem/1.5 Lora,Georgia,serif;color:#14213d}.vs small{display:block;font:600 .78rem Inter,Arial,sans-serif;color:#a8822f;font-style:normal;margin-top:4px}</style><style>body{text-wrap:balance}</style></head><body><div class="w">
 
 <!-- 1. TESTE -->
 <div id="quiz">
-<span class="k" style="margin-top:4px">Diagnóstico grátis · 1 minuto</span>
-<h1>Você está crescendo e <em>perdendo o que mais importa?</em></h1>
-<p>Toque numa nota para cada pilar: 1 = precisa de atenção, 10 = está muito bem. Descubra qual está segurando o resto. Resultado na hora, sem cadastro.</p>
+<span class="k" style="margin-top:4px">Diagnóstico grátis · 1 minuto</span>
+<h1>Você está crescendo e <em>perdendo o que mais importa?</em></h1>
+<p>Toque numa nota para cada pilar: 1 = precisa de atenção, 10 = está muito bem. Descubra qual está segurando o resto. Resultado na hora, sem cadastro.</p>
 <div class="card">
 <div class="notas">
-<div class="row rw"><b><span class="dot" style="background:#c9a24e"></span>Deus <small>fé e direção</small></b><input type="hidden" id="n0" value=""><div class="nb" data-i="0" role="group" aria-label="Nota de 1 a 10"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10">10</button></div></div>
-<div class="row rw"><b><span class="dot" style="background:#3f8a5c"></span>Saúde <small>corpo e sono</small></b><input type="hidden" id="n1" value=""><div class="nb" data-i="1" role="group" aria-label="Nota de 1 a 10"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10">10</button></div></div>
+<div class="row rw"><b><span class="dot" style="background:#c9a24e"></span>Deus <small>fé e direção</small></b><input type="hidden" id="n0" value=""><div class="nb" data-i="0" role="group" aria-label="Nota de 1 a 10"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10">10</button></div></div>
+<div class="row rw"><b><span class="dot" style="background:#3f8a5c"></span>Saúde <small>corpo e sono</small></b><input type="hidden" id="n1" value=""><div class="nb" data-i="1" role="group" aria-label="Nota de 1 a 10"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10">10</button></div></div>
 <div class="row rw"><b><span class="dot" style="background:#5b7fc4"></span>Família <small>presença</small></b><input type="hidden" id="n2" value=""><div class="nb" data-i="2" role="group" aria-label="Nota de 1 a 10"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10">10</button></div></div>
-<div class="row rw"><b><span class="dot" style="background:#b5683a"></span>Trabalho <small>entrega e valor</small></b><input type="hidden" id="n3" value=""><div class="nb" data-i="3" role="group" aria-label="Nota de 1 a 10"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10">10</button></div></div>
+<div class="row rw"><b><span class="dot" style="background:#b5683a"></span>Trabalho <small>entrega e valor</small></b><input type="hidden" id="n3" value=""><div class="nb" data-i="3" role="group" aria-label="Nota de 1 a 10"><button type="button" data-v="1">1</button><button type="button" data-v="2">2</button><button type="button" data-v="3">3</button><button type="button" data-v="4">4</button><button type="button" data-v="5">5</button><button type="button" data-v="6">6</button><button type="button" data-v="7">7</button><button type="button" data-v="8">8</button><button type="button" data-v="9">9</button><button type="button" data-v="10">10</button></div></div>
 </div>
-<p class="err x" id="qe">Dê uma nota para os 4 pilares.</p>
-<button class="btn" type="button" id="go">Ver meu resultado</button>
-<p class="d">Nada é enviado. O resultado aparece aqui, só para você.</p><p class="d" style="margin-top:6px">📘 Depois do resultado, se quiser, você recebe grátis o Guia 2027.</p>
+<p class="err x" id="qe">Dê uma nota para os 4 pilares.</p>
+<button class="btn" type="button" id="go">Ver meu resultado</button>
+<p class="d">Nada é enviado. O resultado aparece aqui, só para você.</p><p class="d" style="margin-top:6px">📘 Depois do resultado, se quiser, você recebe grátis o Guia 2027.</p>
 </div>
 <div style="margin-top:18px">
-<div class="by"><img src="img/andre-avatar.jpg" alt="Andre Ocana"><span><b>Andre Ocana</b> · casado há mais de <span style="white-space:nowrap">20 anos</span>, pai da Sophia e com <span style="white-space:nowrap">30 anos</span> de experiência no varejo.</span></div>
-<div class="mb"><img src="img/livro-3d.png" alt="Capa conceito do livro"><span>Escrevendo o livro da <b style="white-space:nowrap">Governança Existencial</b>: o método para crescer no trabalho sem quebrar a base. <span style="white-space:nowrap">Previsão: 2027.</span></span></div>
+<div class="by"><img src="img/andre-avatar.jpg" alt="Andre Ocana"><span><b>Andre Ocana</b> · casado há mais de <span style="white-space:nowrap">20 anos</span>, pai da Sophia e com <span style="white-space:nowrap">30 anos</span> de experiência no varejo.</span></div>
+<div class="mb"><img src="img/livro-3d.png" alt="Capa conceito do livro"><span>Escrevendo o livro da <b style="white-space:nowrap">Governança Existencial</b>: o método para crescer no trabalho sem quebrar a base. <span style="white-space:nowrap">Previsão: 2027.</span></span></div>
 </div>
 </div>
 
 <!-- 2. RESULTADO -->
 <div id="res" class="x">
-<span class="k" style="margin-top:14px">Seu resultado</span>
-<p style="margin-top:4px" id="rl">O pilar que mais pede atenção hoje:</p>
+<span class="k" style="margin-top:14px">Seu resultado</span>
+<p style="margin-top:4px" id="rl">O pilar que mais pede atenção hoje:</p>
 <div class="big" id="rp"></div>
 <div class="bars" id="rb"></div>
 <p id="rt" style="margin-top:10px"></p>
 <p class="q" id="rq"></p>
-<div class="t2" style="margin-top:16px">3 ações para esta semana</div>
+<div class="t2" style="margin-top:16px">3 ações para esta semana</div>
 <div id="ra"></div>
-<p class="d" style="text-align:left"><a id="rlk" href="index.html#pilares">Ler o pilar completo ›</a></p>
+<p class="d" style="text-align:left"><a id="rlk" href="index.html#pilares">Ler o pilar completo ›</a></p>
+<div style="background:#13254a;border-radius:14px;padding:16px;margin:16px 0"><b style="display:block;font-size:.75rem;letter-spacing:.12em;color:#e8c770;text-transform:uppercase">Turma 1 · grátis · começa 19/01</b><p style="margin:6px 0 0;font-size:1.05rem;color:#fff"><b>30 dias para governar sua vida.</b> Trabalhe o seu pilar mais frágil com uma tarefa por semana, por e-mail, e o app grátis para acompanhar.</p><a href="https://essencial.governancaexistencial.com.br/kit/turma.html?o=diag" style="display:block;text-align:center;background:#e8c770;color:#13254a;text-decoration:none;border-radius:12px;padding:13px;font-weight:700;margin-top:12px">Quero entrar na Turma 1</a></div>
 
-<div class="card dcta" style="margin-top:14px"><span class="k">Quer ir mais fundo?</span>
-<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d;margin-top:4px">Diagnóstico completo dos 4 pilares</div>
-<p style="font-size:.92rem;margin:6px 0 0">20 perguntas, cerca de 4 minutos. Você recebe a sua nota de 0 a 100 em cada pilar e um PDF com as ações para começar hoje.</p>
-<button class="btn" type="button" id="dgo">Fazer o diagnóstico completo</button></div>
+<div class="card dcta" style="margin-top:14px"><span class="k">Quer ir mais fundo?</span>
+<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d;margin-top:4px">Diagnóstico completo dos 4 pilares</div>
+<p style="font-size:.92rem;margin:6px 0 0">20 perguntas, cerca de 4 minutos. Você recebe a sua nota de 0 a 100 em cada pilar e um PDF com as ações para começar hoje.</p>
+<button class="btn" type="button" id="dgo">Fazer o diagnóstico completo</button></div>
 <div id="prova1" style="margin-top:22px">
-<div class="t2">“Eu sou prova viva de que <span style="white-space:nowrap">é possível.”</span></div>
-<p>São 30 anos de varejo aprendendo que liderar é, antes de tudo, servir. Deus guia cada passo, e a família é o meu motor. Por isso estou escrevendo o livro da <span style="white-space:nowrap">Governança Existencial</span>: para ajudar você a fortalecer cada pilar e transformar isso em resultado e prosperidade.</p>
+<div class="t2">“Eu sou prova viva de que <span style="white-space:nowrap">é possível.”</span></div>
+<p>São 30 anos de varejo aprendendo que liderar é, antes de tudo, servir. Deus guia cada passo, e a família é o meu motor. Por isso estou escrevendo o livro da <span style="white-space:nowrap">Governança Existencial</span>: para ajudar você a fortalecer cada pilar e transformar isso em resultado e prosperidade.</p>
 <div class="pv">
 <figure><img src="img/prova-fam.jpg" alt="Andre com a esposa e a filha" loading="lazy"><figcaption>Família</figcaption></figure>
 <figure><img src="img/prova-sau.jpg" alt="Andre treinando" loading="lazy"><figcaption>Saúde</figcaption></figure>
@@ -79,14 +80,14 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 <form class="card" name="lista-imersao" id="f" method="POST" action="/imersao.html?ok=1" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px" novalidate>
 <input type="hidden" name="form-name" value="lista-imersao"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
 <input type="hidden" name="nota_deus" id="h0"><input type="hidden" name="nota_saude" id="h1"><input type="hidden" name="nota_familia" id="h2"><input type="hidden" name="nota_trabalho" id="h3"><input type="hidden" name="pilar" id="hp">
-<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Quer continuar essa caminhada?</div>
-<p style="font-size:.92rem">Entre na lista do livro e receba agora o <b>Guia 2027</b> (para imprimir): a jornada, os 4 pilares e os princípios, com 20 perguntas. Você também fica sabendo da data do livro antes de todo mundo.</p>
+<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Quer continuar essa caminhada?</div>
+<p style="font-size:.92rem">Entre na lista do livro e receba agora o <b>Guia 2027</b> (para imprimir): a jornada, os 4 pilares e os princípios, com 20 perguntas. Você também fica sabendo da data do livro antes de todo mundo.</p>
 <input class="f" id="ct" name="contato" required autocomplete="on" inputmode="text" placeholder="Seu WhatsApp ou e-mail" aria-label="Seu WhatsApp ou e-mail" style="margin-top:8px">
-<p class="err x" id="er" style="margin:-4px 0 8px">Digite um WhatsApp com DDD ou um e-mail.</p>
+<p class="err x" id="er" style="margin:-4px 0 8px">Digite um WhatsApp com DDD ou um e-mail.</p>
 <input type="hidden" name="aceite" value="sim"><p class="ch" style="display:block">Ao tocar no botão, você autoriza o contato sobre o livro e o método. Sem spam (<a href="privacidade.html">privacidade</a>).</p>
-<button class="btn" type="submit">Quero o Guia 2027</button>
-<p class="d">Sem custo e sem spam. Você sai quando quiser.</p>
-<div class="bk"><span style="display:flex;flex-direction:column;align-items:center"><img src="img/livro-3d.png" alt="Capa conceito do livro"><span style="font-size:9px;opacity:.4">Capa conceito</span></span><p><b>O livro da Governança Existencial</b><br>Princípios de Alta Performance. O método completo, da Fundação ao Legado. Previsão: 2027.</p></div>
+<button class="btn" type="submit">Quero o Guia 2027</button>
+<p class="d">Sem custo e sem spam. Você sai quando quiser.</p>
+<div class="bk"><span style="display:flex;flex-direction:column;align-items:center"><img src="img/livro-3d.png" alt="Capa conceito do livro"><span style="font-size:9px;opacity:.4">Capa conceito</span></span><p><b>O livro da Governança Existencial</b><br>Princípios de Alta Performance. O método completo, da Fundação ao Legado. Previsão: 2027.</p></div>
 </form>
 <button class="btn o" type="button" id="redo">Refazer</button>
 </div>
@@ -94,52 +95,52 @@ h1{font:700 1.85rem/1.12 Lora,Georgia,serif;margin:8px 0 6px}h1 em{color:#a8822f
 
 <!-- DIAGNÓSTICO COMPLETO -->
 <div id="dc" class="x">
-<span class="k" style="margin-top:14px">Diagnóstico completo · 20 perguntas</span>
-<p style="margin:4px 0 0">Responda com sinceridade, pensando nas últimas semanas. Não existe resposta certa: é só para você se conhecer melhor.</p>
+<span class="k" style="margin-top:14px">Diagnóstico completo · 20 perguntas</span>
+<p style="margin:4px 0 0">Responda com sinceridade, pensando nas últimas semanas. Não existe resposta certa: é só para você se conhecer melhor.</p>
 <div class="pg" id="dpg">0 de 20 respondidas<b><s id="dpb"></s></b></div>
 <div id="dqs"></div>
-<p class="err x" id="dqe">Responda as 20 perguntas para ver o seu diagnóstico.</p>
-<button class="btn" type="button" id="dver">Ver meu diagnóstico</button>
+<p class="err x" id="dqe">Responda as 20 perguntas para ver o seu diagnóstico.</p>
+<button class="btn" type="button" id="dver">Ver meu diagnóstico</button>
 <button class="btn o" type="button" id="dvolta">Voltar</button>
 </div>
 
 <div id="dr" class="x">
-<span class="k" style="margin-top:14px">Seu diagnóstico</span>
+<span class="k" style="margin-top:14px">Seu diagnóstico</span>
 <div class="ger"><b id="dgn"></b><p style="margin:0;font-size:.92rem" id="dgl"></p></div>
 <div class="bars" id="drb"></div>
 <div class="t2" id="drt"></div>
 <div id="dra"></div>
 <div class="vs" id="drv"></div>
-<div class="t2" style="font-size:1.05rem">Nos outros pilares</div>
+<div class="t2" style="font-size:1.05rem">Nos outros pilares</div>
 <div id="dro"></div>
 <form class="card" name="diagnostico" id="df" method="POST" action="/imersao.html" data-netlify="true" netlify-honeypot="empresa" style="margin-top:20px" novalidate>
 <input type="hidden" name="form-name" value="diagnostico"><p class="hp"><label>Não preencha: <input name="empresa"></label></p>
 <input type="hidden" name="tipo" value="completo"><input type="hidden" name="nota_deus" id="dh0"><input type="hidden" name="nota_saude" id="dh1"><input type="hidden" name="nota_familia" id="dh2"><input type="hidden" name="nota_trabalho" id="dh3"><input type="hidden" name="pilar" id="dhp"><input type="hidden" name="nivel" id="dhn">
-<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Receba o seu diagnóstico em PDF</div>
-<p style="font-size:.92rem">Com as suas notas, as ações para hoje e as novidades do livro. Por e-mail, você recebe também uma cópia.</p>
+<div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Receba o seu diagnóstico em PDF</div>
+<p style="font-size:.92rem">Com as suas notas, as ações para hoje e as novidades do livro. Por e-mail, você recebe também uma cópia.</p>
 <input class="f" id="dnm" name="nome" autocomplete="given-name" placeholder="Seu primeiro nome" aria-label="Seu primeiro nome" style="margin-top:8px">
 <input class="f" id="dct" name="contato" required autocomplete="on" inputmode="text" placeholder="Seu e-mail ou WhatsApp" aria-label="Seu e-mail ou WhatsApp">
-<p class="err x" id="der" style="margin:-4px 0 8px">Digite um e-mail ou um WhatsApp com DDD.</p>
+<p class="err x" id="der" style="margin:-4px 0 8px">Digite um e-mail ou um WhatsApp com DDD.</p>
 <input type="hidden" name="aceite" value="sim"><p class="ch" style="display:block">Ao tocar no botão, você autoriza o contato sobre o livro e o método. Sem spam (<a href="privacidade.html">privacidade</a>).</p>
-<button class="btn" type="submit" id="dsb">Quero o meu PDF</button>
-<p class="d">Sem custo e sem spam. Guardamos só as suas notas e o seu contato.</p>
+<button class="btn" type="submit" id="dsb">Quero o meu PDF</button>
+<p class="d">Sem custo e sem spam. Guardamos só as suas notas e o seu contato.</p>
 </form>
-<div class="card x" id="dok" style="margin-top:20px;text-align:center"><div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Pronto! 🙏</div>
-<p id="dokt" style="font-size:.92rem">Baixe o seu diagnóstico abaixo.</p>
-<button class="btn" type="button" id="dpdf">Baixar meu diagnóstico (PDF)</button>
+<div class="card x" id="dok" style="margin-top:20px;text-align:center"><div style="font:700 1.15rem/1.25 Lora,Georgia,serif;color:#14213d">Pronto! 🙏</div>
+<p id="dokt" style="font-size:.92rem">Baixe o seu diagnóstico abaixo.</p>
+<button class="btn" type="button" id="dpdf">Baixar meu diagnóstico (PDF)</button>
 <div id="dia" class="x" style="text-align:left;background:#fbf6ea;border:1px solid #e3d6b4;border-radius:12px;padding:12px;margin-top:10px;font-size:.9rem"></div>
-<a class="btn o" href="https://whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B" target="_blank" rel="noopener">Seguir o canal do livro</a>
-<p style="font-size:.9rem;margin-top:12px">Pra frente e pra cima!</p></div>
-<button class="btn o" type="button" id="drefaz">Refazer o diagnóstico</button>
+<a class="btn o" href="https://whatsapp.com/channel/0029Vb9iCSf9cDDgB5s7Zy1B" target="_blank" rel="noopener">Seguir o canal do livro</a>
+<p style="font-size:.9rem;margin-top:12px">Pra frente e pra cima!</p></div>
+<button class="btn o" type="button" id="drefaz">Refazer o diagnóstico</button>
 <p class="d" id="dav" style="margin-top:14px"></p>
 </div>
 
 <!-- 3. CONFIRMAÇÃO -->
-<div class="ok x" id="ok"><h2>Pronto, você está na lista!</h2><p>Você fica sabendo da data do livro antes de todo mundo. Aqui está o seu presente:</p>
-<a class="btn" href="/guia">Abrir o meu Guia 2027</a>
-<p style="margin-top:16px;font-weight:600;color:#14213d">Conhece alguém que está crescendo rápido e deixando a base para trás?</p>
-<a class="btn o" id="sh" href="https://wa.me/?text=Fiz%20um%20teste%20de%201%20minuto%20sobre%20os%204%20pilares%20da%20vida%20(Deus%2C%20Sa%C3%BAde%2C%20Fam%C3%ADlia%20e%20Trabalho).%20Faz%20tamb%C3%A9m%3A%20https%3A%2F%2Fgovernancaexistencial.com.br%2Fimersao" target="_blank" rel="noopener">Enviar o teste pelo WhatsApp</a>
-<p style="font-size:.9rem;margin-top:14px">Pra frente e pra cima!</p>
+<div class="ok x" id="ok"><h2>Pronto, você está na lista!</h2><p>Você fica sabendo da data do livro antes de todo mundo. Aqui está o seu presente:</p>
+<a class="btn" href="/guia">Abrir o meu Guia 2027</a>
+<p style="margin-top:16px;font-weight:600;color:#14213d">Conhece alguém que está crescendo rápido e deixando a base para trás?</p>
+<a class="btn o" id="sh" href="https://wa.me/?text=Fiz%20um%20teste%20de%201%20minuto%20sobre%20os%204%20pilares%20da%20vida%20(Deus%2C%20Sa%C3%BAde%2C%20Fam%C3%ADlia%20e%20Trabalho).%20Faz%20tamb%C3%A9m%3A%20https%3A%2F%2Fgovernancaexistencial.com.br%2Fimersao" target="_blank" rel="noopener">Enviar o teste pelo WhatsApp</a>
+<p style="font-size:.9rem;margin-top:14px">Pra frente e pra cima!</p>
 </div>
 
 </div><script>
@@ -240,5 +241,5 @@ if(/[?&]d=1/.test(location.search)){window.__dd=1;$("dgo").click();var Q=new URL
   [].forEach.call(document.querySelectorAll(".sc"),function(g){var v=DR[g.getAttribute("data-q")];[].forEach.call(g.children,function(b){b.className=(+b.getAttribute("data-v")===v)?"on":""})});
   if(Q.get("nm"))$("dnm").value=Q.get("nm");dshow();
   if(Q.get("pdf")==="1"){$("df").className="card x";$("dokt").textContent="Aqui está o seu diagnóstico:";$("dok").className="card";if(IAB)diab();else setTimeout(dpdf,400)}}}
-</script><div style="max-width:640px;margin:28px auto 36px;padding:0 16px;text-align:center;font:500 15px/1.5 Inter,Arial,sans-serif"><a href="https://essencial.governancaexistencial.com.br/kit/?o=imersao" style="display:inline-block;background:#13254a;color:#fbf7ee;text-decoration:none;border-radius:14px;padding:12px 18px;font-weight:600">📘 Biblioteca da Base · materiais grátis ›</a><div style="color:#6b6f7c;font-size:13px;margin-top:6px">Guia 2027, diagnóstico, desafios e o livro em um só lugar</div></div>
+</script><div style="max-width:640px;margin:28px auto 36px;padding:0 16px;text-align:center;font:500 15px/1.5 Inter,Arial,sans-serif"><a href="https://essencial.governancaexistencial.com.br/kit/?o=imersao" style="display:inline-block;background:#13254a;color:#fbf7ee;text-decoration:none;border-radius:14px;padding:12px 18px;font-weight:600">📘 Biblioteca da Base · materiais grátis ›</a><div style="color:#6b6f7c;font-size:13px;margin-top:6px">Guia 2027, diagnóstico, desafios e o livro em um só lugar</div></div>
 </body></html>

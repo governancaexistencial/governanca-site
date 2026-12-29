@@ -189,22 +189,27 @@ function mensagemTurma(to) {
   const GUIA_P = "https://governancaexistencial.com.br/guia";
   const txt = `Você está na Turma 1! 🎉
 
-"30 dias para governar sua vida" começa na segunda, 19/01/2027. É grátis.
+"30 dias para governar sua vida" começa na terça, 19/01/2027. É grátis.
+
+Seu único passo agora: abra o app grátis e deixe na tela do celular. É nele que você acompanha os 30 dias.
+${APP}
+(Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".)
+
+O roteiro das 4 semanas (diagnóstico, princípios, leituras, reflexões, compromissos, Desafio Investir e checagem final): https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail
 
 Como funciona:
-• Toda segunda chega aqui no seu e-mail a tarefa da semana em cada pilar: Deus, Saúde, Família e Trabalho.
-• No dia a dia, o app ajuda: 4 tarefas simples e um espaço para anotar como foi o dia.
-• No fim da semana, você envia o seu resumo pelo app, em 10 segundos. Ninguém da turma vê o que você mandou.
-• No fim dos 30 dias, pedimos o seu depoimento: o que mudou para você.
+• Terça: a tarefa da semana chega neste e-mail, uma para cada pilar (Deus, Saúde, Família e Trabalho).
+• No dia a dia: o app acompanha, com 4 tarefas simples e um espaço para anotar como foi o dia.
+• Sábado: você marca o que fez e envia pelo app, em 10 segundos. Ninguém da turma vê o que você mandou.
 
-Antes de começar (leva 10 minutos):
-1. Abra o app e deixe na tela do celular: ${APP}
-   Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".
-2. Faça o diagnóstico do Guia 2027 para saber o seu ponto de partida: ${GUIA_P}
-3. No Instagram, entre no canal "Turma 1 · 30 dias": ele aparece no perfil @governancaexistencial.
+São 4 semanas, de 19/01 a 15/02. Para receber tudo, marque este e-mail como "não é spam" ou mova para a caixa principal.
 
-Até segunda, 19/01. Pra frente e pra cima!
+Se quiser começar antes, faça o diagnóstico do Guia 2027: ${GUIA_P}
+
+Até terça, 19/01. Pra frente e pra cima!
 Andre Ocana · Governança Existencial
+
+P.S. Quer ir além dos 30 dias? O planner Governe sua Vida tem 90 dias de plano para imprimir e libera o app completo por 1 ano, por R$ 19,90: https://essencial.governancaexistencial.com.br/kit/planner.html?o=turmaemail
 
 Para sair, é só responder este e-mail com a palavra "sair".`;
   const bnd = "gt" + Date.now().toString(36);

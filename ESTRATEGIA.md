@@ -349,3 +349,23 @@ Base: análise do Elton Euler (tese com nome próprio, vocabulário único, form
 - Público: post de carreira atinge mais homens (64 a 74%); Biblioteca/família, mais mulheres (71%), 35 a 54 anos.
 - Decisão do André (28/12): manter o impulsionamento do Davi (perfil); o da Biblioteca roda até 30/12 e pausa se não vier cadastro com origem ad/adc; em 30/12, post de lista no estilo do Domingo com "Comente GUIA" (o ManyChat manda o link da Biblioteca no direct), e esse é o próximo a turbinar. Teto de R$ 300/semana mantido.
 - 29/12/2026 08h40 · Post publicado (aprovado pelo André: "Pode publicar"): carrossel creme "6 atitudes para crescer e levar junto quem está perto" (9 slides s22-atitudes-1..9: ambiente certo, emoções no lugar, lugar do outro, servir, além da responsabilidade, se reorganize → Guia/LIVRO; converse com Deus todos os dias, Salmos 5:3 ARC; final "Tudo no tempo de Deus. Vai dar certo" + Siga), media 18086253032767793. Regras novas do André: rodapé leve em todo slide com ícones e palavras dos pilares + "Governança Existencial · Princípios de Alta Performance" (sem contador de página); número grande no topo de cada item; no máximo 1 versículo por post de lista (mais leve, fala também com quem não tem fé); texto que sirva para todos (quem trabalha fora, em casa, aposentado). Candidato a turbinar em 30/12 (visitas ao perfil, R$ 15/dia por 5 dias) se o orgânico das primeiras 24h for bom.
+
+## 19. Estrutura e jornada (validada pelo André em 29/12/2026: "Acha isso mais simples e organizado? se sim vamos com isso… pode seguir"). VALE ACIMA da seção 18 na porta única.
+Padrão do mercado (G4, Thiago Nigro, Tiago Brunet e quem vende desafio grátis): cada página com 1 objetivo; inscrição grátis com 1 campo; na página de obrigado, 1 próximo passo e uma oferta de entrada; a venda vem depois, com a pessoa já dentro.
+
+| Etapa | Página | Como chega | O que ganha | Botão principal |
+|---|---|---|---|---|
+| Conhecer | Site principal (livro, método, pilares, princípios, história, missão) | Google, LinkedIn, perfil | Confiança no autor e no método | Até 19/01: "Entrar na Turma 1 grátis"; 2º: diagnóstico |
+| Conhecer | Diagnóstico, 4 pilares, Guia, Desafio, Apresentação | Site, posts, DESAFIO | Uma ferramenta grátis | Cartão da Turma 1 (Desafio leva ao app) |
+| Entrar grátis | **Turma 1** · essencial…/kit/turma.html | TURMA no direct (/kit/?o=turma), 1º link da bio, site, diagnóstico, Guia | 30 dias guiados: 1 tarefa por semana em cada pilar, por e-mail, e o app completo até 22/02 | "Quero entrar" (só e-mail) → "Abrir o app grátis" → oferta do planner |
+| Entrar grátis | **Biblioteca** · essencial…/kit | LIVRO no direct, QR dos PDFs, 2º link da bio | Guia 2027, Lia e Léo, Kit Desafios, Apresentação · lista do livro | Material grátis (WhatsApp ou e-mail) |
+| Comprar | **Governe sua Vida · Planner + App** · essencial…/kit/planner.html | Anúncio (post turbinado), confirmação da Turma, P.S. do e-mail da Turma, Biblioteca, assinatura do app | Planner de 90 dias + app completo por 1 ano + 12 e-mails + 7 dias de garantia | "Quero o planner + app · R$ 19,90" |
+| Viver | App da GE + e-mails | Turma, compra, PDFs | Uso diário dos 4 pilares | Oferta do pacote R$ 19,90 no app |
+
+- **Grátis × pago:** "A Turma te faz começar. O planner te faz continuar." A Turma é o começo (30 dias, 1 tarefa por semana); o planner é o aprofundamento (90 dias, plano completo, app por 1 ano). App sozinho R$ 39,90/ano; o pacote de R$ 19,90 é a melhor oferta.
+- **Fora da jornada por enquanto:** Essencial GF (financeiro) e o Essencial antigo continuam no ar, sem destaque.
+- **Bio do Instagram até 19/01:** 1º link Turma 1 (essencial…/kit/turma.html?o=ig), 2º Biblioteca (?o=ig), 3º site.
+- **Anúncio de venda** leva a planner.html?o=adc (não à Biblioteca, que pede cadastro).
+- **Turma 1:** começa terça, 19/01/2027 (19/01 é terça); tarefas toda terça; sábado a pessoa conta a semana pelo app; 4 semanas, até 15/02; app completo até 22/02. Depois de 19/01, trocar o botão principal do site.
+- **Roteiro dos 30 dias** (essencial…/kit/roteiro.html): Antes de começar → Semana 1 Fundação (diagnóstico, 3 princípios) → 2 Construção (rotina e presença) → 3 Blindagem (Desafio Investir, proteger o que importa) → 4 Legado (refazer o diagnóstico) → checagem final até 22/02 → Turma 2 (encontros, troca, livro pronto) e planner. Cada semana: leitura, dinâmica, reflexão e compromisso, só com o que já existe e grátis. Os e-mails de terça seguem este roteiro.
+- **Testes antes de publicar:** personas.mjs (6 personas, 44 verificações) e jornadas-turma2.mjs (64) em /home/claude/kit.
