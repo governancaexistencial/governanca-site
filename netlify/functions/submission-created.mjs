@@ -193,13 +193,13 @@ function mensagemTurma(to) {
 
 São 2 passos:
 
-1. Abra o app grátis e deixe na tela do celular. É nele que você faz as tarefas e vê o seu antes e depois.
-${APP}
-(Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".)
-
-2. Entre no canal "Turma 1 · 30 dias" no Instagram. É lá que a turma se comunica, com os avisos e lembretes da semana.
+1. Entre no canal "Turma 1 · 30 dias" no Instagram. É por lá que a turma se comunica: avisos, lembretes e a tarefa de cada semana.
 Pelo celular: ${CANAL_TURMA}
 Se o link não abrir, vá ao perfil @governancaexistencial: o canal fica logo abaixo da bio.
+
+2. Baixe o app grátis e deixe na tela do celular. É nele que você faz o diagnóstico, as tarefas do dia e vê o seu antes e depois.
+${APP}
+(Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".)
 
 O roteiro das 4 semanas (por semana: um princípio do livro, uma tarefa simples em cada pilar e uma reflexão): https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail
 

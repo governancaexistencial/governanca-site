@@ -105,3 +105,4 @@
   - Mesmo pacote (29/12 14h30): e-mail de boas-vindas da Turma com o link do roteiro das 4 semanas (essencial…/kit/roteiro.html?o=turmaemail).
   - 29/12/2026 15h · chat principal: e-mail de boas-vindas da Turma descreve o roteiro leve (por semana: um princípio do livro, uma tarefa em cada pilar e uma reflexão; terça chega o princípio e as 4 tarefas).
 - 29/12/2026 12h45 · chat principal (mesmo pedido): e-mail de boas-vindas da Turma em 2 passos (1 abrir o app; 2 entrar no canal "Turma 1 · 30 dias", link do canal e, se não abrir, pelo perfil @governancaexistencial); "Terça: chega neste e-mail e no canal…".
+- 29/12/2026 13h05 · chat principal (mesmo pedido): e-mail de boas-vindas da Turma com o canal no passo 1 e o app no passo 2 (diagnóstico pelo app).
