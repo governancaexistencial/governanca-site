@@ -147,7 +147,8 @@ export function origemTxt(pil) {
   const lugar = m[1] === "biblioteca" ? (m[3] === "turma" ? "Página da Turma" : "Biblioteca") : m[1] === "apresentacao" ? "Página do livro" : "Página da Turma";
   const o = m[2].toLowerCase();
   const de = ORIG[o] || (o.startsWith("app") ? "app" : o.startsWith("site") ? "site" : o);
-  const mat = m[1] === "biblioteca" && m[3] && m[3] !== "turma" ? ` · material ${m[3]}` : "";
+  const MAT = { gui: "Guia 2027", des: "Kit Desafios", apr: "Apresentação do livro", kids: "Tesouro da Lia e do Léo", jov: "Tesouro Jovem", dia: "Diagnóstico", apps: "Comece em 5 minutos" };
+  const mat = m[1] === "biblioteca" && m[3] && m[3] !== "turma" ? ` · ${MAT[m[3]] || m[3]}` : "";
   return `${lugar} · ${de}${mat}`;
 }
 
