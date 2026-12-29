@@ -201,8 +201,8 @@ Antes de começar (leva 10 minutos):
 1. Abra o app e deixe na tela do celular: ${APP}
    Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".
 2. Faça o diagnóstico do Guia 2027 para saber o seu ponto de partida: ${GUIA_P}
-${CANAL_TURMA ? `3. Entre no canal da Turma no Instagram: ${CANAL_TURMA}
-` : ""}
+3. No Instagram, entre no canal "Turma 1 · 30 dias": ele aparece no perfil @governancaexistencial.
+
 Até segunda, 19/01. Pra frente e pra cima!
 Andre Ocana · Governança Existencial
 
