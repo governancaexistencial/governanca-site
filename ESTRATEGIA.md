@@ -371,3 +371,12 @@ Padrão do mercado (G4, Thiago Nigro, Tiago Brunet e quem vende desafio grátis)
 - **Testes antes de publicar:** personas.mjs (6 personas, 44 verificações) e jornadas-turma2.mjs (64) em /home/claude/kit.
 
 - 30/12/2026 07h · post publicado pela tarefa agendada (aprovado pelo André em 29/12): carrossel "5 coisas para fazer antes de 2027 começar" (7 slides; capa e slides 1–6 em creme, slide 7 azul da Turma 1), media 18296537647288137, pedido "Comente TURMA". Fixar no lugar do post antigo do livro.
+
+## 20. Plano de crescimento de 30 dias (aprovado pelo André em 30/12/2026). VALE ACIMA das seções 17 a 19 no que mudar.
+Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
+- Metas: 6.000 seguidores até 31/01 (10 mil até o lançamento do livro); 100 no canal da Turma até 19/01; 50 na lista da Imersão até 15/02; 30 vendas do Planner + App até 28/02.
+- Conteúdo: 4 carrosséis de lista por semana (princípios, versículos ARC, frases do livro) + 3 Reels por semana (sem rosto e sem voz: arte, texto e música do Instagram). Pedido único até 19/01: "Comente TURMA" (ManyChat). 3 stories por dia (conexão com barra de emoji, enquete/caixinha, Turma com link).
+- Horário: teste de 1 semana com posts às 18h30 (seg a sex) e 15h (domingo); se o alcance das 3 primeiras horas cair, voltar às 7h.
+- Mídia (R$ 1.200/mês): Meta post/Reel turbinado (visitas ao perfil) R$ 450; story da Turma (site) R$ 300 até 19/01, depois Planner + App; Google Ads R$ 300 (orçamento diário da Search-1 reduzido de R$ 15 para R$ 10 em 30/12, aprovado); reserva de parcerias R$ 150.
+- Parcerias: pesquisar 20 perfis (10 a 100 mil, 35 a 54 anos, fé + carreira/família); depois Marcelo Ramos (Saúde), Instituto Destiny, Catia (bastidores do livro).
+- Dados de base (painel 30 dias até 29/12): 3.028 seguidores (+2.795), 267 mil visualizações, 6.831 visitas ao perfil, 53 toques no link (0,8%), interações posts 816 / stories 46 / Reels 1; público 35 a 54 = 75%, 57% homens.
