@@ -371,6 +371,7 @@ Padrão do mercado (G4, Thiago Nigro, Tiago Brunet e quem vende desafio grátis)
 - **Testes antes de publicar:** personas.mjs (6 personas, 44 verificações) e jornadas-turma2.mjs (64) em /home/claude/kit.
 
 - 30/12/2026 07h · post publicado pela tarefa agendada (aprovado pelo André em 29/12): carrossel "5 coisas para fazer antes de 2027 começar" (7 slides; capa e slides 1–6 em creme, slide 7 azul da Turma 1), media 18296537647288137, pedido "Comente TURMA". Fixar no lugar do post antigo do livro.
+- 30/12/2026 18h30 · post publicado pela tarefa agendada (aprovado pelo André em 30/12 13h39: "Fechado"): carrossel "Subi na carreira. E quase quebrei a base." (8 slides, 1ª pessoa, fotos P&B de palco e família tratadas, história da Apresentação, casa do método no slide 7, slide 8 azul Turma 1), media 17950394463374936, pedido "Comente TURMA". Precisa entrar na automação TURMA do ManyChat (vale por post).
 
 ## 20. Plano de crescimento de 30 dias (aprovado pelo André em 30/12/2026). VALE ACIMA das seções 17 a 19 no que mudar.
 Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
