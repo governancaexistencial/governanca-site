@@ -218,7 +218,7 @@ function mensagemTurma(to) {
 
 São 2 passos:
 
-1. Entre no canal "Turma 1 · 30 dias" no Instagram. É por lá que a turma se comunica: avisos, lembretes e a tarefa de cada semana.
+1. Entre no canal "Turma 1 · Governança Existencial" no Instagram. É por lá que a turma se comunica: avisos, lembretes e a tarefa de cada semana.
 Pelo celular: ${CANAL_TURMA}
 Se o link não abrir, vá ao perfil @governancaexistencial: o canal fica logo abaixo da bio.
 
@@ -289,7 +289,7 @@ function mensagemSaiuTurma(to) {
 
 Recebemos o seu pedido: você saiu da Turma 1 · 30 dias para governar sua vida. Os e-mails da Turma param por aqui.
 
-Falta só um detalhe: se ainda estiver no canal "Turma 1 · 30 dias" no Instagram, toque no nome do canal, no topo, e em "Sair do canal".
+Falta só um detalhe: se ainda estiver no canal "Turma 1 · Governança Existencial" no Instagram, toque no nome do canal, no topo, e em "Sair do canal".
 
 Mudou de ideia? A porta continua aberta. Para voltar: ${VOLTA}
 
@@ -302,7 +302,7 @@ Andre Ocana · Governança Existencial`;
 <h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Você saiu da Turma 1</h1>
 <p style="font-size:16px;line-height:1.6;margin:0">Recebemos o seu pedido. Os e-mails da Turma param por aqui.</p>
 <div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">
-<p style="font-size:16px;line-height:1.5;margin:0"><b>Falta só um detalhe</b><br>Se ainda estiver no canal "Turma 1 · 30 dias" no Instagram, toque no nome do canal, no topo, e em <b>Sair do canal</b>.</p>
+<p style="font-size:16px;line-height:1.5;margin:0"><b>Falta só um detalhe</b><br>Se ainda estiver no canal "Turma 1 · Governança Existencial" no Instagram, toque no nome do canal, no topo, e em <b>Sair do canal</b>.</p>
 </div>
 <div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
 <p style="font-size:16px;line-height:1.5;margin:0"><b>Mudou de ideia?</b><br>A porta continua aberta. É só voltar.</p>
