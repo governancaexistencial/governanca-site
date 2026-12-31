@@ -400,3 +400,20 @@ Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
 - Alavancas, em ordem: (1) anúncio do Instagram direto para kit/turma.html, até R$ 300/semana, renovando o melhor a cada domingo; (2) e-mail de 02/01 para a lista fora da Turma e de 05/01 para a Turma trazer 1 pessoa; (3) canal: convite para a lista e pedido de indicação (?o=indica); (4) stories diários e 2 Reels por semana; (5) Google Ads quando o André fizer o Pix.
 - Pontos de checagem: domingo 03/01 e 10/01 (custo por inscrição, renovar ou trocar a arte); terça 12/01: se a Turma tiver menos de 15, decidir com o André entre reforçar a verba na última semana ou mover o início em 1 semana. Depois de 19/01 a lista cresce pelos depoimentos da Turma, pela Turma 2 e pela Biblioteca; meta de 50 revista em 31/01 e 28/02.
 - Medição diária no relatório das 20h: inscrições por origem, e-mails pela caixa do Guia (tur_emg), membros do canal (print do André quando mudar).
+
+## 21. O que os números dos posts mostram (prints do André, 31/12/2026 16h45; 38 posts de 30/11 a 29/12)
+
+Comparação feita por taxa (salvos + envios por visualização), porque parte foi turbinada e parte não. Gasto por post não informado: não dá custo por resultado.
+- Sem mídia, cada post é visto por 100 a 170 pessoas (146 a 305 visualizações), seja qual for o tema. O perfil ainda não tem alcance próprio: o que cresce é o que é turbinado ou muito enviado.
+- Melhores (turbinados, taxa de 1,2% a 1,5%): listas numeradas de princípios e atitudes com "Salve e deslize": 5 princípios de Davi (8.226 vis., 120 salvos), 6 princípios que fazem você evoluir (17.403; 193 salvos), 5 comportamentos (8.427; 89), 6 atitudes (7.400; 64 salvos, 31 envios), 7 princípios para chegar ao topo (16.987; 731 curtidas, 126 salvos). Histórias de Davi e Salomão com esperança: Davi não desistiu (6.531; 61 salvos), Davi construiu, Salomão ampliou (4.922; 41).
+- Melhor orgânico: Salomão, planejar 2027: 40 envios com 128 pessoas alcançadas. Família ilustrada "Hoje foi pesado" (5.627; 34 envios, 13 comentários) e 5 versículos mais lidos (11.752; 575 curtidas, 20 comentários) puxam envio e conversa.
+- Piores, mesmo turbinados: Biblioteca "Aprendizado para a vida toda" (23.293 vis.; 2 salvos), "2027 vai cobrar resultado" (18.840; 5 salvos, 0 envios), "Antes das metas, responda isto" (2.490; 1), os dois posts do teste (139 e 201 vis.), "Da base à diretoria" (11.045; 10 entre salvos e envios). Orgânicos fracos: série da jornada (Fundação, Construção, Blindagem, Legado), "Quem somos", frase solta, diagrama dos 4 passos.
+- Leitura: ganha o post que ensina algo para guardar (lista de princípios) ou dá esperança com uma história (Davi, Salomão, família). Perde o post que fala de nós (produto, método, teste, autoridade) e o tom de cobrança.
+
+Ajustes na estratégia (valem a partir de 02/01):
+1. Feed só com os 4 formatos que funcionam: lista de princípios ou atitudes (2 por semana), história de Davi ou Salomão (1 a 2), família ou bastidores em 1ª pessoa (1), lista de versículos ou mensagem de domingo (1). O pedido da Turma vai só no último slide e na legenda.
+2. Saem do feed: post de produto, de teste, de método em diagrama, de "quem somos", frase solta e qualquer tom de cobrança. Oferta da Turma e da Biblioteca fica em stories, Reels, anúncio e último slide.
+3. Regra de pouco texto ajustada: até 10 palavras por slide continua; em post de lista o limite passa a 7 slides (capa + itens + pedido), porque os melhores posts são listas de 5 a 7 itens. Nos demais, 5.
+4. Anúncio: testar um carrossel no formato vencedor (lista de princípios) com o último slide da Turma e destino kit/turma.html, contra a arte de oferta "E a base?"; decide o custo por inscrição no domingo 10/01, dentro do teto de R$ 300/semana.
+5. Todo post bom pede o envio ("envie para alguém que precisa ler"): é o que rende alcance sem mídia.
+6. Programação de 02 a 09/01 revista por esses critérios: "4 pilares" (02/01), "Diagnóstico 1 min" (04/01) e "Semana 1 da Turma" (08/01) viram lista ou história com a Turma no fim; a oferta direta fica nos stories e nos 2 Reels.
