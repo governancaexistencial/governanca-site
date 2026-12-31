@@ -57,6 +57,7 @@ ${BT(TUR, "Quero entrar na Turma 1")}</div>` +
 
 function turma14(sair) {
   const APP = ESS + "/app/?o=turma";
+  const CANAL = "https://www.instagram.com/channel/SnXnP1wb-Hd0mJwl/";
   const ind = `Vem fazer a Turma 1 da Governança Existencial comigo? São 30 dias, grátis e online, uma tarefa simples por semana em Deus, Saúde, Família e Trabalho. Começa terça, 19/01: ${ESS}/kit/turma.html?o=indica`;
   const WA = "https://wa.me/?text=" + encodeURIComponent(ind);
   const assunto = "Faltam 14 dias para a Turma 1";
@@ -67,6 +68,8 @@ Que bom ter você na Turma 1. Começamos terça, 19/01.
 Até lá, só duas coisas:
 1. Deixe o app na tela do celular: ${APP}
 2. Confira se você está no canal "Turma 1 · Governança Existencial" no Instagram. É lá que chega a tarefa de cada terça.
+Entrar no canal (pelo celular): ${CANAL}
+Se o link não abrir, vá ao perfil @governancaexistencial: o canal fica logo abaixo da bio.
 
 E um pedido: traga uma pessoa.
 "Melhor é serem dois do que um, porque têm melhor paga do seu trabalho." (Eclesiastes 4:9, ARC)
@@ -83,7 +86,9 @@ Não quero mais receber: ${sair}`;
     P("Que bom ter você na Turma 1. Até lá, só duas coisas:") +
     `<div style="background:#fff;border-radius:14px;padding:18px;margin:18px 0 0">
 <p style="font-size:16px;line-height:1.6;margin:0"><b>1.</b> Deixe o app na tela do celular: <a href="${APP}" style="color:#a8822f;font-weight:bold">abrir o app</a>.</p>
-<p style="font-size:16px;line-height:1.6;margin:10px 0 0"><b>2.</b> Confira se você está no canal <b>"Turma&nbsp;1&nbsp;· Governança&nbsp;Existencial"</b> no Instagram. É lá que chega a tarefa de cada terça.</p></div>` +
+<p style="font-size:16px;line-height:1.6;margin:10px 0 0"><b>2.</b> Confira se você está no canal <b>"Turma&nbsp;1&nbsp;· Governança&nbsp;Existencial"</b> no Instagram. É lá que chega a tarefa de cada terça.</p>
+${BT(CANAL, "Entrar no canal")}
+<p style="font-size:13px;line-height:1.5;margin:6px 0 0;color:#5a6274">Abra pelo celular. Se não abrir, vá ao perfil @governancaexistencial: o canal fica logo abaixo da bio.</p></div>` +
     P("E um pedido: <b>traga uma pessoa.</b>") +
     `<p style="font-family:Georgia,serif;font-style:italic;font-size:16px;line-height:1.5;margin:12px 0 0">"Melhor é serem dois do que um, porque têm melhor paga do seu trabalho."<br><span style="font-style:normal;font-size:13px;color:#a8822f">Eclesiastes 4:9 (ARC)</span></p>` +
     BT(WA, "Convidar alguém pelo WhatsApp") +
