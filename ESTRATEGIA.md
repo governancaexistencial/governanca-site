@@ -488,6 +488,7 @@ Sem pressão de número (André, 01/01): 15 é o mínimo combinado, 30 o ideal.
 
 ## 20. Turma 1 · recados do canal e e-mails (PRÉVIA de 01/01/2027, aguardando o sim do André; nada publicado nem agendado)
 
+- Regra de texto (André, 01/01): evitar "a gente" nos textos da Turma; usar nós ("Amanhã começamos", "caminhar conosco").
 - Ritmo: terça 7h (abre a semana), quinta 19h (lembrete do exercício), sábado 9h (registrar). Sempre 1 pedido por recado, até 3 linhas. Versículos ARC já usados no app.
 - E-mails (ramo turma-emails, netlify/functions/campanha.mjs, campanhas vespera, s1, s2, s3, s4 e fim): mesmo modelo dos e-mails atuais, 1 botão que abre o app já na aba Turma (/app/?o=turma&ir=turma), 1 versículo, 1 pedido; envio para quem está na Turma (lista do app), 18/01 19h, terças 19/01 a 09/02 às 7h e 16/02 às 7h. Depende de publicar o app (aba Turma) e o site antes de 18/01.
 - App (ramo aba-turma do essencial-app): leituras com mais livro, histórias conferidas na ARC com referências no fim, áudio das histórias (voz a confirmar pelo André).
@@ -507,4 +508,4 @@ Recados do canal:
 - Ter 09/02 · 7h: Semana 4 · Legado. Construir ou multiplicar? Davi preparou tudo para o filho; Salomão multiplicou. Leia a história no app.
 - Qui 11/02 · 19h: Escreva o seu 2027 em 1 página e refaça o diagnóstico. Veja o quanto você avançou em 30 dias.
 - Sáb 13/02 · 9h: Último registro da Turma. O que fica depois de você são as pessoas que você ajuda a crescer. Quem é a sua?
-- Ter 16/02 · 7h: Fechamento: no app, responda a pesquisa (2 minutos), veja o seu resumo e baixe a sua carta de conclusão. Obrigado por caminhar com a gente 🙏
+- Ter 16/02 · 7h: Fechamento: no app, responda a pesquisa (2 minutos), veja o seu resumo e baixe a sua carta de conclusão. Obrigado por caminhar conosco 🙏
