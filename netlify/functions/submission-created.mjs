@@ -160,13 +160,13 @@ export function origemTxt(pil) {
 function aviso(p) {
   const d = p.data || {}, f = p.form_name;
   const pil = String(d.pilar || "");
-  const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${pil}` : /^plannerjan/.test(pil) ? "Pegou o planner grátis" : /turmasaiu/.test(pil) ? "Saiu da Turma 1" : /turma/.test(pil) ? "Entrou na Turma 1" : "Novo cadastro na lista do livro";
+  const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${pil}` : /^plannerjan/.test(pil) ? "Pegou o planner grátis" : /turmasaiu/.test(pil) ? "Saiu da Turma 1" : /turma/.test(pil) ? "Novo cadastro na Turma 1 (e-mail)" : "Novo cadastro na lista do livro";
   const ehTurma = f !== "diagnostico" && /turma/.test(pil);
   const ehDiag = f === "diagnostico" || d.nota_deus || d.nota_saude || d.nota_familia || d.nota_trabalho;
   const linhas = [sub, "", `Contato: ${d.contato || "-"}`];
   if (f !== "diagnostico") linhas.push(`Origem: ${origemTxt(pil)}`);
   if (ehDiag && !ehTurma) linhas.push(`Notas: Deus ${d.nota_deus || "-"} · Saúde ${d.nota_saude || "-"} · Família ${d.nota_familia || "-"} · Trabalho ${d.nota_trabalho || "-"}`, `Pilar mais baixo: ${f === "diagnostico" ? (pil || "-") + (d.nivel ? " (" + d.nivel + ")" : "") : "-"}`);
-  if (ehTurma && !/turmasaiu/.test(pil)) linhas.push("", "A pessoa recebeu o e-mail de boas-vindas da Turma. Confira no Instagram se o canal ganhou 1 membro.");
+  if (ehTurma && !/turmasaiu/.test(pil)) linhas.push("", "Este aviso é do cadastro por e-mail na página da Turma, não do canal. A pessoa recebeu o e-mail de boas-vindas, com o botão para entrar no canal (o canal é o 2º passo e é opcional).");
   linhas.push("", `Formulário: ${f} · código ${pil || "-"}`, "Aviso automático do site governancaexistencial.com.br");
   const txt = linhas.join("\n");
   const bnd = "ga" + Date.now().toString(36);
