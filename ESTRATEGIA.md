@@ -485,3 +485,26 @@ Sem pressão de número (André, 01/01): 15 é o mínimo combinado, 30 o ideal.
 - 01/01/2027 18h40 · aba Turma, 3ª rodada de ajustes do André (17h41): (1) "Antes de começar" abre com esperança ("A sua vida pode ser melhor"); a parte de que dias difíceis fazem parte vai para o fim, com o versículo por extenso: João 16:33 ARC, trecho "no mundo tereis aflições, mas tende bom ânimo; eu venci o mundo" (conferido em bibliaonline.com.br/arc em 01/01); (2) casa de estudo: texto do telhado afastado das bordas e bloco "Como tudo se conecta" (princípios = chão; 4 pilares sustentam, o mais fraco limita; jornada = ordem de construir; prosperidade = telhado, por último); (3) Desafio: abaixo de "Criar a minha folha", um exemplo para tocar e ver, folha real de R$ 1.000 em valores crescentes (gerada pela função do app); (4) pesquisa final começa por NPS (0 a 10, recomendaria o método a um amigo ou familiar), depois afirmações positivas com nota de 1 (discordo totalmente) a 5 (concordo totalmente): formato (30 dias em 4 semanas; tempo coube na rotina) e 2 por semana; depois a escrita livre; ficou em 3 passos curtos; (5) depois da pesquisa, tela "Veja o que você construiu": antes e depois dos 4 pilares, dias praticados, leituras, exercícios, desafio, princípios, carta e compartilhar. Telas em /home/claude/turma-app/telas4.html (mk4.py).
 
 - 01/01/2027 18h30 · aba Turma CONSTRUÍDA em prévia (André: "Pode seguir e montar"): ramo aba-turma do essencial-app (commit 13a81c9), nada publicado; produção sem mudança. Cobre da entrada até a carta de conclusão (detalhes no CLAUDE.md do ramo). 10 personas com datas simuladas: 100 verificações, 0 falhas, na prévia local. Faltam: textos das 4 semanas e "Por que faço isso" (hoje provisórios, com aviso na tela), versículos de Davi e Salomão conferidos na ARC, amostras de voz, e-mails das terças, recados do canal, teste no celular do André e a publicação (prevista 14/01, com o sim dele). Benchmark usado: Hallow Pray40 (entrar depois do início, dias que faltam), Kajabi (liberação por data, aviso de véspera), 1ª lição curta, lembretes com link direto.
+
+## 20. Turma 1 · recados do canal e e-mails (PRÉVIA de 01/01/2027, aguardando o sim do André; nada publicado nem agendado)
+
+- Ritmo: terça 7h (abre a semana), quinta 19h (lembrete do exercício), sábado 9h (registrar). Sempre 1 pedido por recado, até 3 linhas. Versículos ARC já usados no app.
+- E-mails (ramo turma-emails, netlify/functions/campanha.mjs, campanhas vespera, s1, s2, s3, s4 e fim): mesmo modelo dos e-mails atuais, 1 botão que abre o app já na aba Turma (/app/?o=turma&ir=turma), 1 versículo, 1 pedido; envio para quem está na Turma (lista do app), 18/01 19h, terças 19/01 a 09/02 às 7h e 16/02 às 7h. Depende de publicar o app (aba Turma) e o site antes de 18/01.
+- App (ramo aba-turma do essencial-app): leituras com mais livro, histórias conferidas na ARC com referências no fim, áudio das histórias (voz a confirmar pelo André).
+
+Recados do canal:
+
+- Seg 18/01 · 19h: Amanhã começa a Turma 1 🙌 Hoje, só uma coisa: abra o app, toque em Turma e leia o “Comece por aqui”. Leva 5 minutos.
+- Ter 19/01 · 7h: Semana 1 · Fundação. A pergunta: onde eu estou de verdade? No app, na aba Turma: leia, conheça a história de Davi e faça o diagnóstico. No seu tempo.
+- Qui 21/01 · 19h: “O SENHOR olha para o coração.” (1 Samuel 16:7, ARC) Já fez o diagnóstico e escolheu os seus 3 princípios? Reaja com ❤️ quando fizer.
+- Sáb 23/01 · 9h: Sábado é dia de registrar. No app: Turma › Registrar a semana. Leva 2 minutos. E conte a uma pessoa o que você aprendeu.
+- Ter 26/01 · 7h: Semana 2 · Construção. Um tijolo por dia. Hoje abre a leitura e a história: Davi constrói, erra e não para.
+- Qui 28/01 · 19h: “Todavia, Davi se esforçou no SENHOR, seu Deus.” (1 Samuel 30:6, ARC) O que você vai começar, manter e parar? Escreva no app. Reaja com 🙏 quando fizer.
+- Sáb 30/01 · 9h: Metade do caminho. Registre a sua semana no app e siga firme. Pra frente e pra cima!
+- Ter 02/02 · 7h: Semana 3 · Blindagem. Proteger o que você construiu. Salomão podia pedir o que quisesse e pediu sabedoria (1 Reis 3:9).
+- Qui 04/02 · 19h: Já criou o seu Desafio? Você escolhe o valor e o motivo. Pode ser para presentear alguém. Reaja com 💛 quando criar.
+- Sáb 06/02 · 9h: Sábado é dia de registrar a semana no app. Falta uma semana. Quem você vai convidar para a próxima turma?
+- Ter 09/02 · 7h: Semana 4 · Legado. Construir ou multiplicar? Davi preparou tudo para o filho; Salomão multiplicou. Leia a história no app.
+- Qui 11/02 · 19h: Escreva o seu 2027 em 1 página e refaça o diagnóstico. Veja o quanto você avançou em 30 dias.
+- Sáb 13/02 · 9h: Último registro da Turma. O que fica depois de você são as pessoas que você ajuda a crescer. Quem é a sua?
+- Ter 16/02 · 7h: Fechamento: no app, responda a pesquisa (2 minutos), veja o seu resumo e baixe a sua carta de conclusão. Obrigado por caminhar com a gente 🙏
