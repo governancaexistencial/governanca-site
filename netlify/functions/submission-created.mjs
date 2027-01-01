@@ -359,9 +359,9 @@ Andre Ocana · Governança Existencial`;
 <h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Seu planner chegou</h1>
 <p style="font-size:16px;line-height:1.6;margin:0">Que bom ter você aqui. Em janeiro, o planner e o app são presente.</p>
 <div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">
-<p style="font-size:16px;line-height:1.5;margin:0"><b>1. Baixe o planner</b><br>Guarde no celular ou no computador.</p>
-${bt(FV, "Baixar para imprimir frente e verso")}
-${bt(BX, "Baixar versão só frente", "#a8822f")}
+<p style="font-size:16px;line-height:1.5;margin:0"><b>1. Baixe o planner</b><br>Escolha pelo jeito que a sua impressora imprime.</p>
+${bt(FV, "Baixar · frente e verso")}
+${bt(BX, "Baixar · só frente", "#a8822f")}
 </div>
 <div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
 <p style="font-size:16px;line-height:1.5;margin:0"><b>2. Ative o app</b><br>Liberado por 1 ano.</p>
