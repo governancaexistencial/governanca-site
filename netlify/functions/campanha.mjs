@@ -1,5 +1,5 @@
 // Campanhas pontuais aprovadas pelo André (chat principal). POST ?c=<campanha> JSON {to, sair} com o cabeçalho x-lista (KIT_LISTA_CHAVE).
-// ano: lista do livro (fora da Turma), 02/01/2027 · turma14: quem está na Turma 1, 05/01/2027.
+// ano: lista do livro (fora da Turma), 02/01/2027 · turma14: quem está na Turma 1, 05/01/2027 · vespera, s1 a s4 e fim: quem está na Turma 1 (18/01, terças 19/01 a 09/02 e 16/02).
 import crypto from "node:crypto";
 import { smtpSend } from "./submission-created.mjs";
 
@@ -9,14 +9,14 @@ const wrap = (s) => s.replace(/.{1,76}/g, "$&\r\n");
 const hk = (s) => crypto.createHash("sha256").update(String(s)).digest("hex");
 const ESS = "https://essencial.governancaexistencial.com.br";
 const BT = (href, t) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:18px 0 0"><tr><td align="center" style="border-radius:10px;background:#14213d"><a href="${href}" style="display:block;padding:14px 10px;font-size:16px;font-weight:bold;text-decoration:none;white-space:nowrap;color:#f6f1e7">${t}</a></td></tr></table>`;
-const casca = (kick, titulo, corpo, sair) => `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
+const casca = (kick, titulo, corpo, sair, motivo = "entrou na lista do livro") => `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
 <div style="max-width:560px;margin:0 auto;padding:28px 22px">
 <div style="height:6px;background:#a8822f;border-radius:3px"></div>
 <p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">${kick}</p>
 <h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">${titulo}</h1>
 ${corpo}
 <p style="font-size:16px;line-height:1.6;margin:22px 0 0"><b>Pra frente e pra cima!</b><br>Andre Ocana · Governança Existencial</p>
-<p style="font-size:12px;color:#8a8f99;margin-top:24px">Você recebeu porque entrou na lista do livro. <a href="${sair}" style="color:#8a8f99">Não quero mais receber</a></p>
+<p style="font-size:12px;color:#8a8f99;margin-top:24px">Você recebeu porque ${motivo}. <a href="${sair}" style="color:#8a8f99">Não quero mais receber</a></p>
 </div></body></html>`;
 const P = (t) => `<p style="font-size:16px;line-height:1.6;margin:14px 0 0">${t}</p>`;
 
@@ -96,7 +96,127 @@ ${BT(CANAL, "Entrar no canal")}
   return { assunto, txt, html };
 }
 
-const CAMP = { ano, turma14 };
+// ---------- Turma 1: e-mails das terças (19/01, 26/01, 02/02 e 09/02), véspera (18/01) e fechamento (16/02) ----------
+// Mesmo padrão em todos: pergunta da semana, o princípio, os 5 passos no app, 1 botão, 1 versículo (ARC) e 1 pedido.
+const APPT = ESS + "/app/?o=turma&ir=turma";
+const VS = (v, r) => `<p style="font-family:Georgia,serif;font-style:italic;font-size:16px;line-height:1.5;margin:20px 0 0">"${v}"<br><span style="font-style:normal;font-size:13px;color:#a8822f">${r} (ARC)</span></p>`;
+const CX = (h) => `<div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">${h}</div>`;
+const SEM = [
+  { f: "Fundação", pr: "Fé e Sabedoria", q: "Onde eu estou de verdade?", as: "Semana 1 · Onde eu estou de verdade?",
+    ab: "Hoje começa a Turma 1. A primeira semana é a Fundação: olhar a base antes de construir.",
+    hi: "Davi era o mais novo da casa e cuidava das ovelhas quando foi escolhido. Não foi pela aparência nem pela força: foi pelo coração.",
+    ex: "faça o diagnóstico dos 4 pilares e escolha os seus 3 princípios",
+    v: "Porque o SENHOR não vê como vê o homem, pois o homem vê o que está diante dos olhos, porém o SENHOR olha para o coração.", r: "1 Samuel 16:7" },
+  { f: "Construção", pr: "Servir", q: "O que eu construo um pouco por dia?", as: "Semana 2 · Um tijolo por dia",
+    ab: "Começa a segunda semana: a Construção. Ninguém constrói de uma vez. É um tijolo por dia.",
+    hi: "Entre ser escolhido e reinar, Davi esperou anos. Perdeu tudo num só dia, em Ziclague, e não parou: buscou forças em Deus e recuperou tudo.",
+    ex: "escreva o que você vai começar, manter e parar",
+    v: "Todavia, Davi se esforçou no SENHOR, seu Deus.", r: "1 Samuel 30:6" },
+  { f: "Blindagem", pr: "Fidelidade no pequeno", q: "Como eu protejo o que construí?", as: "Semana 3 · Proteja o que você construiu",
+    ab: "Começa a terceira semana: a Blindagem. É hora de proteger o que você construiu: a saúde, a família e o dinheiro guardado para os imprevistos.",
+    hi: "Salomão podia pedir o que quisesse. Não pediu riqueza nem vida longa: pediu sabedoria para cuidar do que recebeu.",
+    ex: "crie o seu Desafio: um valor que você escolhe, para um motivo que é seu",
+    v: "A teu servo, pois, dá um coração entendido para julgar a teu povo, para que prudentemente discirna entre o bem e o mal.", r: "1 Reis 3:9" },
+  { f: "Legado", pr: "Amor", q: "Construir ou multiplicar?", as: "Semana 4 · O que fica depois de você",
+    ab: "Começa a última semana: o Legado. O que fica depois de você são as pessoas que você ajudou a crescer.",
+    hi: "Davi construiu e preparou tudo para o filho. Salomão recebeu e multiplicou. Os dois precisaram da mesma base: temer a Deus.",
+    ex: "escreva o seu 2027 em 1 página e refaça o diagnóstico para ver o quanto você avançou",
+    v: "De tudo o que se tem ouvido, o fim é: Teme a Deus e guarda os seus mandamentos; porque este é o dever de todo homem.", r: "Eclesiastes 12:13" },
+];
+function semana(n, sair) {
+  const s = SEM[n - 1];
+  const passos = [`<b>Leia</b> o texto do livro sobre a ${s.f}.`, `<b>Conheça a história</b> da semana, com as referências da Bíblia.`, `<b>Todo dia</b>, marque as 4 tarefas dos pilares.`, `<b>Exercício:</b> ${s.ex}.`, `<b>Sábado:</b> registre como foi a sua semana.`];
+  const ped = "Um pedido: <b>conte a uma pessoa</b> o que você aprendeu nesta semana.";
+  const txt = `Olá!
+
+${s.ab}
+
+A pergunta da semana: ${s.q}
+O princípio: ${s.pr}.
+
+${s.hi}
+
+Nesta semana, no seu tempo:
+${passos.map((p, i) => `${i + 1}. ${p.replace(/<\/?b>/g, "")}`).join("\n")}
+
+Abrir a Semana ${n} no app: ${APPT}
+
+"${s.v}" (${s.r}, ARC)
+
+${ped.replace(/<\/?b>/g, "")}
+
+Pra frente e pra cima!
+Andre Ocana
+
+Não quero mais receber: ${sair}`;
+  const html = casca(`TURMA 1 · SEMANA ${n} DE 4 · ${s.f.toUpperCase()}`, s.q,
+    P(s.ab) + P(`O princípio da semana: <b>${s.pr}</b>.`) + P(s.hi) +
+    CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Nesta semana, no seu tempo:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">${passos.map((p, i) => `${i + 1}. ${p}`).join("<br>")}</p>${BT(APPT, `Abrir a Semana ${n} no app`)}`) +
+    VS(s.v, s.r) + P(ped), sair, "entrou na Turma 1");
+  return { assunto: s.as, txt, html };
+}
+function vespera(sair) {
+  const assunto = "Amanhã começa a Turma 1";
+  const txt = `Olá!
+
+Amanhã, terça, 19/01, começa a Turma 1. São 30 dias, online e no seu tempo: sem horário marcado, sem encontro ao vivo.
+
+Como vai ser:
+1. Toda terça abre uma semana nova no app, na aba Turma.
+2. Você lê, conhece a história e faz um exercício simples, quando puder.
+3. Todo dia, marca as 4 tarefas dos pilares.
+4. No sábado, registra como foi.
+
+Hoje, só uma coisa: abra o app e leia o "Comece por aqui". Leva 5 minutos.
+${APPT}
+
+"Confia ao SENHOR as tuas obras, e teus pensamentos serão estabelecidos." (Provérbios 16:3, ARC)
+
+Pra frente e pra cima!
+Andre Ocana
+
+Não quero mais receber: ${sair}`;
+  const html = casca("TURMA 1 · COMEÇA AMANHÃ, TERÇA, 19/01", "Amanhã a gente começa",
+    P("São 30 dias, online e <b>no seu tempo</b>: sem horário marcado, sem encontro ao vivo.") +
+    CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Como vai ser:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">1. Toda terça abre uma semana nova no app, na aba Turma.<br>2. Você lê, conhece a história e faz um exercício simples, quando puder.<br>3. Todo dia, marca as 4 tarefas dos pilares.<br>4. No sábado, registra como foi.</p>`) +
+    P("Hoje, só uma coisa: abra o app e leia o <b>Comece por aqui</b>. Leva 5 minutos.") + BT(APPT, "Abrir a aba Turma no app") +
+    VS("Confia ao SENHOR as tuas obras, e teus pensamentos serão estabelecidos.", "Provérbios 16:3"), sair, "entrou na Turma 1");
+  return { assunto, txt, html };
+}
+function fim(sair) {
+  const assunto = "Você chegou ao fim dos 30 dias";
+  const txt = `Olá!
+
+Você chegou ao fim da Turma 1. Obrigado por caminhar com a gente nestes 30 dias.
+
+Para fechar, no app:
+1. Responda a pesquisa (2 minutos). A sua resposta ajuda a próxima turma e o livro.
+2. Veja o seu resumo: o antes e o depois dos 4 pilares.
+3. Baixe a sua carta de conclusão.
+
+Abrir o fechamento no app: ${APPT}
+
+O que vem agora: o livro da Governança Existencial, em produção, e as próximas turmas. Quem fez a Turma 1 fica sabendo primeiro.
+
+"Esforça-te, e tem bom ânimo, e faze a obra; não temas, nem te apavores, porque o SENHOR Deus, meu Deus, há de ser contigo." (1 Crônicas 28:20, ARC)
+
+Um pedido: conte a uma pessoa o que mudou para você nestes 30 dias.
+
+Pra frente e pra cima!
+Andre Ocana
+
+Não quero mais receber: ${sair}`;
+  const html = casca("TURMA 1 · FECHAMENTO", "Você chegou ao fim dos 30 dias",
+    P("Obrigado por caminhar com a gente nestes 30 dias.") +
+    CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Para fechar, no app:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">1. Responda a pesquisa (2 minutos). A sua resposta ajuda a próxima turma e o livro.<br>2. Veja o seu resumo: o antes e o depois dos 4 pilares.<br>3. Baixe a sua carta de conclusão.</p>${BT(APPT, "Abrir o fechamento no app")}`) +
+    P("O que vem agora: <b>o livro</b> da Governança Existencial, em produção, e as próximas turmas. Quem fez a Turma 1 fica sabendo primeiro.") +
+    VS("Esforça-te, e tem bom ânimo, e faze a obra; não temas, nem te apavores, porque o SENHOR Deus, meu Deus, há de ser contigo.", "1 Crônicas 28:20") +
+    P("Um pedido: <b>conte a uma pessoa</b> o que mudou para você nestes 30 dias."), sair, "entrou na Turma 1");
+  return { assunto, txt, html };
+}
+export const TURMA_MAILS = { vespera, s1: (x) => semana(1, x), s2: (x) => semana(2, x), s3: (x) => semana(3, x), s4: (x) => semana(4, x), fim };
+
+const CAMP = { ano, turma14, ...TURMA_MAILS };
 
 export default async (req) => {
   const LK = process.env.KIT_LISTA_CHAVE || "";
