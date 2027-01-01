@@ -214,56 +214,68 @@ function mensagemTurma(to) {
   const APP = "https://essencial.governancaexistencial.com.br/app/?o=turma";
   const GUIA_P = "https://governancaexistencial.com.br/guia";
   const ROT = "https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail";
+  const PLAN = "https://essencial.governancaexistencial.com.br/kit/planner.html?o=turmaemail";
+  const JAN = Date.now() < Date.parse("2027-02-01T03:00:00Z"); // planner + app grátis até 31/01/2027
   const txt = `Você está na Turma 1! 🎉
 
-"30 dias para governar sua vida" começa na terça, 19/01/2027. É grátis.
+Os 30 dias começam na terça, 19/01/2027. É grátis, online e no seu tempo: sem horário marcado, sem encontro ao vivo.
 
-São 2 passos:
+Até lá, são 2 passos:
 
-1. Entre no canal "Turma 1 · Governança Existencial" no Instagram. É por lá que a turma se comunica: avisos, lembretes e a tarefa de cada semana.
-Pelo celular: ${CANAL_TURMA}
-Se o link não abrir, vá ao perfil @governancaexistencial: o canal fica logo abaixo da bio.
-
-2. Baixe o app grátis e deixe na tela do celular. É nele que você faz o diagnóstico, as tarefas do dia e vê o seu antes e depois.
+1. Abra o app grátis e deixe na tela do celular. É nele que você faz o diagnóstico, as 4 tarefas do dia e vê o seu antes e depois.
 ${APP}
 (Já tem o app? Abra pelo ícone e toque em "Está na Turma 1? Toque aqui".)
 
-O roteiro das 4 semanas (por semana: um princípio do livro, uma tarefa simples em cada pilar e uma reflexão): https://essencial.governancaexistencial.com.br/kit/roteiro.html?o=turmaemail
-
+2. Entre no canal "Turma 1 · Governança Existencial" no Instagram. Os avisos e o passo de cada semana também saem por lá.
+Pelo celular: ${CANAL_TURMA}
+Se o link não abrir, vá ao perfil @governancaexistencial: o canal fica logo abaixo da bio.
+${JAN ? `
+Seu presente de janeiro: o planner Governe sua Vida (90 dias, para imprimir) e o app liberado por 1 ano, grátis até 31/01.
+${PLAN}
+` : ""}
 Como funciona:
-• Terça: chega neste e-mail e no canal o princípio da semana e uma tarefa para cada pilar (Deus, Saúde, Família e Trabalho).
+• Terça: chega neste e-mail e no canal o princípio da semana e uma tarefa simples para cada pilar (Deus, Saúde, Família e Trabalho).
 • No dia a dia: o app acompanha, com 4 tarefas simples e um espaço para anotar como foi o dia.
 • Sábado: você marca o que fez e envia pelo app, em 10 segundos. Ninguém da turma vê o que você mandou.
 
-São 4 semanas, de 19/01 a 15/02. Para receber tudo, marque este e-mail como "não é spam" ou mova para a caixa principal.
+O roteiro das 4 semanas, de 19/01 a 15/02: ${ROT}
 
 Se quiser começar antes, faça o diagnóstico do Guia 2027: ${GUIA_P}
 
+Para receber tudo, marque este e-mail como "não é spam" ou mova para a caixa principal.
+
+Conhece alguém que quer começar 2027 diferente? Encaminhe este e-mail para essa pessoa.
+
 Até terça, 19/01. Pra frente e pra cima!
 Andre Ocana · Governança Existencial
-
-P.S. Quer ir além dos 30 dias? O planner Governe sua Vida tem 90 dias de plano para imprimir e libera o app completo por 1 ano, por R$ 19,90: https://essencial.governancaexistencial.com.br/kit/planner.html?o=turmaemail
-
+${JAN ? "" : `
+P.S. Quer ir além dos 30 dias? O planner Governe sua Vida tem 90 dias de plano para imprimir e libera o app completo por 1 ano, por R$ 19,90: ${PLAN}
+`}
 Para sair, é só responder este e-mail com a palavra "sair".`;
   const BT = (href, t, sec) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:14px 0 0"><tr><td align="center" style="border-radius:10px;${sec ? "background:#fff;border:2px solid #14213d" : "background:#14213d"}"><a href="${href}" style="display:block;padding:13px 10px;font-size:16px;font-weight:bold;text-decoration:none;white-space:nowrap;color:${sec ? "#14213d" : "#f6f1e7"}">${t}</a></td></tr></table>`;
   const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
 <div style="max-width:560px;margin:0 auto;padding:28px 22px">
 <div style="height:6px;background:#a8822f;border-radius:3px"></div>
 <p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">TURMA 1 · GRÁTIS · 19/01 A 15/02</p>
-<h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Você está na Turma 1! 🎉</h1>
-<p style="font-size:16px;line-height:1.6;margin:0">"30 dias para governar sua vida" começa na <b>terça, 19/01</b>. Antes disso, são só 2 passos:</p>
+<h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Você está na Turma 1! 🎉</h1>
+<p style="font-size:16px;line-height:1.6;margin:0">Os 30 dias começam na <b>terça, 19/01</b>. É online e no seu tempo: sem horário marcado, sem encontro ao vivo. Até lá, são só 2 passos:</p>
 <div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">
-<p style="font-size:16px;line-height:1.5;margin:0"><b>1. Entre no canal da Turma</b><br>É por lá que a turma se comunica: avisos e a tarefa de cada semana.</p>
-${BT(CANAL_TURMA, "Entrar no canal")}
-<p style="font-size:13px;line-height:1.5;color:#5a6274;margin:10px 0 0">Não abriu? No perfil @governancaexistencial, o canal fica logo abaixo da bio.</p>
-</div>
-<div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
-<p style="font-size:16px;line-height:1.5;margin:0"><b>2. Baixe o app grátis</b><br>Nele você faz o diagnóstico e as 4 tarefas do dia. Deixe na tela do celular.</p>
+<p style="font-size:16px;line-height:1.5;margin:0"><b>1. Abra o app grátis</b><br>Nele você faz o diagnóstico e as 4 tarefas do dia. Deixe na tela do celular.</p>
 ${BT(APP, "Abrir o app")}
 </div>
-<p style="font-size:16px;line-height:1.6;margin:22px 0 0"><b>Como funciona:</b> toda terça chega, no canal e aqui no e-mail, o princípio da semana e uma tarefa simples em cada pilar: Deus, Saúde, Família e Trabalho.</p>
+<div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>2. Entre no canal da Turma</b><br>Os avisos e o passo de cada semana também saem por lá.</p>
+${BT(CANAL_TURMA, "Entrar no canal", 1)}
+<p style="font-size:13px;line-height:1.5;color:#5a6274;margin:10px 0 0">Não abriu? No perfil @governancaexistencial, o canal fica logo abaixo da bio.</p>
+</div>
+${JAN ? `<div style="background:#fdf8ea;border:1px dashed #a8822f;border-radius:14px;padding:18px;margin:14px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>🎁 Seu presente de janeiro</b><br>O planner Governe sua Vida (90 dias, para imprimir) e o app por 1 ano, grátis até 31/01.</p>
+${BT(PLAN, "Pegar o meu planner", 1)}
+</div>` : ""}
+<p style="font-size:16px;line-height:1.6;margin:22px 0 0"><b>Como funciona:</b> toda terça chega, aqui no e-mail e no canal, o princípio da semana e uma tarefa simples em cada pilar: Deus, Saúde, Família e Trabalho.</p>
 ${BT(ROT, "Ver o roteiro das 4 semanas", 1)}
 <p style="font-size:14px;line-height:1.6;color:#5a6274;margin:20px 0 0">Para não perder nada, marque este e-mail como "não é spam" ou mova para a caixa principal.</p>
+<p style="font-size:15px;line-height:1.6;margin:14px 0 0">Conhece alguém que quer começar 2027 diferente? Encaminhe este e-mail para essa pessoa.</p>
 <p style="font-size:16px;line-height:1.6"><b>Até terça, 19/01. Pra frente e pra cima!</b><br>Andre Ocana · Governança Existencial</p>
 <p style="font-size:12px;color:#8a8f99;margin-top:24px">Para sair, é só responder este e-mail com a palavra "sair".</p>
 </div></body></html>`;
