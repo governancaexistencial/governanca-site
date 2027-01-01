@@ -486,7 +486,7 @@ Sem pressão de número (André, 01/01): 15 é o mínimo combinado, 30 o ideal.
 
 - 01/01/2027 18h30 · aba Turma CONSTRUÍDA em prévia (André: "Pode seguir e montar"): ramo aba-turma do essencial-app (commit 13a81c9), nada publicado; produção sem mudança. Cobre da entrada até a carta de conclusão (detalhes no CLAUDE.md do ramo). 10 personas com datas simuladas: 100 verificações, 0 falhas, na prévia local. Faltam: textos das 4 semanas e "Por que faço isso" (hoje provisórios, com aviso na tela), versículos de Davi e Salomão conferidos na ARC, amostras de voz, e-mails das terças, recados do canal, teste no celular do André e a publicação (prevista 14/01, com o sim dele). Benchmark usado: Hallow Pray40 (entrar depois do início, dias que faltam), Kajabi (liberação por data, aviso de véspera), 1ª lição curta, lembretes com link direto.
 
-## 20. Turma 1 · recados do canal e e-mails (PRÉVIA de 01/01/2027, aguardando o sim do André; nada publicado nem agendado)
+## 21. Turma 1 · recados do canal e e-mails (PRÉVIA de 01/01/2027, aguardando o sim do André; nada publicado nem agendado)
 
 - Regra de texto (André, 01/01): evitar "a gente" nos textos da Turma; usar nós ("Amanhã começamos", "caminhar conosco").
 - Ritmo: terça 7h (abre a semana), quinta 19h (lembrete do exercício), sábado 9h (registrar). Sempre 1 pedido por recado, até 3 linhas. Versículos ARC já usados no app.
