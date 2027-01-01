@@ -336,7 +336,7 @@ function mensagemPlanner(to) {
   const hk = (x) => createHash("sha256").update(String(x)).digest("hex");
   const k = hk(String(to).toLowerCase()).slice(0, 32), h = hk(LK + ":gratis:" + k).slice(0, 24);
   const BX = `https://essencial.governancaexistencial.com.br/.netlify/functions/kit?baixar=1&g=${k}&h=${h}`;
-  const FV = BX + "&v=fv", APP = "https://essencial.governancaexistencial.com.br/app/?convite=GOVERNE27&o=pl";
+  const FV = BX + "&v=fv", APP = "https://essencial.governancaexistencial.com.br/app/?convite=GOVERNE27&o=pl&u=" + k + "." + h;
   const txt = `Seu planner Governe sua Vida chegou
 
 Que bom ter você aqui. Em janeiro, o planner e o app são presente.
