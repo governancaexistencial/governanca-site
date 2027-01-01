@@ -176,7 +176,7 @@ Pra frente e pra cima!
 Andre Ocana
 
 Não quero mais receber: ${sair}`;
-  const html = casca("TURMA 1 · COMEÇA AMANHÃ, TERÇA, 19/01", "Amanhã a gente começa",
+  const html = casca("TURMA 1 · COMEÇA AMANHÃ, TERÇA, 19/01", "Amanhã começamos",
     P("São 30 dias, online e <b>no seu tempo</b>: sem horário marcado, sem encontro ao vivo.") +
     CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Como vai ser:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">1. Toda terça abre uma semana nova no app, na aba Turma.<br>2. Você lê, conhece a história e faz um exercício simples, quando puder.<br>3. Todo dia, marca as 4 tarefas dos pilares.<br>4. No sábado, registra como foi.</p>`) +
     P("Hoje, só uma coisa: abra o app e leia o <b>Comece por aqui</b>. Leva 5 minutos.") + BT(APPT, "Abrir a aba Turma no app") +
@@ -187,7 +187,7 @@ function fim(sair) {
   const assunto = "Você chegou ao fim dos 30 dias";
   const txt = `Olá!
 
-Você chegou ao fim da Turma 1. Obrigado por caminhar com a gente nestes 30 dias.
+Você chegou ao fim da Turma 1. Obrigado por caminhar conosco nestes 30 dias.
 
 Para fechar, no app:
 1. Responda a pesquisa (2 minutos). A sua resposta ajuda a próxima turma e o livro.
@@ -207,7 +207,7 @@ Andre Ocana
 
 Não quero mais receber: ${sair}`;
   const html = casca("TURMA 1 · FECHAMENTO", "Você chegou ao fim dos 30 dias",
-    P("Obrigado por caminhar com a gente nestes 30 dias.") +
+    P("Obrigado por caminhar conosco nestes 30 dias.") +
     CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Para fechar, no app:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">1. Responda a pesquisa (2 minutos). A sua resposta ajuda a próxima turma e o livro.<br>2. Veja o seu resumo: o antes e o depois dos 4 pilares.<br>3. Baixe a sua carta de conclusão.</p>${BT(APPT, "Abrir o fechamento no app")}`) +
     P("O que vem agora: <b>o livro</b> da Governança Existencial, em produção, e as próximas turmas. Quem fez a Turma 1 fica sabendo primeiro.") +
     VS("Esforça-te, e tem bom ânimo, e faze a obra; não temas, nem te apavores, porque o SENHOR Deus, meu Deus, há de ser contigo.", "1 Crônicas 28:20") +
