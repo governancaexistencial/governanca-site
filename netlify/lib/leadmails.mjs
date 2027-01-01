@@ -42,7 +42,16 @@ export const LEADMAILS = {
   ]],
 };
 
+// Janeiro/2027: planner + app grátis, com e-mail (pedido do André em 01/01/2027). Em fevereiro volta o texto do preço.
+const JAN5 = ["Em janeiro, o planner é presente", [
+  "Olá! Aqui é o Andre.",
+  "Em janeiro, o planner Governe sua Vida e o app completo saem de graça. É o meu jeito de começar 2027 junto com você.",
+  "São 90 dias para colocar os 4 pilares em ordem, no papel e no celular. Você coloca o seu e-mail na página e baixa na hora.",
+  { b: [PL("em5"), "Quero o planner grátis"] },
+  { q: "\"Os pensamentos do diligente tendem só à abundância.\" (Provérbios 21:5 · ARC)" },
+]];
 export function escolher(s, hoje = new Date()) {
+  if (String(s) === "5" && hoje.toISOString().slice(0, 10) < "2027-02-01") return JAN5;
   if (String(s) === "3" && hoje.toISOString().slice(0, 10) >= TURMA_ATE) return LEADMAILS["3p"];
   return LEADMAILS[s];
 }

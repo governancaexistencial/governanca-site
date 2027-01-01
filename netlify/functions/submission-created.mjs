@@ -3,6 +3,7 @@
 import tls from "node:tls";
 import net from "node:net";
 import { DG, DGF, DGA } from "../lib/diag.mjs";
+import { createHash } from "node:crypto";
 
 const FROM = "contatogovernancaexistencial@gmail.com";
 const PDF = "https://governancaexistencial.com.br/apresentacao.pdf";
@@ -145,6 +146,7 @@ ${acoes}
 const ORIG = { st: "story", ad: "anúncio Meta", adc: "anúncio Meta (carrossel)", gads: "Google Ads", ig: "bio do Instagram", dm: "direct", bv: "boas-vindas do direct", qr: "QR dos PDFs", guia: "QR do Guia", site: "site", direto: "acesso direto", volta: "e-mail de volta", turma: "link da Turma", wa: "WhatsApp", app: "app", gf: "app financeiro" };
 export function origemTxt(pil) {
   const p = String(pil || "");
+  if (/^plannerjan/.test(p)) { const o = p.replace(/^plannerjan_?/, "").toLowerCase(); return "Planner grátis (janeiro) · " + (ORIG[o] || o || "direto"); }
   const m = p.match(/^(biblioteca|turmasaiu|apresentacao)_([a-z0-9]+)(?:_([a-z0-9]+))?/i);
   if (!m) return p || "-";
   const lugar = m[1] === "biblioteca" ? (m[3] === "turma" ? "Página da Turma" : "Biblioteca") : m[1] === "apresentacao" ? "Página do livro" : "Página da Turma";
@@ -158,7 +160,7 @@ export function origemTxt(pil) {
 function aviso(p) {
   const d = p.data || {}, f = p.form_name;
   const pil = String(d.pilar || "");
-  const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${pil}` : /turmasaiu/.test(pil) ? "Saiu da Turma 1" : /turma/.test(pil) ? "Entrou na Turma 1" : "Novo cadastro na lista do livro";
+  const sub = f === "diagnostico" ? `Novo diagnóstico: ${d.nome || "sem nome"} · ${pil}` : /^plannerjan/.test(pil) ? "Pegou o planner grátis" : /turmasaiu/.test(pil) ? "Saiu da Turma 1" : /turma/.test(pil) ? "Entrou na Turma 1" : "Novo cadastro na lista do livro";
   const ehTurma = f !== "diagnostico" && /turma/.test(pil);
   const ehDiag = f === "diagnostico" || d.nota_deus || d.nota_saude || d.nota_familia || d.nota_trabalho;
   const linhas = [sub, "", `Contato: ${d.contato || "-"}`];
@@ -328,6 +330,64 @@ Andre Ocana · Governança Existencial`;
   ].join("\r\n");
 }
 
+// Planner + app grátis em janeiro/2027 (pedido do André em 01/01/2027): e-mail com os links de download e o app.
+function mensagemPlanner(to) {
+  const LK = process.env.KIT_LISTA_CHAVE || "";
+  const hk = (x) => createHash("sha256").update(String(x)).digest("hex");
+  const k = hk(String(to).toLowerCase()).slice(0, 32), h = hk(LK + ":gratis:" + k).slice(0, 24);
+  const BX = `https://essencial.governancaexistencial.com.br/.netlify/functions/kit?baixar=1&g=${k}&h=${h}`;
+  const FV = BX + "&v=fv", APP = "https://essencial.governancaexistencial.com.br/app/?convite=GOVERNE27&o=pl";
+  const txt = `Seu planner Governe sua Vida chegou
+
+Que bom ter você aqui. Em janeiro, o planner e o app são presente.
+
+1. Baixe o planner
+Para imprimir frente e verso: ${FV}
+Versão só frente: ${BX}
+
+2. Ative o app (liberado por 1 ano): ${APP}
+
+Como começar: imprima só as 2 folhas do diagnóstico e responda com verdade. O resto vem uma semana de cada vez.
+
+Pra frente e pra cima!
+Andre Ocana · Governança Existencial`;
+  const bt = (href, t, cor) => `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:12px 0 0"><tr><td align="center" style="border-radius:10px;background:${cor || "#14213d"}"><a href="${href}" style="display:block;padding:13px 10px;font-size:16px;font-weight:bold;text-decoration:none;white-space:nowrap;color:#f6f1e7">${t}</a></td></tr></table>`;
+  const html = `<!DOCTYPE html><html><body style="margin:0;background:#f6f1e7;font-family:Arial,Helvetica,sans-serif;color:#14213d">
+<div style="max-width:560px;margin:0 auto;padding:28px 22px">
+<div style="height:6px;background:#a8822f;border-radius:3px"></div>
+<p style="font-size:12px;letter-spacing:2px;color:#a8822f;font-weight:bold;margin:22px 0 6px">GOVERNE SUA VIDA · PLANNER + APP</p>
+<h1 style="font-family:Georgia,serif;font-size:26px;line-height:1.2;margin:0 0 14px">Seu planner chegou</h1>
+<p style="font-size:16px;line-height:1.6;margin:0">Que bom ter você aqui. Em janeiro, o planner e o app são presente.</p>
+<div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>1. Baixe o planner</b><br>Guarde no celular ou no computador.</p>
+${bt(FV, "Baixar para imprimir frente e verso")}
+${bt(BX, "Baixar versão só frente", "#a8822f")}
+</div>
+<div style="background:#fff;border-radius:14px;padding:18px;margin:14px 0 0">
+<p style="font-size:16px;line-height:1.5;margin:0"><b>2. Ative o app</b><br>Liberado por 1 ano.</p>
+${bt(APP, "Abrir o app")}
+</div>
+<p style="font-size:16px;line-height:1.6;margin:20px 0 0"><b>Como começar:</b> imprima só as 2 folhas do diagnóstico e responda com verdade. O resto vem uma semana de cada vez.</p>
+<p style="font-size:16px;line-height:1.6;margin:22px 0 0"><b>Pra frente e pra cima!</b><br>Andre Ocana · Governança Existencial</p>
+</div></body></html>`;
+  const bnd = "gp" + Date.now().toString(36);
+  return [
+    `From: =?UTF-8?B?${b64("Andre Ocana · Governança Existencial")}?= <${FROM}>`,
+    `To: <${to}>`,
+    `Reply-To: <${FROM}>`,
+    `Subject: =?UTF-8?B?${b64("Seu planner Governe sua Vida chegou 📘")}?=`,
+    `Date: ${new Date().toUTCString()}`,
+    `Message-ID: <${bnd}@governancaexistencial.com.br>`,
+    "MIME-Version: 1.0",
+    `Content-Type: multipart/alternative; boundary="${bnd}"`,
+    "",
+    `--${bnd}`, "Content-Type: text/plain; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(txt)),
+    `--${bnd}`, "Content-Type: text/html; charset=UTF-8", "Content-Transfer-Encoding: base64", "", wrap(b64(html)),
+    `--${bnd}--`,
+    "",
+  ].join("\r\n");
+}
+
 export default async (req) => {
   try {
     const body = await req.json();
@@ -343,8 +403,9 @@ export default async (req) => {
     }
     const pil = String((p.data && p.data.pilar) || "");
     const saiu = p.form_name === "lista-imersao" && /turmasaiu/.test(pil);
-    const ehTurma = p.form_name === "lista-imersao" && !saiu && /turma/.test(pil);
-    const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : saiu ? mensagemSaiuTurma(v) : ehTurma ? mensagemTurma(v) : mensagem(v);
+    const ehPlanner = p.form_name === "lista-imersao" && /^plannerjan/.test(pil);
+    const ehTurma = p.form_name === "lista-imersao" && !saiu && !ehPlanner && /turma/.test(pil);
+    const data = p.form_name === "diagnostico" ? mensagemDiag(v, p.data || {}) : ehPlanner ? mensagemPlanner(v) : saiu ? mensagemSaiuTurma(v) : ehTurma ? mensagemTurma(v) : mensagem(v);
     await smtpSend({ user: FROM, pass, to: v, data });
     console.log("boas-vindas enviadas");
     return new Response("enviado");
@@ -354,4 +415,4 @@ export default async (req) => {
   }
 };
 
-export { mensagem, mensagemDiag, mensagemTurma, mensagemSaiuTurma, aviso };
+export { mensagem, mensagemDiag, mensagemTurma, mensagemSaiuTurma, mensagemPlanner, aviso };
