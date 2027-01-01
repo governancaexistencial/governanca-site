@@ -449,3 +449,25 @@ Ordem sugerida: jan = só grátis e medir; fev = 1 teste pago (oficina de dinhei
 - 01/01/2027 10h18 · decisões do André para as 4 semanas da Turma 1 ("Pode seguir com 2 e 3"): (a) princípios por semana: 1 Fé e Sabedoria; 2 Servir e Coragem; 3 Fidelidade no pequeno; 4 Amor; (b) tabela "o dinheiro pode trabalhar" com rendimento de 0,8% ao mês, sempre escrito como valor estimado e com a premissa ao lado. Oficina paga de fevereiro: decidir depois de a Turma começar. Canal: mensagem de Feliz 2027 com o planner grátis postada por ele às 10h17 (7 pessoas no canal).
 
 - 01/01/2027 12h21 · contagem oficial da Turma 1 (André: "Pode"; substitui a regra de 29/12 de que a contagem oficial era o canal): vale a lista de e-mails (kit.mjs ?todos=1, campo turma), porque desde 01/01 10h25 a entrada na Turma exige e-mail. O canal do Instagram é complemento: a Meta não entrega o número de membros a nenhuma ferramenta (conector sem campo de canal; página do canal bloqueada para leitura); o André passa o número quando olhar, 1 vez por semana. Em 01/01 12h10: 7 na Turma, 13 na lista do livro.
+
+## 23. Canal da Turma e crescimento até 19/01 (André, 01/01/2027 15h45: "Prepare alguns recados… monta a estratégia para subirmos os 10")
+
+Acompanhamento em 01/01/2027 16h10 (contagem oficial = lista de e-mails): lista do livro 15 · na Turma 8 · planner grátis 1 pessoa real (baixou; ainda não abriu o app) · canal do Instagram 10 membros (print do André às 15h39). Página da Turma no dia: 101 visitas (50 do anúncio, 0 entrada pelo anúncio). Bio: 61 visitas.
+
+Recados do canal (o André cola; o Claude não publica no canal). Ritmo: terça, quinta e sábado + uma palavra no domingo; no máximo 1 por dia, entre 7h30 e 9h ou às 19h; alternar recado que só dá (palavra, presente) com recado que pede; cada pedido é um só (comentar + enviar para 1 pessoa, ou convidar 1 pessoa). Aprendizado do canal do Tiago Brunet (prints de 01/01): a mensagem que só abençoa teve 1.300 reações e a que pede comentário 449.
+- Sáb 02/01 8h: post das 6 atitudes + "comente qual você começa e envie para uma pessoa".
+- Dom 03/01 8h: palavra, Sl 37:5, sem pedido.
+- Ter 05/01 7h30: "Faltam 14 dias", Ec 4:9, encaminhe o canal para uma pessoa (mesmo dia do e-mail turma14).
+- Qui 07/01 19h: lembrete do planner + app grátis até 31/01, sem pedido.
+- Sáb 09/01 9h: Pv 16:3, faltam 10 dias, convide uma pessoa.
+O relatório das 19h47 leva o recado do dia seguinte.
+
+Como subir dos 10 (quase todos vieram de "comentou TURMA → link no direct"; nenhum da página pelo anúncio):
+1. Um chama um (recados de terça e sábado).
+2. "Comente TURMA" em todo post; comentário fixo no post da casa turbinado (publicado 01/01 12h30, id 17924017224514501).
+3. E-mail de 02/01 7h55 para quem está na lista e fora da Turma.
+4. Planner ↔ Turma ligados nas páginas (publicado 01/01 16h05).
+5. Story com o adesivo do canal, terça e sábado (arte do Claude, o André sobe).
+6. Anúncio: se até 04/01 a página nova não converter, trocar o destino para "Comente TURMA".
+Em aberto (decisão do André): post em colaboração com @andre.ocana.
+Sem pressão de número (André, 01/01): 15 é o mínimo combinado, 30 o ideal.
