@@ -471,3 +471,5 @@ Como subir dos 10 (quase todos vieram de "comentou TURMA → link no direct"; ne
 6. Anúncio: se até 04/01 a página nova não converter, trocar o destino para "Comente TURMA".
 Em aberto (decisão do André): post em colaboração com @andre.ocana.
 Sem pressão de número (André, 01/01): 15 é o mínimo combinado, 30 o ideal.
+
+- 01/01/2027 16h17 · decisões do André: (a) NÃO publicar em colaboração com @andre.ocana; (b) as publicações que faltam podem ser feitas (posts agendados de 02 a 04/01, e-mails de 02 e 05/01 e os ajustes pendentes do site); (c) canal maior que os cadastros da Turma (10 no canal, 8 com e-mail): ninguém fica de fora; tudo da Turma sai também no canal; quem está só no canal é convidado a deixar o e-mail pelo presente do planner (recado de quinta, 07/01); o relatório mostra os dois números lado a lado.
