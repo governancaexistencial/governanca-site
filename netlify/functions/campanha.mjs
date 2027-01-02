@@ -127,7 +127,7 @@ const SEM = [
 ];
 function semana(n, sair) {
   const s = SEM[n - 1];
-  const passos = [`<b>Leia</b> o texto do livro sobre a <b>${s.f}</b>.`, `<b>Conheça a história</b> da semana, com as referências da Bíblia.`, `<b>Todo dia</b>, marque as 4 tarefas dos pilares.`, `<b>Exercício:</b> ${s.ex}.`, `<b>Sábado:</b> registre como foi a sua semana.`];
+  const passos = [`<b>Leia</b> o texto do livro sobre ${s.f === "Legado" ? "o" : "a"} <b>${s.f}</b>.`, `<b>Conheça a história</b> da semana, com as referências da Bíblia.`, `<b>Todo dia</b>, marque as 4 tarefas dos pilares.`, `<b>Exercício:</b> ${s.ex}.`, `<b>Sábado:</b> registre como foi a sua semana.`];
   const ped = "Um pedido: <b>conte a uma pessoa</b> o que você aprendeu nesta semana.";
   const txt = `Olá!
 
