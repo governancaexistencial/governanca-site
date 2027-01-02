@@ -143,6 +143,8 @@ ${passos.map((p, i) => `${i + 1}. ${p.replace(/<\/?b>/g, "")}`).join("\n")}
 
 Abrir a Semana ${n} no app: ${APPT}
 
+Os recados da semana chegam também no canal da Turma, no Instagram: ${CANALT}
+
 "${s.v}" (${s.r}, ARC)
 
 ${ped.replace(/<\/?b>/g, "")}
@@ -154,6 +156,7 @@ Não quero mais receber: ${sair}`;
   const html = casca(`TURMA 1 · SEMANA ${n} DE 4 · ${s.f.toUpperCase()}`, s.q,
     P(s.ab) + P(`O princípio da semana: <b>${s.pr}</b>.`) + P(s.hi) +
     CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Nesta semana, no seu tempo:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">${passos.map((p, i) => `${i + 1}. ${p}`).join("<br>")}</p>${BT(APPT, `Abrir a Semana ${n} no app`)}`) +
+    P(`Os recados da semana chegam também no <a href="${CANALT}" style="color:#a8822f;font-weight:bold">canal da Turma</a>, no Instagram.`) +
     VS(s.v, s.r) + P(ped), sair, "entrou na Turma 1");
   return { assunto: s.as, txt, html };
 }
