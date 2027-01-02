@@ -407,6 +407,8 @@ Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
 
 - 02/01/2027 08h00 · REGRA do André para os carrosséis: sempre um slide de RESUMO das ações antes do slide final ("Resumo · salve e compartilhe", a lista numerada e "Envie para alguém que precisa"); e um comentário fixado "Comente TURMA que eu te envio o link" em cada post (ele cola e fixa; a automação do ManyChat precisa valer para o post). Modelo: /home/claude/insta/sem26/resumo.py.
 
+- 02/01/2027 08h10 · post de 04/01 (3 passos) ganha o slide de resumo (insta-media/s26-passos-resumo.jpg, aprovado pelo André: "Pode incluir"): ordem s26-passos-1, 2, 3, 4, resumo, 5. Regra dele: o resumo repete exatamente os textos dos slides, só as ações recomendadas, sempre positivo e de ação.
+
 ## 21. O que os números dos posts mostram (prints do André, 31/12/2026 16h45; 38 posts de 30/11 a 29/12)
 
 Comparação feita por taxa (salvos + envios por visualização), porque parte foi turbinada e parte não. Gasto por post não informado: não dá custo por resultado.
