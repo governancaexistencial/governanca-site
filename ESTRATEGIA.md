@@ -403,6 +403,8 @@ Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
 
 - 02/01/2027 07h05 · publicado no Instagram da GE (agendado; autorizado pelo André em 01/01): carrossel "4 atitudes simples para começar 2027" (s26-atitudes-1..6.jpg, media 18366564781223491) e story story-0201.jpg (media 18093448715298052).
 
+- 02/01/2027 07h57 · enviada a campanha "ano" (Feliz 2027: o primeiro capítulo é seu; aprovada pelo André em 31/12): 7 contatos da lista do livro fora da Turma, 7 enviados, 0 falhas, todos marcados (campok); o e-mail de teste do André ficou de fora.
+
 ## 21. O que os números dos posts mostram (prints do André, 31/12/2026 16h45; 38 posts de 30/11 a 29/12)
 
 Comparação feita por taxa (salvos + envios por visualização), porque parte foi turbinada e parte não. Gasto por post não informado: não dá custo por resultado.
