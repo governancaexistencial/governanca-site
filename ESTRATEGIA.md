@@ -411,6 +411,8 @@ Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
 
 - 02/01/2027 08h12 · o André colou e fixou o comentário "Comente TURMA" em vários posts. Pedido dele: depois que a Turma começar, tirar esses comentários (ou deixar só "siga a página"). Agendado para 26/01 07h10 (dia seguinte ao fim da entrada na Turma, 25/01): ler os posts, apagar os comentários TURMA da própria conta e listar as legendas que só ele edita. Até 19/01, palavra única em arte, legenda e comentário: TURMA (o post de 29/12 tinha LIVRO na arte e na legenda e TURMA no comentário; confundiu).
 
+- 02/01/2027 08h30 · APROVAÇÃO um por um dos e-mails e recados da Turma (pedido do André). 1 de 20 APROVADO: e-mail da véspera (18/01 19h), versão nova no ramo turma-emails: assunto "Amanhã começa a Turma 1 · veja como entrar", 3 passos para quem nunca abriu o app, bloco "Onde chegam os recados" com botão do canal, "Como vai ser" e Pv 16:3. Ele escolheu "Botão no e-mail" para o passo a passo: PENDENTE criar kit/como-entrar.html (página com as telas e PDF de 1 página) antes de abrir a aba Turma. Ideia a propor: botão "Pegar o meu planner" de um toque no e-mail de 05/01.
+
 ## 21. O que os números dos posts mostram (prints do André, 31/12/2026 16h45; 38 posts de 30/11 a 29/12)
 
 Comparação feita por taxa (salvos + envios por visualização), porque parte foi turbinada e parte não. Gasto por post não informado: não dá custo por resultado.
