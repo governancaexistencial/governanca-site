@@ -413,6 +413,8 @@ Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
 
 - 02/01/2027 08h30 · APROVAÇÃO um por um dos e-mails e recados da Turma (pedido do André). 1 de 20 APROVADO: e-mail da véspera (18/01 19h), versão nova no ramo turma-emails: assunto "Amanhã começa a Turma 1 · veja como entrar", 3 passos para quem nunca abriu o app, bloco "Onde chegam os recados" com botão do canal, "Como vai ser" e Pv 16:3. Ele escolheu "Botão no e-mail" para o passo a passo: PENDENTE criar kit/como-entrar.html (página com as telas e PDF de 1 página) antes de abrir a aba Turma. Ideia a propor: botão "Pegar o meu planner" de um toque no e-mail de 05/01.
 
+- 02/01/2027 08h45 · e-mails da Turma 2 a 6 de 20 APROVADOS pelo André (ramo turma-emails, nada publicado nem agendado): semanas 1 a 4 (linha "Os recados da semana chegam também no canal da Turma", fase em negrito, "sobre o Legado") e fechamento de 16/02 (bloco "O que você passou" com as 4 fases, princípios e exercícios; cartão azul do livro com a capa conceito, pedido dele: "destaque mais o livro… vale enviar uma imagem"). Faltam os 14 recados do canal (itens 7 a 20), que passam a ter formato de passo a passo curto.
+
 ## 21. O que os números dos posts mostram (prints do André, 31/12/2026 16h45; 38 posts de 30/11 a 29/12)
 
 Comparação feita por taxa (salvos + envios por visualização), porque parte foi turbinada e parte não. Gasto por post não informado: não dá custo por resultado.
