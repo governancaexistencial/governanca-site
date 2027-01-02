@@ -401,6 +401,8 @@ Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
 - Pontos de checagem: domingo 03/01 e 10/01 (custo por inscrição, renovar ou trocar a arte); terça 12/01: se a Turma tiver menos de 15, decidir com o André entre reforçar a verba na última semana ou mover o início em 1 semana. Depois de 19/01 a lista cresce pelos depoimentos da Turma, pela Turma 2 e pela Biblioteca; meta de 50 revista em 31/01 e 28/02.
 - Medição diária no relatório das 20h: inscrições por origem, e-mails pela caixa do Guia (tur_emg), membros do canal (print do André quando mudar).
 
+- 02/01/2027 07h05 · publicado no Instagram da GE (agendado; autorizado pelo André em 01/01): carrossel "4 atitudes simples para começar 2027" (s26-atitudes-1..6.jpg, media 18366564781223491) e story story-0201.jpg (media 18093448715298052).
+
 ## 21. O que os números dos posts mostram (prints do André, 31/12/2026 16h45; 38 posts de 30/11 a 29/12)
 
 Comparação feita por taxa (salvos + envios por visualização), porque parte foi turbinada e parte não. Gasto por post não informado: não dá custo por resultado.
