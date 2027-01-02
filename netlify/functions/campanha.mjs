@@ -200,18 +200,22 @@ Não quero mais receber: ${sair}`;
 }
 function fim(sair) {
   const assunto = "Você chegou ao fim dos 30 dias";
+  const rec = SEM.map((x, i) => [x.f, x.pr, ["o diagnóstico e os seus 3 princípios", "o que começar, manter e parar", "o seu Desafio", "o seu 2027 em 1 página"][i]]);
+  const fe = ["Responda a pesquisa (2 minutos). A sua resposta ajuda a próxima turma e o livro.", "Veja o seu resumo: o antes e o depois dos 4 pilares.", "Baixe a sua carta de conclusão."];
   const txt = `Olá!
 
 Você chegou ao fim da Turma 1. Obrigado por caminhar conosco nestes 30 dias.
 
+O que você passou:
+${rec.map((r, i) => `${i + 1}. ${r[0]} · ${r[1]} · ${r[2]}.`).join("\n")}
+
 Para fechar, no app:
-1. Responda a pesquisa (2 minutos). A sua resposta ajuda a próxima turma e o livro.
-2. Veja o seu resumo: o antes e o depois dos 4 pilares.
-3. Baixe a sua carta de conclusão.
+${fe.map((t, i) => `${i + 1}. ${t}`).join("\n")}
 
 Abrir o fechamento no app: ${APPT}
 
-O que vem agora: o livro da Governança Existencial, em produção, e as próximas turmas. Quem fez a Turma 1 fica sabendo primeiro.
+O LIVRO · Governança Existencial · Princípios de Alta Performance
+Em produção, previsão: 2027. Tudo o que você viveu nestes 30 dias vem dele. Quem fez a Turma 1 fica sabendo primeiro, e das próximas turmas também.
 
 "Esforça-te, e tem bom ânimo, e faze a obra; não temas, nem te apavores, porque o SENHOR Deus, meu Deus, há de ser contigo." (1 Crônicas 28:20, ARC)
 
@@ -221,10 +225,16 @@ Pra frente e pra cima!
 Andre Ocana
 
 Não quero mais receber: ${sair}`;
+  const LS = (t) => `<p style="font-size:15px;line-height:1.75;margin:10px 0 0">${t}</p>`;
+  const TT = (t) => `<p style="font-size:16px;line-height:1.5;margin:0"><b>${t}</b></p>`;
+  const livro = `<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin:20px 0 0;background:#14213d;border-radius:14px"><tr>
+<td width="96" style="padding:16px 0 16px 16px;vertical-align:middle"><img src="https://governancaexistencial.com.br/img/livro-3d.png" width="88" alt="Capa conceito do livro Governança Existencial" style="display:block;width:88px;height:auto;border:0"></td>
+<td style="padding:16px;vertical-align:middle;color:#f6f1e7"><p style="font-size:12px;letter-spacing:1px;margin:0;color:#d9b76a"><b>O LIVRO · EM PRODUÇÃO</b></p><p style="font-family:Georgia,serif;font-size:20px;line-height:1.25;margin:6px 0 0"><b>Governança Existencial</b></p><p style="font-size:13px;line-height:1.4;margin:2px 0 0;color:#d9b76a">Princípios de Alta Performance</p><p style="font-size:14px;line-height:1.5;margin:10px 0 0">Tudo o que você viveu nestes 30 dias vem dele. Quem fez a Turma 1 fica sabendo primeiro, e das próximas turmas também.</p></td></tr></table>`;
   const html = casca("TURMA 1 · FECHAMENTO", "Você chegou ao fim dos 30 dias",
     P("Obrigado por caminhar conosco nestes 30 dias.") +
-    CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Para fechar, no app:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">1. Responda a pesquisa (2 minutos). A sua resposta ajuda a próxima turma e o livro.<br>2. Veja o seu resumo: o antes e o depois dos 4 pilares.<br>3. Baixe a sua carta de conclusão.</p>${BT(APPT, "Abrir o fechamento no app")}`) +
-    P("O que vem agora: <b>o livro</b> da Governança Existencial, em produção, e as próximas turmas. Quem fez a Turma 1 fica sabendo primeiro.") +
+    CX(TT("O que você passou") + LS(rec.map((r, i) => `${i + 1}. <b>${r[0]}</b> · ${r[1]} · ${r[2]}.`).join("<br>"))) +
+    CX(TT("Para fechar, no app:") + LS(fe.map((t, i) => `${i + 1}. ${t}`).join("<br>")) + BT(APPT, "Abrir o fechamento no app")) +
+    livro +
     VS("Esforça-te, e tem bom ânimo, e faze a obra; não temas, nem te apavores, porque o SENHOR Deus, meu Deus, há de ser contigo.", "1 Crônicas 28:20") +
     P("Um pedido: <b>conte a uma pessoa</b> o que mudou para você nestes 30 dias."), sair, "entrou na Turma 1");
   return { assunto, txt, html };
