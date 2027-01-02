@@ -405,6 +405,8 @@ Documento completo: https://claude.ai/artifact/ScsfRocYEof1Uqur4xYT5n
 
 - 02/01/2027 07h57 · enviada a campanha "ano" (Feliz 2027: o primeiro capítulo é seu; aprovada pelo André em 31/12): 7 contatos da lista do livro fora da Turma, 7 enviados, 0 falhas, todos marcados (campok); o e-mail de teste do André ficou de fora.
 
+- 02/01/2027 08h00 · REGRA do André para os carrosséis: sempre um slide de RESUMO das ações antes do slide final ("Resumo · salve e compartilhe", a lista numerada e "Envie para alguém que precisa"); e um comentário fixado "Comente TURMA que eu te envio o link" em cada post (ele cola e fixa; a automação do ManyChat precisa valer para o post). Modelo: /home/claude/insta/sem26/resumo.py.
+
 ## 21. O que os números dos posts mostram (prints do André, 31/12/2026 16h45; 38 posts de 30/11 a 29/12)
 
 Comparação feita por taxa (salvos + envios por visualização), porque parte foi turbinada e parte não. Gasto por post não informado: não dá custo por resultado.
