@@ -127,7 +127,7 @@ const SEM = [
 ];
 function semana(n, sair) {
   const s = SEM[n - 1];
-  const passos = [`<b>Leia</b> o texto do livro sobre a ${s.f}.`, `<b>Conheça a história</b> da semana, com as referências da Bíblia.`, `<b>Todo dia</b>, marque as 4 tarefas dos pilares.`, `<b>Exercício:</b> ${s.ex}.`, `<b>Sábado:</b> registre como foi a sua semana.`];
+  const passos = [`<b>Leia</b> o texto do livro sobre a <b>${s.f}</b>.`, `<b>Conheça a história</b> da semana, com as referências da Bíblia.`, `<b>Todo dia</b>, marque as 4 tarefas dos pilares.`, `<b>Exercício:</b> ${s.ex}.`, `<b>Sábado:</b> registre como foi a sua semana.`];
   const ped = "Um pedido: <b>conte a uma pessoa</b> o que você aprendeu nesta semana.";
   const txt = `Olá!
 
@@ -154,7 +154,7 @@ Andre Ocana
 
 Não quero mais receber: ${sair}`;
   const html = casca(`TURMA 1 · SEMANA ${n} DE 4 · ${s.f.toUpperCase()}`, s.q,
-    P(s.ab) + P(`O princípio da semana: <b>${s.pr}</b>.`) + P(s.hi) +
+    P(s.ab.replace(s.f, `<b>${s.f}</b>`)) + P(`O princípio da semana: <b>${s.pr}</b>.`) + P(s.hi) +
     CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Nesta semana, no seu tempo:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">${passos.map((p, i) => `${i + 1}. ${p}`).join("<br>")}</p>${BT(APPT, `Abrir a Semana ${n} no app`)}`) +
     P(`Os recados da semana chegam também no <a href="${CANALT}" style="color:#a8822f;font-weight:bold">canal da Turma</a>, no Instagram.`) +
     VS(s.v, s.r) + P(ped), sair, "entrou na Turma 1");
