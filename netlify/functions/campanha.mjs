@@ -99,6 +99,8 @@ ${BT(CANAL, "Entrar no canal")}
 // ---------- Turma 1: e-mails das terças (19/01, 26/01, 02/02 e 09/02), véspera (18/01) e fechamento (16/02) ----------
 // Mesmo padrão em todos: pergunta da semana, o princípio, os 5 passos no app, 1 botão, 1 versículo (ARC) e 1 pedido.
 const APPT = ESS + "/app/?o=turma&ir=turma";
+const CANALT = "https://www.instagram.com/channel/SnXnP1wb-Hd0mJwl/";
+const COMOT = ESS + "/kit/como-entrar.html?o=turmaemail";
 const VS = (v, r) => `<p style="font-family:Georgia,serif;font-style:italic;font-size:16px;line-height:1.5;margin:20px 0 0">"${v}"<br><span style="font-style:normal;font-size:13px;color:#a8822f">${r} (ARC)</span></p>`;
 const CX = (h) => `<div style="background:#fff;border-radius:14px;padding:18px;margin:20px 0 0">${h}</div>`;
 const SEM = [
@@ -156,19 +158,25 @@ Não quero mais receber: ${sair}`;
   return { assunto: s.as, txt, html };
 }
 function vespera(sair) {
-  const assunto = "Amanhã começa a Turma 1";
+  const assunto = "Amanhã começa a Turma 1 · veja como entrar";
+  const como = ["Toda terça abre uma semana nova no app, na aba Turma.", "Você lê, conhece a história e faz um exercício simples, quando puder.", "Todo dia, marca as 4 tarefas dos pilares.", "No sábado, registra como foi."];
   const txt = `Olá!
 
 Amanhã, terça, 19/01, começa a Turma 1. São 30 dias, online e no seu tempo: sem horário marcado, sem encontro ao vivo.
 
-Como vai ser:
-1. Toda terça abre uma semana nova no app, na aba Turma.
-2. Você lê, conhece a história e faz um exercício simples, quando puder.
-3. Todo dia, marca as 4 tarefas dos pilares.
-4. No sábado, registra como foi.
+Primeira vez no app? São 3 passos:
+1. Abra o app. Ele abre no navegador, sem loja e sem senha: ${APPT}
+2. Toque em "Turma", no menu de baixo.
+3. Leia o "Comece por aqui". Leva 5 minutos.
 
-Hoje, só uma coisa: abra o app e leia o "Comece por aqui". Leva 5 minutos.
-${APPT}
+Passo a passo com as telas: ${COMOT}
+
+Onde chegam os recados:
+No canal da Turma, no Instagram (terça, quinta e sábado), e neste e-mail (toda terça). Ainda não está no canal? Entre agora: é por lá que avisamos tudo.
+${CANALT}
+
+Como vai ser:
+${como.map((c, i) => `${i + 1}. ${c}`).join("\n")}
 
 "Confia ao SENHOR as tuas obras, e teus pensamentos serão estabelecidos." (Provérbios 16:3, ARC)
 
@@ -176,10 +184,14 @@ Pra frente e pra cima!
 Andre Ocana
 
 Não quero mais receber: ${sair}`;
+  const LS = (t) => `<p style="font-size:15px;line-height:1.75;margin:10px 0 0">${t}</p>`;
+  const TT = (t) => `<p style="font-size:16px;line-height:1.5;margin:0"><b>${t}</b></p>`;
   const html = casca("TURMA 1 · COMEÇA AMANHÃ, TERÇA, 19/01", "Amanhã começamos",
     P("São 30 dias, online e <b>no seu tempo</b>: sem horário marcado, sem encontro ao vivo.") +
-    CX(`<p style="font-size:16px;line-height:1.5;margin:0"><b>Como vai ser:</b></p><p style="font-size:15px;line-height:1.75;margin:10px 0 0">1. Toda terça abre uma semana nova no app, na aba Turma.<br>2. Você lê, conhece a história e faz um exercício simples, quando puder.<br>3. Todo dia, marca as 4 tarefas dos pilares.<br>4. No sábado, registra como foi.</p>`) +
-    P("Hoje, só uma coisa: abra o app e leia o <b>Comece por aqui</b>. Leva 5 minutos.") + BT(APPT, "Abrir a aba Turma no app") +
+    CX(TT("Primeira vez no app? São 3 passos:") + LS(`1. Toque em <b>Abrir o app</b>. Ele abre no navegador, sem loja e sem senha.<br>2. Toque em <b>Turma</b>, no menu de baixo.<br>3. Leia o <b>Comece por aqui</b>. Leva 5 minutos.`) + BT(APPT, "Abrir o app") +
+      `<p style="font-size:14px;line-height:1.5;margin:12px 0 0;text-align:center"><a href="${COMOT}" style="color:#a8822f;font-weight:bold">Ver como entrar, com as telas ›</a></p>`) +
+    CX(TT("Onde chegam os recados") + LS("No <b>canal da Turma</b>, no Instagram (terça, quinta e sábado), e neste e-mail (toda terça). Ainda não está no canal? Entre agora: é por lá que avisamos tudo.") + BT(CANALT, "Entrar no canal")) +
+    CX(TT("Como vai ser") + LS(como.map((c, i) => `${i + 1}. ${c}`).join("<br>"))) +
     VS("Confia ao SENHOR as tuas obras, e teus pensamentos serão estabelecidos.", "Provérbios 16:3"), sair, "entrou na Turma 1");
   return { assunto, txt, html };
 }
